@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="860" viewBox="0 0 1220 860">
+<rect x="0" y="0" width="1220" height="860" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA Trigger Sweep: Error Optimization vs Delay Intent</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Changing the SETA trigger bit i gives us a concrete error-delay tradeoff: lower i reduces fanout targets, but the best error point depends on the workload.</text>
+<rect x="36.00" y="118.00" width="560.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="52.00" y="146.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Blur MAE</text>
+<text x="52.00" y="166.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Current 16 x 16 blur workload; lower is better</text>
+<line x1="58.00" y1="356.00" x2="574.00" y2="356.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="360.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="58.00" y1="312.50" x2="574.00" y2="312.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="316.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">15.277</text>
+<line x1="58.00" y1="269.00" x2="574.00" y2="269.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="273.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">30.553</text>
+<line x1="58.00" y1="225.50" x2="574.00" y2="225.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="229.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">45.83</text>
+<line x1="58.00" y1="182.00" x2="574.00" y2="182.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="186.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">61.106</text>
+<rect x="88.60" y="235.93" width="42.00" height="120.07" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="109.60" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=7</text>
+<text x="109.60" y="227.93" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">42.168</text>
+<rect x="191.80" y="197.82" width="42.00" height="158.18" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="212.80" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=6</text>
+<text x="212.80" y="189.82" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">55.551</text>
+<rect x="295.00" y="227.94" width="42.00" height="128.06" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="316.00" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=5</text>
+<text x="316.00" y="219.94" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">44.974</text>
+<rect x="398.20" y="248.28" width="42.00" height="107.72" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="419.20" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=4</text>
+<text x="419.20" y="240.28" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">37.831</text>
+<rect x="501.40" y="235.78" width="42.00" height="120.22" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="522.40" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=3</text>
+<text x="522.40" y="227.78" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">42.219</text>
+<rect x="624.00" y="118.00" width="560.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="640.00" y="146.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exhaustive 8-bit MAE</text>
+<text x="640.00" y="166.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">All 65,536 input pairs; lower is better</text>
+<line x1="646.00" y1="356.00" x2="1162.00" y2="356.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="360.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="646.00" y1="312.50" x2="1162.00" y2="312.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="316.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">25.661</text>
+<line x1="646.00" y1="269.00" x2="1162.00" y2="269.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="273.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">51.322</text>
+<line x1="646.00" y1="225.50" x2="1162.00" y2="225.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="229.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">76.983</text>
+<line x1="646.00" y1="182.00" x2="1162.00" y2="182.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="186.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">102.644</text>
+<rect x="676.60" y="261.39" width="42.00" height="94.61" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="697.60" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=7</text>
+<text x="697.60" y="253.39" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">55.812</text>
+<rect x="779.80" y="227.48" width="42.00" height="128.52" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="800.80" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=6</text>
+<text x="800.80" y="219.48" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">75.812</text>
+<rect x="883.00" y="210.53" width="42.00" height="145.47" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="904.00" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=5</text>
+<text x="904.00" y="202.53" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">85.812</text>
+<rect x="986.20" y="202.06" width="42.00" height="153.94" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="1007.20" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=4</text>
+<text x="1007.20" y="194.06" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">90.812</text>
+<rect x="1089.40" y="197.82" width="42.00" height="158.18" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="1110.40" y="374.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=3</text>
+<text x="1110.40" y="189.82" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">93.312</text>
+<rect x="36.00" y="420.00" width="560.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="52.00" y="448.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">|Mean Bias|</text>
+<text x="52.00" y="468.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Closer to zero is better</text>
+<line x1="58.00" y1="658.00" x2="574.00" y2="658.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="662.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="58.00" y1="614.50" x2="574.00" y2="614.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="618.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">2.252</text>
+<line x1="58.00" y1="571.00" x2="574.00" y2="571.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="575.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">4.503</text>
+<line x1="58.00" y1="527.50" x2="574.00" y2="527.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="531.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">6.755</text>
+<line x1="58.00" y1="484.00" x2="574.00" y2="484.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="488.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">9.006</text>
+<rect x="88.60" y="499.82" width="42.00" height="158.18" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="109.60" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=7</text>
+<text x="109.60" y="491.82" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">8.188</text>
+<rect x="191.80" y="577.10" width="42.00" height="80.90" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="212.80" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=6</text>
+<text x="212.80" y="569.10" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">4.188</text>
+<rect x="295.00" y="615.74" width="42.00" height="42.26" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="316.00" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=5</text>
+<text x="316.00" y="607.74" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">2.188</text>
+<rect x="398.20" y="635.06" width="42.00" height="22.94" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="419.20" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=4</text>
+<text x="419.20" y="627.06" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.188</text>
+<rect x="501.40" y="644.72" width="42.00" height="13.28" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="522.40" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=3</text>
+<text x="522.40" y="636.72" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.688</text>
+<rect x="624.00" y="420.00" width="560.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="640.00" y="448.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Fill Fanout Targets</text>
+<text x="640.00" y="468.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Proxy for lower-fill distribution cost; lower is simpler</text>
+<line x1="646.00" y1="658.00" x2="1162.00" y2="658.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="662.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="646.00" y1="614.50" x2="1162.00" y2="614.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="618.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1.925</text>
+<line x1="646.00" y1="571.00" x2="1162.00" y2="571.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="575.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">3.85</text>
+<line x1="646.00" y1="527.50" x2="1162.00" y2="527.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="531.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">5.775</text>
+<line x1="646.00" y1="484.00" x2="1162.00" y2="484.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="640.00" y="488.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7.7</text>
+<rect x="676.60" y="499.82" width="42.00" height="158.18" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="697.60" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=7</text>
+<text x="697.60" y="491.82" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">7</text>
+<rect x="779.80" y="522.42" width="42.00" height="135.58" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="800.80" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=6</text>
+<text x="800.80" y="514.42" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">6</text>
+<rect x="883.00" y="545.01" width="42.00" height="112.99" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="904.00" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=5</text>
+<text x="904.00" y="537.01" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">5</text>
+<rect x="986.20" y="567.61" width="42.00" height="90.39" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="1007.20" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=4</text>
+<text x="1007.20" y="559.61" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">4</text>
+<rect x="1089.40" y="590.21" width="42.00" height="67.79" fill="#94a3b8" rx="8" opacity="0.85" />
+<text x="1110.40" y="676.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i=3</text>
+<text x="1110.40" y="582.21" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">3</text>
+<rect x="36.00" y="724.00" width="1148.00" height="96.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="16" />
+<text x="56.00" y="754.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">How to read the sweep</text>
+<text x="56.00" y="782.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. On the current blur workload, the best tested trigger is i = 4 (MAE 37.831).</text>
+<text x="56.00" y="806.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. On exhaustive 8-bit addition, the best tested trigger is i = 7 (MAE 55.812).</text>
+<text x="620.00" y="782.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. The paper-style i = 7 keeps the simplest single-trigger explanation and also the best exhaustive MAE among the tested points.</text>
+<text x="620.00" y="806.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">4. Delay optimization is reflected by the fanout / logic-distribution burden: i goes lower -&gt; fewer target bits to fill, but error does not improve uniformly.</text>
+</svg>

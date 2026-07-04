@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect x="0" y="0" width="1280" height="860" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Paper Reference: What SETA Is Expected To Improve</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Source: local PDF &#x27;Approximate adder design with simplified lower-part approximation&#x27; (Table I and Table II).</text>
+<rect x="36.00" y="118.00" width="286.00" height="250.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="54.00" y="146.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Area (um^2)</text>
+<text x="54.00" y="166.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Printed Table II values</text>
+<line x1="54.00" y1="340.00" x2="304.00" y2="340.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="48.00" y="344.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="54.00" y1="300.50" x2="304.00" y2="300.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="48.00" y="304.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">53.312</text>
+<line x1="54.00" y1="261.00" x2="304.00" y2="261.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="48.00" y="265.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">106.624</text>
+<line x1="54.00" y1="221.50" x2="304.00" y2="221.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="48.00" y="225.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">159.936</text>
+<line x1="54.00" y1="182.00" x2="304.00" y2="182.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="48.00" y="186.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">213.248</text>
+<rect x="68.50" y="198.93" width="21.00" height="141.07" fill="#155e75" rx="8" opacity="0.72" />
+<text x="79.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">RCA</text>
+<text x="79.00" y="190.93" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">190.4</text>
+<rect x="118.50" y="254.20" width="21.00" height="85.80" fill="#155e75" rx="8" opacity="0.72" />
+<text x="129.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">LOA</text>
+<text x="129.00" y="246.20" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">115.8</text>
+<rect x="168.50" y="264.35" width="21.00" height="75.65" fill="#155e75" rx="8" opacity="0.72" />
+<text x="179.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">OLOCA</text>
+<text x="179.00" y="256.35" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">102.1</text>
+<rect x="218.50" y="242.79" width="21.00" height="97.21" fill="#155e75" rx="8" opacity="0.72" />
+<text x="229.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ETAI</text>
+<text x="229.00" y="234.79" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">131.2</text>
+<rect x="268.50" y="255.39" width="21.00" height="84.61" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="279.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA</text>
+<text x="279.00" y="247.39" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">114.2</text>
+<rect x="340.00" y="118.00" width="286.00" height="250.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="358.00" y="146.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Power (uW)</text>
+<text x="358.00" y="166.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Lower is better</text>
+<line x1="358.00" y1="340.00" x2="608.00" y2="340.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="352.00" y="344.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="358.00" y1="300.50" x2="608.00" y2="300.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="352.00" y="304.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">16.38</text>
+<line x1="358.00" y1="261.00" x2="608.00" y2="261.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="352.00" y="265.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">32.76</text>
+<line x1="358.00" y1="221.50" x2="608.00" y2="221.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="352.00" y="225.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">49.14</text>
+<line x1="358.00" y1="182.00" x2="608.00" y2="182.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="352.00" y="186.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">65.52</text>
+<rect x="372.50" y="198.93" width="21.00" height="141.07" fill="#155e75" rx="8" opacity="0.72" />
+<text x="383.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">RCA</text>
+<text x="383.00" y="190.93" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">58.5</text>
+<rect x="422.50" y="259.46" width="21.00" height="80.54" fill="#155e75" rx="8" opacity="0.72" />
+<text x="433.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">LOA</text>
+<text x="433.00" y="251.46" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">33.4</text>
+<rect x="472.50" y="265.49" width="21.00" height="74.51" fill="#155e75" rx="8" opacity="0.72" />
+<text x="483.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">OLOCA</text>
+<text x="483.00" y="257.49" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">30.9</text>
+<rect x="522.50" y="259.22" width="21.00" height="80.78" fill="#155e75" rx="8" opacity="0.72" />
+<text x="533.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ETAI</text>
+<text x="533.00" y="251.22" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">33.5</text>
+<rect x="572.50" y="266.21" width="21.00" height="73.79" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="583.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA</text>
+<text x="583.00" y="258.21" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">30.6</text>
+<rect x="644.00" y="118.00" width="286.00" height="250.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="662.00" y="146.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Delay (ns)</text>
+<text x="662.00" y="166.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA matches ETAI in speed</text>
+<line x1="662.00" y1="340.00" x2="912.00" y2="340.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="656.00" y="344.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="662.00" y1="300.50" x2="912.00" y2="300.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="656.00" y="304.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.501</text>
+<line x1="662.00" y1="261.00" x2="912.00" y2="261.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="656.00" y="265.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1.002</text>
+<line x1="662.00" y1="221.50" x2="912.00" y2="221.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="656.00" y="225.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1.504</text>
+<line x1="662.00" y1="182.00" x2="912.00" y2="182.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="656.00" y="186.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">2.005</text>
+<rect x="676.50" y="198.93" width="21.00" height="141.07" fill="#155e75" rx="8" opacity="0.72" />
+<text x="687.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">RCA</text>
+<text x="687.00" y="190.93" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.79</text>
+<rect x="726.50" y="270.65" width="21.00" height="69.35" fill="#155e75" rx="8" opacity="0.72" />
+<text x="737.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">LOA</text>
+<text x="737.00" y="262.65" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.88</text>
+<rect x="776.50" y="270.65" width="21.00" height="69.35" fill="#155e75" rx="8" opacity="0.72" />
+<text x="787.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">OLOCA</text>
+<text x="787.00" y="262.65" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.88</text>
+<rect x="826.50" y="273.01" width="21.00" height="66.99" fill="#155e75" rx="8" opacity="0.72" />
+<text x="837.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ETAI</text>
+<text x="837.00" y="265.01" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.85</text>
+<rect x="876.50" y="273.01" width="21.00" height="66.99" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="887.00" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA</text>
+<text x="887.00" y="265.01" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.85</text>
+<rect x="948.00" y="118.00" width="296.00" height="250.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="966.00" y="146.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">NMED (1e-3)</text>
+<text x="966.00" y="166.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Approximate adders only</text>
+<line x1="966.00" y1="340.00" x2="1226.00" y2="340.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="960.00" y="344.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="966.00" y1="300.50" x2="1226.00" y2="300.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="960.00" y="304.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.787</text>
+<line x1="966.00" y1="261.00" x2="1226.00" y2="261.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="960.00" y="265.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1.574</text>
+<line x1="966.00" y1="221.50" x2="1226.00" y2="221.50" stroke="#e2e8f0" stroke-width="1" />
+<text x="960.00" y="225.50" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">2.36</text>
+<line x1="966.00" y1="182.00" x2="1226.00" y2="182.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="960.00" y="186.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">3.147</text>
+<rect x="984.85" y="254.15" width="27.30" height="85.85" fill="#155e75" rx="8" opacity="0.72" />
+<text x="998.50" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">LOA</text>
+<text x="998.50" y="246.15" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.71</text>
+<rect x="1049.85" y="251.14" width="27.30" height="88.86" fill="#155e75" rx="8" opacity="0.72" />
+<text x="1063.50" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">OLOCA</text>
+<text x="1063.50" y="243.14" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.77</text>
+<rect x="1114.85" y="202.44" width="27.30" height="137.56" fill="#155e75" rx="8" opacity="0.72" />
+<text x="1128.50" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ETAI</text>
+<text x="1128.50" y="194.44" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">2.74</text>
+<rect x="1179.85" y="198.93" width="27.30" height="141.07" fill="#0f766e" rx="8" opacity="1.0" />
+<text x="1193.50" y="358.00" font-size="10" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA</text>
+<text x="1193.50" y="190.93" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">2.81</text>
+<rect x="36.00" y="402.00" width="420.00" height="248.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="54.00" y="430.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Paper Table I: i Sweep</text>
+<text x="54.00" y="450.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">The paper reports the best power-accuracy tradeoff at i = 7.</text>
+<text x="80.00" y="486.00" font-size="12" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">i</text>
+<text x="148.00" y="486.00" font-size="12" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Power</text>
+<text x="246.00" y="486.00" font-size="12" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">NMED</text>
+<text x="336.00" y="486.00" font-size="12" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PNP</text>
+<rect x="54.00" y="500.00" width="384.00" height="22.00" fill="#ecfeff" stroke="#0891b2" stroke-width="1" rx="8" />
+<text x="80.00" y="516.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">7</text>
+<text x="148.00" y="516.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">30.60</text>
+<text x="246.00" y="516.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2.81</text>
+<text x="336.00" y="516.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">86.08</text>
+<rect x="54.00" y="528.00" width="384.00" height="22.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="8" />
+<text x="80.00" y="544.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">6</text>
+<text x="148.00" y="544.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">30.53</text>
+<text x="246.00" y="544.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2.87</text>
+<text x="336.00" y="544.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">87.71</text>
+<rect x="54.00" y="556.00" width="384.00" height="22.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="8" />
+<text x="80.00" y="572.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">5</text>
+<text x="148.00" y="572.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">30.45</text>
+<text x="246.00" y="572.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2.90</text>
+<text x="336.00" y="572.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">88.42</text>
+<rect x="54.00" y="584.00" width="384.00" height="22.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="8" />
+<text x="80.00" y="600.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">4</text>
+<text x="148.00" y="600.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">30.38</text>
+<text x="246.00" y="600.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2.92</text>
+<text x="336.00" y="600.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">88.67</text>
+<rect x="54.00" y="612.00" width="384.00" height="22.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="8" />
+<text x="80.00" y="628.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3</text>
+<text x="148.00" y="628.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">30.31</text>
+<text x="246.00" y="628.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2.93</text>
+<text x="336.00" y="628.00" font-size="12" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">88.87</text>
+<rect x="54.00" y="586.00" width="384.00" height="38.00" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2" rx="12" />
+<text x="72.00" y="610.00" font-size="11" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Key paper takeaway: power drops slightly as i decreases, but NMED and PNP worsen; i = 7 is the chosen balance point.</text>
+<rect x="492.00" y="402.00" width="752.00" height="248.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="510.00" y="430.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Paper-Level Summary</text>
+<text x="510.00" y="460.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Using the printed Table II numbers from the local PDF:</text>
+<text x="530.00" y="500.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. SETA vs RCA (Table II): area 40.02% smaller, delay 52.51% lower, power 47.69% lower.</text>
+<text x="530.00" y="528.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. SETA vs ETAI (Table II): area 12.96% smaller, power 8.66% lower, same listed delay, but NMED is 2.55% worse.</text>
+<text x="530.00" y="556.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. Paper text claims the main win is energy efficiency: improved PDP / EDP and still-acceptable image quality.</text>
+<text x="530.00" y="584.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">4. In the local PDF, the abstract percentages and the rounded Table II numbers are not numerically identical; the charts here follow the printed table values.</text>
+<rect x="492.00" y="594.00" width="752.00" height="36.00" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2" rx="12" />
+<text x="512.00" y="618.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Interpretation: the paper positions SETA as a better power / delay / energy tradeoff than the older approximate adders, not as a zero-error design.</text>
+<rect x="36.00" y="690.00" width="1208.00" height="110.00" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="16" />
+<text x="56.00" y="720.00" font-size="18" fill="#7c2d12" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">How To Read This Figure</text>
+<text x="56.00" y="748.00" font-size="12" fill="#7c2d12" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">This is the literature-level hardware reference for SETA. It tells us what benefits we should expect from a faithful SETA-style adder in isolation.</text>
+<text x="56.00" y="772.00" font-size="12" fill="#7c2d12" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">It does not by itself prove that the current Phoenix RTL reproduces the same system-level error-quality balance; that requires a separate integration-level chart.</text>
+</svg>

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+PREFIX="${HOME}/.local/phoenix-tools"
+IVL_BASE="${PREFIX}/usr/lib/x86_64-linux-gnu/ivl"
+VVP_BIN="${PREFIX}/usr/bin/vvp"
+
+if [ ! -x "${VVP_BIN}" ]; then
+    echo "phoeniX local vvp not found: ${VVP_BIN}" >&2
+    exit 1
+fi
+
+exec "${VVP_BIN}" -M "${IVL_BASE}" "$@"

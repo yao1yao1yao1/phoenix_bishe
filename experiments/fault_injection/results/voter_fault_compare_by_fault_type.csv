@@ -1,0 +1,73 @@
+voter,lane_config,fault_type,total_cases,masked_cases,failed_cases,masking_rate,high_fault_rejection_rate,low_small_fault_masking_rate,low_large_fault_rejection_rate,boundary_small_diff_accept_rate,boundary_12_hit_count,exact_lane_outlier_detection_rate,false_accept_cases,false_reject_cases,notes
+full_32bit_voter,all_configs,low_small_fault,56,56,0,1.000000,N/A,1.000000,N/A,N/A,50,N/A,0,0,
+full_32bit_voter,all_configs,low_large_fault,28,28,0,1.000000,N/A,N/A,1.000000,N/A,10,N/A,0,0,
+full_32bit_voter,all_configs,high_bit_fault,35,35,0,1.000000,1.000000,N/A,N/A,N/A,11,N/A,0,0,
+full_32bit_voter,all_configs,low_same_high_diff,10,10,0,1.000000,1.000000,N/A,N/A,N/A,5,N/A,0,0,
+full_32bit_voter,all_configs,high_same_low_large,6,6,0,1.000000,N/A,N/A,N/A,N/A,3,N/A,0,0,
+full_32bit_voter,all_configs,boundary_small_diff,4,4,0,1.000000,N/A,N/A,N/A,1.000000,4,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+full_32bit_voter,all_configs,exact_lane_high_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+full_32bit_voter,all_configs,exact_lane_low_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+full_32bit_voter,all_configs,double_lane_same_fault,3,0,3,0.000000,N/A,N/A,N/A,N/A,3,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+full_32bit_voter,exact_tmr,low_small_fault,24,24,0,1.000000,N/A,1.000000,N/A,N/A,24,N/A,0,0,
+full_32bit_voter,exact_tmr,low_large_fault,12,12,0,1.000000,N/A,N/A,1.000000,N/A,6,N/A,0,0,
+full_32bit_voter,exact_tmr,high_bit_fault,15,15,0,1.000000,1.000000,N/A,N/A,N/A,7,N/A,0,0,
+full_32bit_voter,exact_tmr,low_same_high_diff,2,2,0,1.000000,1.000000,N/A,N/A,N/A,1,N/A,0,0,
+full_32bit_voter,exact_tmr,high_same_low_large,2,2,0,1.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,
+full_32bit_voter,exact_tmr,boundary_small_diff,0,0,0,0.000000,N/A,N/A,N/A,0.000000,0,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+full_32bit_voter,exact_tmr,exact_lane_high_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+full_32bit_voter,exact_tmr,exact_lane_low_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+full_32bit_voter,exact_tmr,double_lane_same_fault,1,0,1,0.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+full_32bit_voter,hybrid_atmr,low_small_fault,16,16,0,1.000000,N/A,1.000000,N/A,N/A,13,N/A,0,0,
+full_32bit_voter,hybrid_atmr,low_large_fault,8,8,0,1.000000,N/A,N/A,1.000000,N/A,2,N/A,0,0,
+full_32bit_voter,hybrid_atmr,high_bit_fault,10,10,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+full_32bit_voter,hybrid_atmr,low_same_high_diff,4,4,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+full_32bit_voter,hybrid_atmr,high_same_low_large,2,2,0,1.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,
+full_32bit_voter,hybrid_atmr,boundary_small_diff,2,2,0,1.000000,N/A,N/A,N/A,1.000000,2,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+full_32bit_voter,hybrid_atmr,exact_lane_high_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+full_32bit_voter,hybrid_atmr,exact_lane_low_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+full_32bit_voter,hybrid_atmr,double_lane_same_fault,1,0,1,0.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+full_32bit_voter,f_atmr,low_small_fault,16,16,0,1.000000,N/A,1.000000,N/A,N/A,13,N/A,0,0,
+full_32bit_voter,f_atmr,low_large_fault,8,8,0,1.000000,N/A,N/A,1.000000,N/A,2,N/A,0,0,
+full_32bit_voter,f_atmr,high_bit_fault,10,10,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+full_32bit_voter,f_atmr,low_same_high_diff,4,4,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+full_32bit_voter,f_atmr,high_same_low_large,2,2,0,1.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,
+full_32bit_voter,f_atmr,boundary_small_diff,2,2,0,1.000000,N/A,N/A,N/A,1.000000,2,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+full_32bit_voter,f_atmr,exact_lane_high_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+full_32bit_voter,f_atmr,exact_lane_low_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+full_32bit_voter,f_atmr,double_lane_same_fault,1,0,1,0.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+segmented_error_tolerant_voter,all_configs,low_small_fault,56,48,8,0.857143,N/A,0.857143,N/A,N/A,50,N/A,0,8,
+segmented_error_tolerant_voter,all_configs,low_large_fault,28,27,1,0.964286,N/A,N/A,0.964286,N/A,10,N/A,1,0,
+segmented_error_tolerant_voter,all_configs,high_bit_fault,35,34,1,0.971429,0.971429,N/A,N/A,N/A,11,N/A,1,0,
+segmented_error_tolerant_voter,all_configs,low_same_high_diff,10,10,0,1.000000,1.000000,N/A,N/A,N/A,5,N/A,0,0,
+segmented_error_tolerant_voter,all_configs,high_same_low_large,6,6,0,1.000000,N/A,N/A,N/A,N/A,3,N/A,0,0,
+segmented_error_tolerant_voter,all_configs,boundary_small_diff,4,4,0,1.000000,N/A,N/A,N/A,1.000000,4,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+segmented_error_tolerant_voter,all_configs,exact_lane_high_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+segmented_error_tolerant_voter,all_configs,exact_lane_low_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+segmented_error_tolerant_voter,all_configs,double_lane_same_fault,3,0,3,0.000000,N/A,N/A,N/A,N/A,3,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+segmented_error_tolerant_voter,exact_tmr,low_small_fault,24,16,8,0.666667,N/A,0.666667,N/A,N/A,24,N/A,0,8,
+segmented_error_tolerant_voter,exact_tmr,low_large_fault,12,11,1,0.916667,N/A,N/A,0.916667,N/A,6,N/A,1,0,
+segmented_error_tolerant_voter,exact_tmr,high_bit_fault,15,14,1,0.933333,0.933333,N/A,N/A,N/A,7,N/A,1,0,
+segmented_error_tolerant_voter,exact_tmr,low_same_high_diff,2,2,0,1.000000,1.000000,N/A,N/A,N/A,1,N/A,0,0,
+segmented_error_tolerant_voter,exact_tmr,high_same_low_large,2,2,0,1.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,
+segmented_error_tolerant_voter,exact_tmr,boundary_small_diff,0,0,0,0.000000,N/A,N/A,N/A,0.000000,0,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+segmented_error_tolerant_voter,exact_tmr,exact_lane_high_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+segmented_error_tolerant_voter,exact_tmr,exact_lane_low_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+segmented_error_tolerant_voter,exact_tmr,double_lane_same_fault,1,0,1,0.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+segmented_error_tolerant_voter,hybrid_atmr,low_small_fault,16,16,0,1.000000,N/A,1.000000,N/A,N/A,13,N/A,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,low_large_fault,8,8,0,1.000000,N/A,N/A,1.000000,N/A,2,N/A,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,high_bit_fault,10,10,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,low_same_high_diff,4,4,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,high_same_low_large,2,2,0,1.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,boundary_small_diff,2,2,0,1.000000,N/A,N/A,N/A,1.000000,2,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+segmented_error_tolerant_voter,hybrid_atmr,exact_lane_high_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,exact_lane_low_outlier,2,2,0,1.000000,N/A,N/A,N/A,N/A,2,1.000000,0,0,
+segmented_error_tolerant_voter,hybrid_atmr,double_lane_same_fault,1,0,1,0.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,negative control; excluded from single-fault masking-rate headline
+segmented_error_tolerant_voter,f_atmr,low_small_fault,16,16,0,1.000000,N/A,1.000000,N/A,N/A,13,N/A,0,0,
+segmented_error_tolerant_voter,f_atmr,low_large_fault,8,8,0,1.000000,N/A,N/A,1.000000,N/A,2,N/A,0,0,
+segmented_error_tolerant_voter,f_atmr,high_bit_fault,10,10,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+segmented_error_tolerant_voter,f_atmr,low_same_high_diff,4,4,0,1.000000,1.000000,N/A,N/A,N/A,2,N/A,0,0,
+segmented_error_tolerant_voter,f_atmr,high_same_low_large,2,2,0,1.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,
+segmented_error_tolerant_voter,f_atmr,boundary_small_diff,2,2,0,1.000000,N/A,N/A,N/A,1.000000,2,N/A,0,0,boundary_12 counts are reported from structural boundary hits
+segmented_error_tolerant_voter,f_atmr,exact_lane_high_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+segmented_error_tolerant_voter,f_atmr,exact_lane_low_outlier,0,0,0,0.000000,N/A,N/A,N/A,N/A,0,0.000000,0,0,
+segmented_error_tolerant_voter,f_atmr,double_lane_same_fault,1,0,1,0.000000,N/A,N/A,N/A,N/A,1,N/A,0,0,negative control; excluded from single-fault masking-rate headline

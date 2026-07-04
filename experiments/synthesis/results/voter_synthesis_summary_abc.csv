@@ -1,0 +1,4 @@
+module,number_of_wires,number_of_wire_bits,number_of_public_wires,number_of_public_wire_bits,number_of_memories,number_of_memory_bits,number_of_processes,number_of_cells,cell__AND_,cell__ANDNOT_,cell__OR_,cell__ORNOT_,cell__XOR_,cell__XNOR_,cell__MUX_,cell__NOT_,cell__NAND_,cell__NOR_,cell_add,cell_sub,cell_lt,cell_le,cell_eq,cell_ne,cell_mux,cell_logic_and,cell_logic_or,relative_cell_ratio_vs_full
+full_32bit_voter,4132,4296,11,175,0,0,0,2056,724,0,711,0,129,117,207,168,0,0,0,0,0,0,0,0,0,0,0,1.0
+seg_original,2739,2871,10,142,0,0,0,1472,508,0,527,0,58,11,217,151,0,0,0,0,0,0,0,0,0,0,0,0.7159533073929961
+seg_high_adj_wrap_light,4064,4265,13,214,0,0,0,2133,889,0,611,0,61,136,219,217,0,0,0,0,0,0,0,0,0,0,0,1.0374513618677044

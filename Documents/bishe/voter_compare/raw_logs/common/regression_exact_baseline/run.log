@@ -1,0 +1,41 @@
+[SKIP] user/fibonacci_assembly - missing fibonacci_assembly.c/.s/.S entry file
+[SKIP] user/image_approx_eval - missing image_approx_eval.c/.s/.S entry file
+Log directory: /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline
+Per-test timeout: 120s
+Run mode: exact
+Startup CSR init: alucsr=0, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: (none)
+
+[RUN ] sample/bubble_sort
+[PASS] sample/bubble_sort
+[RUN ] sample/factorial
+[PASS] sample/factorial
+[RUN ] sample/factorial_abi
+[PASS] sample/factorial_abi
+[RUN ] sample/fibonacci
+[PASS] sample/fibonacci
+[RUN ] sample/find_max_array
+[PASS] sample/find_max_array
+[RUN ] sample/sum1ton
+[PASS] sample/sum1ton
+[RUN ] user/TellMeWhy
+[PASS] user/TellMeWhy
+
+Test summary
+Summary file: /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/summary.txt
+Latest logs: /home/zyao/phoeniX-main/test_logs/latest
+Passed: 7
+Failed: 0
+Skipped: 2
+  PASS  sample/bubble_sort -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/sample_bubble_sort.log
+  PASS  sample/factorial -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/sample_factorial.log
+  PASS  sample/factorial_abi -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/sample_factorial_abi.log
+  PASS  sample/fibonacci -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/sample_fibonacci.log
+  PASS  sample/find_max_array -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/sample_find_max_array.log
+  PASS  sample/sum1ton -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/sample_sum1ton.log
+  PASS  user/TellMeWhy -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/common/regression_exact_baseline/user_TellMeWhy.log
+  SKIP  user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)
+  SKIP  user/image_approx_eval (missing image_approx_eval.c/.s/.S entry file)
+
+EXIT_CODE=0

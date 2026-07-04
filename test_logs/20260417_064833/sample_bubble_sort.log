@@ -1,0 +1,21 @@
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project bubble_sort
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Unsorted array:
+12 3 51 1 7 2 4 
+Sorted array:
+1 2 3 4 7 12 51 
+--> EXECUTION FINISHED @                37806 <--
+
+Firmware File: Software/Sample_C_Codes/bubble_sort/bubble_sort_firmware.hex
+
+ON  TIME:	      34130
+OFF TIME:	       3674
+CPU USAGE:	         90%
+phoeniX_Testbench.v:267: $finish called at 37806 (1ns)

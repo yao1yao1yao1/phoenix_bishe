@@ -1,0 +1,5 @@
+Creating start program elf file
+
+riscv64-unknown-elf-gcc: fatal error: no input files
+compilation terminated.
+make: *** [Makefile:76: .o] Error 1

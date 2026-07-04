@@ -1,0 +1,16 @@
+module=segmented_error_tolerant_voter
+vectors=10000
+strict=0
+ref_sel=0
+t_low=8
+t_wrap=8
+vote_bit_toggles=159902
+vote_word_toggles=10000
+fault_flag_toggles=3999
+exact_lane_outlier_toggles=4000
+seg_01_toggles=3959
+seg_02_toggles=3953
+seg_12_toggles=3933
+boundary_12_toggles=4001
+total_output_toggles=163901
+internal_observed_toggles=19846

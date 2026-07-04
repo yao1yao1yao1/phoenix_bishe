@@ -1,0 +1,8 @@
+COMMAND: iverilog -DUSE_SETA_HF_SEARCH -IModules -o /tmp/alu_seta_hf_search_tb.vvp Modules/Arithmetic_Logic_Unit_SETA_HF_Search_Testbench.v
+COMMAND: vvp /tmp/alu_seta_hf_search_tb.vvp
+VCD info: dumpfile Arithmetic_Logic_Unit_SETA_HF_Search_Testbench.vcd opened for output.
+[accurate_adder] csr=0x00000000 accurate=0x00010000 approx=0x00000000 seta_hf=0x00000000 alu=0x00010000
+[approx_csa] csr=0x00000001 accurate=0x00000000 approx=0x0001000e seta_hf=0x00000000 alu=0x0001000e
+[seta_hf_search] csr=0x00000003 accurate=0x00000000 approx=0x00000000 seta_hf=0x0000ffff alu=0x0000ffff
+[seta_hf_search_trigger] csr=0x00000003 trigger=1 approx_base=0x80 high_cin=1 seta_hf=0x000001c0 alu=0x000001c0
+SETA-HF-Search ALU integration test passed.

@@ -1,0 +1,6 @@
+YOSYS_VERSION=Yosys 0.9 (git sha1 1979e0b)
+YOSYS_ABC=/usr/bin/yosys-abc
+IVERILOG_VERSION=Icarus Verilog version 13.0 (stable) (v13_0)
+LIBERTY_STATUS=found_unusable
+LIBERTY_FILE=
+LIBERTY_CANDIDATES=/usr/share/yosys/cells.lib;/usr/share/yosys/coolrunner2/xc2_dff.lib;/usr/share/yosys/greenpak4/gp_dff.lib;

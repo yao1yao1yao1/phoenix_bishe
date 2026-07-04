@@ -1,0 +1,443 @@
+{
+  "paper_summary": {
+    "table_ii": [
+      {
+        "name": "RCA",
+        "area_um2": 190.4,
+        "delay_ns": 1.79,
+        "power_uw": 58.5,
+        "er_percent": null,
+        "nmed_e3": null
+      },
+      {
+        "name": "LOA",
+        "area_um2": 115.8,
+        "delay_ns": 0.88,
+        "power_uw": 33.4,
+        "er_percent": 89.99,
+        "nmed_e3": 1.71
+      },
+      {
+        "name": "OLOCA",
+        "area_um2": 102.1,
+        "delay_ns": 0.88,
+        "power_uw": 30.9,
+        "er_percent": 99.12,
+        "nmed_e3": 1.77
+      },
+      {
+        "name": "ETAI",
+        "area_um2": 131.2,
+        "delay_ns": 0.85,
+        "power_uw": 33.5,
+        "er_percent": 89.99,
+        "nmed_e3": 2.74
+      },
+      {
+        "name": "SETA",
+        "area_um2": 114.2,
+        "delay_ns": 0.85,
+        "power_uw": 30.6,
+        "er_percent": 89.99,
+        "nmed_e3": 2.81
+      }
+    ],
+    "table_i": [
+      {
+        "i_value": 7,
+        "power_uw": 30.6,
+        "nmed_e3": 2.81,
+        "pnp_e3": 86.08
+      },
+      {
+        "i_value": 6,
+        "power_uw": 30.53,
+        "nmed_e3": 2.87,
+        "pnp_e3": 87.71
+      },
+      {
+        "i_value": 5,
+        "power_uw": 30.45,
+        "nmed_e3": 2.9,
+        "pnp_e3": 88.42
+      },
+      {
+        "i_value": 4,
+        "power_uw": 30.38,
+        "nmed_e3": 2.92,
+        "pnp_e3": 88.67
+      },
+      {
+        "i_value": 3,
+        "power_uw": 30.31,
+        "nmed_e3": 2.93,
+        "pnp_e3": 88.87
+      }
+    ],
+    "vs_rca_from_table_ii": {
+      "area_reduction_percent": 40.02,
+      "delay_reduction_percent": 52.51,
+      "power_reduction_percent": 47.69
+    },
+    "vs_etai_from_table_ii": {
+      "area_reduction_percent": 12.96,
+      "power_reduction_percent": 8.66,
+      "delay_delta_percent": 0.0,
+      "nmed_delta_percent": 2.55
+    },
+    "paper_text_claims": {
+      "abstract_area_reduction_percent_vs_conventional": 67.0,
+      "abstract_power_reduction_percent_vs_conventional": 91.0,
+      "abstract_pdp_improvement_percent": 13.1,
+      "abstract_edp_improvement_percent": 17.0,
+      "best_i_from_table_i": 7
+    },
+    "printed_table_pdp_edp": {
+      "loa_pdp": 29.392,
+      "loa_edp": 25.865,
+      "etai_pdp": 28.475,
+      "etai_edp": 24.204,
+      "seta_pdp": 26.01,
+      "seta_edp": 22.108
+    }
+  },
+  "phoenix_progress": {
+    "previous_visualization_data": {
+      "exact_run": {
+        "mode": "exact",
+        "log_dir": "/home/zyao/phoeniX-main/test_logs/20260417_071933",
+        "timeout_s": 120,
+        "csr_summary": "alucsr=0, mulcsr=0, divcsr=0",
+        "passed": 7,
+        "failed": 0,
+        "skipped": 1,
+        "cases": {
+          "sample/bubble_sort": {
+            "label": "sample/bubble_sort",
+            "display_label": "sample/bubble_sort",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_bubble_sort.log",
+            "cycles": 37818,
+            "cpu_usage": 90
+          },
+          "sample/factorial": {
+            "label": "sample/factorial",
+            "display_label": "sample/factorial",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_factorial.log",
+            "cycles": 12944,
+            "cpu_usage": 80
+          },
+          "sample/factorial_abi": {
+            "label": "sample/factorial_abi",
+            "display_label": "sample/factorial_abi",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_factorial_abi.log",
+            "cycles": 12128,
+            "cpu_usage": 79
+          },
+          "sample/fibonacci": {
+            "label": "sample/fibonacci",
+            "display_label": "sample/fibonacci",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_fibonacci.log",
+            "cycles": 11858,
+            "cpu_usage": 88
+          },
+          "sample/find_max_array": {
+            "label": "sample/find_max_array",
+            "display_label": "sample/find_max_array",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_find_max_array.log",
+            "cycles": 8986,
+            "cpu_usage": 85
+          },
+          "sample/sum1ton": {
+            "label": "sample/sum1ton",
+            "display_label": "sample/sum1ton",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_sum1ton.log",
+            "cycles": 14264,
+            "cpu_usage": 82
+          },
+          "user/TellMeWhy": {
+            "label": "user/TellMeWhy",
+            "display_label": "user/TellMeWhy",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/user_TellMeWhy.log",
+            "cycles": 8114,
+            "cpu_usage": 94
+          },
+          "user/fibonacci_assembly": {
+            "label": "user/fibonacci_assembly",
+            "display_label": "user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)",
+            "status": "SKIP",
+            "log_path": null,
+            "cycles": null,
+            "cpu_usage": null
+          }
+        }
+      },
+      "approx_run": {
+        "mode": "approx",
+        "log_dir": "/home/zyao/phoeniX-main/test_logs/20260417_071106",
+        "timeout_s": 120,
+        "csr_summary": "alucsr=0, mulcsr=1, divcsr=1",
+        "passed": 7,
+        "failed": 0,
+        "skipped": 1,
+        "cases": {
+          "sample/bubble_sort": {
+            "label": "sample/bubble_sort",
+            "display_label": "sample/bubble_sort",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_bubble_sort.log",
+            "cycles": 37818,
+            "cpu_usage": 90
+          },
+          "sample/factorial": {
+            "label": "sample/factorial",
+            "display_label": "sample/factorial",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_factorial.log",
+            "cycles": 12944,
+            "cpu_usage": 80
+          },
+          "sample/factorial_abi": {
+            "label": "sample/factorial_abi",
+            "display_label": "sample/factorial_abi",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_factorial_abi.log",
+            "cycles": 12128,
+            "cpu_usage": 79
+          },
+          "sample/fibonacci": {
+            "label": "sample/fibonacci",
+            "display_label": "sample/fibonacci",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_fibonacci.log",
+            "cycles": 11858,
+            "cpu_usage": 88
+          },
+          "sample/find_max_array": {
+            "label": "sample/find_max_array",
+            "display_label": "sample/find_max_array",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_find_max_array.log",
+            "cycles": 8986,
+            "cpu_usage": 85
+          },
+          "sample/sum1ton": {
+            "label": "sample/sum1ton",
+            "display_label": "sample/sum1ton",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_sum1ton.log",
+            "cycles": 14264,
+            "cpu_usage": 82
+          },
+          "user/TellMeWhy": {
+            "label": "user/TellMeWhy",
+            "display_label": "user/TellMeWhy",
+            "status": "PASS",
+            "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/user_TellMeWhy.log",
+            "cycles": 8114,
+            "cpu_usage": 94
+          },
+          "user/fibonacci_assembly": {
+            "label": "user/fibonacci_assembly",
+            "display_label": "user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)",
+            "status": "SKIP",
+            "log_path": null,
+            "cycles": null,
+            "cpu_usage": null
+          }
+        }
+      },
+      "image_threshold": {
+        "mae": 0.9,
+        "nmae_percent": 0.35,
+        "maxae": 6.0,
+        "changed_percent": 55.0
+      },
+      "image_metrics": [
+        {
+          "name": "aggressive",
+          "alucsr_hex": "0x1",
+          "mae": 25.831,
+          "nmae_percent": 10.13,
+          "maxae": 91.0,
+          "changed_percent": 99.48,
+          "within_1_percent": 3.57,
+          "verdict": "REJECT"
+        },
+        {
+          "name": "medium",
+          "alucsr_hex": "0xf9",
+          "mae": 20.974,
+          "nmae_percent": 8.22,
+          "maxae": 89.0,
+          "changed_percent": 80.61,
+          "within_1_percent": 19.38,
+          "verdict": "REJECT"
+        },
+        {
+          "name": "conservative",
+          "alucsr_hex": "0x7f9",
+          "mae": 0.0,
+          "nmae_percent": 0.0,
+          "maxae": 0.0,
+          "changed_percent": 0.0,
+          "within_1_percent": 100.0,
+          "verdict": "ACCEPT"
+        }
+      ]
+    },
+    "current_exact_summary": {
+      "mode": "exact",
+      "csr_summary": "alucsr=0, mulcsr=0, divcsr=0",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 2
+    },
+    "current_seta_summary": {
+      "mode": "approx",
+      "csr_summary": "alucsr=0x3, mulcsr=0, divcsr=0",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 2
+    },
+    "aggressive_csa_stop_on_fail_summary": {
+      "mode": "approx",
+      "csr_summary": "alucsr=0x1, mulcsr=0, divcsr=0",
+      "passed": 0,
+      "failed": 1,
+      "skipped": 2
+    },
+    "bubble_sort_snapshots": {
+      "exact": {
+        "label": "sample/bubble_sort",
+        "status": "PASS",
+        "cycles": 37818,
+        "cpu_usage": 90,
+        "timeout_seconds": null
+      },
+      "seta": {
+        "label": "sample/bubble_sort",
+        "status": "PASS",
+        "cycles": 37818,
+        "cpu_usage": 90,
+        "timeout_seconds": null
+      },
+      "csa_aggressive": {
+        "label": "sample/bubble_sort",
+        "status": "FAIL",
+        "cycles": null,
+        "cpu_usage": null,
+        "timeout_seconds": null
+      }
+    },
+    "image_comparison_results": [
+      {
+        "profile": {
+          "name": "aggressive",
+          "circuit": "CSA",
+          "alucsr_hex": "0x1"
+        },
+        "metrics": {
+          "sum_abs_error": 5063,
+          "max_abs_error": 91,
+          "changed_pixels": 195,
+          "changed_ratio_x100": 9948,
+          "mae_x1000": 25831,
+          "nmae_basis_points": 1013,
+          "pixels_within_1": 7
+        },
+        "signed_stats": {
+          "mean_error_x1000": -1689,
+          "positive_pixels": 78,
+          "negative_pixels": 117,
+          "zero_pixels": 1,
+          "min_error": -72,
+          "max_error": 91
+        }
+      },
+      {
+        "profile": {
+          "name": "medium",
+          "circuit": "CSA",
+          "alucsr_hex": "0xf9"
+        },
+        "metrics": {
+          "sum_abs_error": 4111,
+          "max_abs_error": 89,
+          "changed_pixels": 158,
+          "changed_ratio_x100": 8061,
+          "mae_x1000": 20974,
+          "nmae_basis_points": 822,
+          "pixels_within_1": 38
+        },
+        "signed_stats": {
+          "mean_error_x1000": -240,
+          "positive_pixels": 72,
+          "negative_pixels": 86,
+          "zero_pixels": 38,
+          "min_error": -71,
+          "max_error": 89
+        }
+      },
+      {
+        "profile": {
+          "name": "conservative",
+          "circuit": "CSA",
+          "alucsr_hex": "0x7f9"
+        },
+        "metrics": {
+          "sum_abs_error": 0,
+          "max_abs_error": 0,
+          "changed_pixels": 0,
+          "changed_ratio_x100": 0,
+          "mae_x1000": 0,
+          "nmae_basis_points": 0,
+          "pixels_within_1": 196
+        },
+        "signed_stats": {
+          "mean_error_x1000": 0,
+          "positive_pixels": 0,
+          "negative_pixels": 0,
+          "zero_pixels": 196,
+          "min_error": 0,
+          "max_error": 0
+        }
+      },
+      {
+        "profile": {
+          "name": "seta",
+          "circuit": "SETA",
+          "alucsr_hex": "0x3"
+        },
+        "metrics": {
+          "sum_abs_error": 8265,
+          "max_abs_error": 110,
+          "changed_pixels": 196,
+          "changed_ratio_x100": 10000,
+          "mae_x1000": 42168,
+          "nmae_basis_points": 1653,
+          "pixels_within_1": 29
+        },
+        "signed_stats": {
+          "mean_error_x1000": 17709,
+          "positive_pixels": 146,
+          "negative_pixels": 50,
+          "zero_pixels": 0,
+          "min_error": -81,
+          "max_error": 110
+        }
+      }
+    ]
+  },
+  "notes": {
+    "paper_pdf": "/home/zyao/phoeniX-main/Documents/bishe/Approximate adder design with simplified lower-part approximation.pdf",
+    "rtl_reference": "/home/zyao/phoeniX-main/Modules/Arithmetic_Logic_Unit.v",
+    "host_reference": "/home/zyao/phoeniX-main/evaluate_seta_comparison.py"
+  }
+}

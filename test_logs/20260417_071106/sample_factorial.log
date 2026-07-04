@@ -1,0 +1,19 @@
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project factorial
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Result of 10! is 3628800
+
+--> EXECUTION FINISHED @                12944 <--
+
+Firmware File: Software/Sample_C_Codes/factorial/factorial_firmware.hex
+
+ON  TIME:	      10428
+OFF TIME:	       2516
+CPU USAGE:	         80%
+phoeniX_Testbench.v:267: $finish called at 12944 (1ns)

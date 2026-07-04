@@ -1,0 +1,22 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 00:45:54 PDT
+Test: sample/bubble_sort
+Run mode: approx
+Startup CSR init: alucsr=0x3, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0x3 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 sample project=bubble_sort
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project bubble_sort
+
+unresolved vvp_net reference: L_0x55d6a23318f0
+unresolved vvp_net reference: L_0x55d6a2330cf0
+vvp: array.cc:1421: virtual bool array_port_resolv_list_t::resolve(bool): Assertion `mem || !mes' failed.
+Aborted (core dumped)
+make: *** [Makefile:57: sample] Error 134
+
+Command exit code: 2

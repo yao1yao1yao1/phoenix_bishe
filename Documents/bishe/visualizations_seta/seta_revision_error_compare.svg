@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect x="0" y="0" width="1280" height="860" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA Revision: Error Impact Before vs After</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">The revised logic aligns better with the paper structure, but the current Phoenix error picture is mixed rather than uniformly improved.</text>
+<rect x="36.00" y="118.00" width="590.00" height="282.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="56.00" y="148.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Current Blur Workload</text>
+<text x="56.00" y="176.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Host-side 16 x 16 blur evaluator</text>
+<rect x="56.00" y="206.00" width="252.00" height="148.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="16" />
+<text x="72.00" y="232.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">MAE</text>
+<text x="292.00" y="232.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">lower better</text>
+<line x1="72.00" y1="332.00" x2="292.00" y2="332.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="72.00" y1="304.00" x2="292.00" y2="304.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="72.00" y1="276.00" x2="292.00" y2="276.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="72.00" y1="248.00" x2="292.00" y2="248.00" stroke="#e2e8f0" stroke-width="1" />
+<rect x="114.00" y="258.96" width="50.00" height="73.04" fill="#d97706" rx="8" />
+<text x="139.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Legacy</text>
+<text x="139.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">42.168</text>
+<rect x="228.00" y="258.96" width="50.00" height="73.04" fill="#0f766e" rx="8" />
+<text x="253.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Revised</text>
+<text x="253.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">42.168</text>
+<rect x="328.00" y="206.00" width="252.00" height="148.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="16" />
+<text x="344.00" y="232.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Within 1 LSB (%)</text>
+<text x="564.00" y="232.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">higher better</text>
+<line x1="344.00" y1="332.00" x2="564.00" y2="332.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="344.00" y1="304.00" x2="564.00" y2="304.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="344.00" y1="276.00" x2="564.00" y2="276.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="344.00" y1="248.00" x2="564.00" y2="248.00" stroke="#e2e8f0" stroke-width="1" />
+<rect x="386.00" y="258.96" width="50.00" height="73.04" fill="#d97706" rx="8" />
+<text x="411.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Legacy</text>
+<text x="411.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">14.796</text>
+<rect x="500.00" y="258.96" width="50.00" height="73.04" fill="#0f766e" rx="8" />
+<text x="525.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Revised</text>
+<text x="525.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">14.796</text>
+<rect x="56.00" y="366.00" width="524.00" height="18.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="8" />
+<text x="70.00" y="379.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observation: this blur workload is effectively insensitive to the SETA revision; legacy and revised metrics are identical here.</text>
+<rect x="654.00" y="118.00" width="590.00" height="282.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="674.00" y="148.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exhaustive 8-Bit Addition</text>
+<text x="674.00" y="176.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">All 65,536 input pairs, exact reference = a + b</text>
+<rect x="674.00" y="206.00" width="170.00" height="148.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="16" />
+<text x="690.00" y="232.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">MAE</text>
+<text x="828.00" y="232.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">lower better</text>
+<line x1="690.00" y1="332.00" x2="828.00" y2="332.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="690.00" y1="304.00" x2="828.00" y2="304.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="690.00" y1="276.00" x2="828.00" y2="276.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="690.00" y1="248.00" x2="828.00" y2="248.00" stroke="#e2e8f0" stroke-width="1" />
+<rect x="732.00" y="265.02" width="50.00" height="66.98" fill="#d97706" rx="8" />
+<text x="757.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Legacy</text>
+<text x="757.00" y="257.02" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">51.18</text>
+<rect x="846.00" y="258.96" width="50.00" height="73.04" fill="#0f766e" rx="8" />
+<text x="871.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Revised</text>
+<text x="871.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">55.812</text>
+<rect x="864.00" y="206.00" width="170.00" height="148.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="16" />
+<text x="880.00" y="232.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Within 1 LSB (%)</text>
+<text x="1018.00" y="232.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">higher better</text>
+<line x1="880.00" y1="332.00" x2="1018.00" y2="332.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="880.00" y1="304.00" x2="1018.00" y2="304.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="880.00" y1="276.00" x2="1018.00" y2="276.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="880.00" y1="248.00" x2="1018.00" y2="248.00" stroke="#e2e8f0" stroke-width="1" />
+<rect x="922.00" y="258.96" width="50.00" height="73.04" fill="#d97706" rx="8" />
+<text x="947.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Legacy</text>
+<text x="947.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">15.016</text>
+<rect x="1036.00" y="267.06" width="50.00" height="64.94" fill="#0f766e" rx="8" />
+<text x="1061.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Revised</text>
+<text x="1061.00" y="259.06" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">13.35</text>
+<rect x="1054.00" y="206.00" width="170.00" height="148.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="16" />
+<text x="1070.00" y="232.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">|Mean Bias|</text>
+<text x="1208.00" y="232.00" font-size="10" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">lower better</text>
+<line x1="1070.00" y1="332.00" x2="1208.00" y2="332.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="1070.00" y1="304.00" x2="1208.00" y2="304.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="1070.00" y1="276.00" x2="1208.00" y2="276.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="1070.00" y1="248.00" x2="1208.00" y2="248.00" stroke="#e2e8f0" stroke-width="1" />
+<rect x="1112.00" y="258.96" width="50.00" height="73.04" fill="#d97706" rx="8" />
+<text x="1137.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Legacy</text>
+<text x="1137.00" y="250.96" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">12.82</text>
+<rect x="1226.00" y="285.35" width="50.00" height="46.65" fill="#0f766e" rx="8" />
+<text x="1251.00" y="348.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Revised</text>
+<text x="1251.00" y="277.35" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">8.188</text>
+<rect x="674.00" y="366.00" width="550.00" height="18.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="8" />
+<text x="688.00" y="379.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Pairwise result: revised is better on 0 pairs, worse on 27282, unchanged on 38254.</text>
+<rect x="36.00" y="434.00" width="1208.00" height="176.00" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2" rx="16" />
+<text x="56.00" y="464.00" font-size="20" fill="#9a3412" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Interpretation</text>
+<text x="56.00" y="494.00" font-size="12" fill="#9a3412" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. Structural / hardware-side progress is real: the revised RTL now matches the paper-style single-trigger decision pattern.</text>
+<text x="56.00" y="518.00" font-size="12" fill="#9a3412" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. Program-level robustness is preserved: sample/user regression still passes 7 / 7 and bubble_sort still completes.</text>
+<text x="56.00" y="542.00" font-size="12" fill="#9a3412" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. Error-side progress is not yet universal: the current blur workload does not improve, and exhaustive 8-bit MAE becomes worse even though mean bias gets smaller.</text>
+<text x="56.00" y="566.00" font-size="12" fill="#9a3412" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">4. So the next optimization target is clear: keep the simpler i = 7 trigger structure, but retune the error behavior before claiming image-quality gains.</text>
+<rect x="36.00" y="640.00" width="1208.00" height="160.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="56.00" y="670.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Key Numbers</text>
+<text x="56.00" y="706.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Legacy exhaustive MAE</text>
+<text x="276.00" y="706.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">51.180</text>
+<text x="56.00" y="734.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised exhaustive MAE</text>
+<text x="276.00" y="734.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">55.812</text>
+<text x="56.00" y="762.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Legacy |mean bias|</text>
+<text x="276.00" y="762.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">12.820</text>
+<text x="56.00" y="790.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised |mean bias|</text>
+<text x="276.00" y="790.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">8.188</text>
+<text x="650.00" y="706.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Legacy blur MAE</text>
+<text x="870.00" y="706.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">42.168</text>
+<text x="650.00" y="734.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised blur MAE</text>
+<text x="870.00" y="734.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">42.168</text>
+<text x="650.00" y="762.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Abs-error delta sum</text>
+<text x="870.00" y="762.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">-303597</text>
+<text x="650.00" y="790.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised worse-pair count</text>
+<text x="870.00" y="790.00" font-size="12" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">27282</text>
+</svg>

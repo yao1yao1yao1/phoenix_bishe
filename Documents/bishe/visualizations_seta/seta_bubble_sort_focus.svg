@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520">
+<rect x="0" y="0" width="1120" height="520" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Representative Program Stability: bubble_sort</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">A single representative program shows why SETA is a more usable active ALU-approximation candidate than the older aggressive CSA profile.</text>
+<rect x="36.00" y="118.00" width="316.00" height="290.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="56.00" y="150.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact</text>
+<text x="56.00" y="176.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr = 0</text>
+<rect x="56.00" y="196.00" width="160.00" height="30.00" fill="#1d9a6c" rx="12" />
+<text x="136.00" y="216.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">EXECUTION FINISHED</text>
+<text x="56.00" y="258.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Status</text>
+<text x="276.00" y="258.00" font-size="13" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">PASS</text>
+<text x="56.00" y="288.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Cycles</text>
+<text x="276.00" y="288.00" font-size="13" fill="#155e75" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">37,818</text>
+<text x="56.00" y="318.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CPU Usage</text>
+<text x="276.00" y="318.00" font-size="13" fill="#155e75" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">90%</text>
+<text x="56.00" y="348.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Timeout</text>
+<text x="276.00" y="348.00" font-size="13" fill="#1d9a6c" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">none</text>
+<text x="56.00" y="388.00" font-size="12" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Representative integer program completes with the same cycle count as exact.</text>
+<rect x="388.00" y="118.00" width="316.00" height="290.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="408.00" y="150.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA</text>
+<text x="408.00" y="176.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr = 0x3</text>
+<rect x="408.00" y="196.00" width="160.00" height="30.00" fill="#1d9a6c" rx="12" />
+<text x="488.00" y="216.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">EXECUTION FINISHED</text>
+<text x="408.00" y="258.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Status</text>
+<text x="628.00" y="258.00" font-size="13" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">PASS</text>
+<text x="408.00" y="288.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Cycles</text>
+<text x="628.00" y="288.00" font-size="13" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">37,818</text>
+<text x="408.00" y="318.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CPU Usage</text>
+<text x="628.00" y="318.00" font-size="13" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">90%</text>
+<text x="408.00" y="348.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Timeout</text>
+<text x="628.00" y="348.00" font-size="13" fill="#1d9a6c" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">none</text>
+<text x="408.00" y="388.00" font-size="12" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Representative integer program completes with the same cycle count as exact.</text>
+<rect x="740.00" y="118.00" width="316.00" height="290.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="760.00" y="150.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CSA Aggressive</text>
+<text x="760.00" y="176.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr = 0x1</text>
+<rect x="760.00" y="196.00" width="160.00" height="30.00" fill="#d94841" rx="12" />
+<text x="840.00" y="216.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">TIMEOUT / FAIL</text>
+<text x="760.00" y="258.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Status</text>
+<text x="980.00" y="258.00" font-size="13" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">FAIL</text>
+<text x="760.00" y="288.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Cycles</text>
+<text x="980.00" y="288.00" font-size="13" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">not reached</text>
+<text x="760.00" y="318.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CPU Usage</text>
+<text x="980.00" y="318.00" font-size="13" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">n/a</text>
+<text x="760.00" y="348.00" font-size="13" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Timeout</text>
+<text x="980.00" y="348.00" font-size="13" fill="#1d9a6c" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">none</text>
+<text x="760.00" y="388.00" font-size="12" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Representative integer program does not complete under the aggressive CSA ALU profile.</text>
+<rect x="36.00" y="432.00" width="1048.00" height="52.00" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2" rx="16" />
+<text x="56.00" y="464.00" font-size="13" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Program-level advantage of SETA in the current integration: bubble_sort finishes normally with the same 37,818-cycle completion as exact, while the older aggressive CSA profile times out at the 120s test limit.</text>
+</svg>

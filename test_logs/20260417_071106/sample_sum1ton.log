@@ -1,0 +1,18 @@
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project sum1ton
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Sum of 1 to 100 is 5050!
+--> EXECUTION FINISHED @                14264 <--
+
+Firmware File: Software/Sample_C_Codes/sum1ton/sum1ton_firmware.hex
+
+ON  TIME:	      11836
+OFF TIME:	       2428
+CPU USAGE:	         82%
+phoeniX_Testbench.v:267: $finish called at 14264 (1ns)

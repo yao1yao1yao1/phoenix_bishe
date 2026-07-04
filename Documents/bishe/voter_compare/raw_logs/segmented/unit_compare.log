@@ -1,0 +1,13 @@
+CASE_RESULT voter=segmented_error_tolerant_voter case=case1_exact_majority_path pass=1 vote=0x00000100 decision=segmented_reference_agreement fault=0 outlier=0 high_eq=1/1/1 low_diff=0/8/8 seg=1/1/1 boundary12=1 notes=path returns reference by seg_01
+CASE_RESULT voter=segmented_error_tolerant_voter case=case2_single_exact_supported pass=1 vote=0x00000200 decision=segmented_reference_agreement fault=0 outlier=0 high_eq=1/0/0 low_diff=4/0/4 seg=1/0/0 boundary12=0 notes=upported by one approximate lane
+CASE_RESULT voter=segmented_error_tolerant_voter case=case3_exact_high_outlier pass=1 vote=0x00000209 decision=segmented_median_fallback fault=1 outlier=1 high_eq=0/0/1 low_diff=5/9/4 seg=0/0/1 boundary12=1 notes=oximate pair supports each other
+CASE_RESULT voter=segmented_error_tolerant_voter case=case4_exact_low_outlier pass=1 vote=0x00000205 decision=segmented_median_fallback fault=1 outlier=1 high_eq=0/0/1 low_diff=11/7/4 seg=0/0/1 boundary12=1 notes=oximate pair supports each other
+CASE_RESULT voter=segmented_error_tolerant_voter case=case5_strict_exact_outlier_guard pass=1 vote=0x00000209 decision=segmented_median_fallback fault=1 outlier=1 high_eq=0/0/1 low_diff=5/9/4 seg=0/0/1 boundary12=1 notes= still blocks lone exact outlier
+CASE_RESULT voter=segmented_error_tolerant_voter case=case6_three_way_unrelated pass=1 vote=0x00000100 decision=accurate_lane_fallback fault=1 outlier=0 high_eq=0/0/0 low_diff=0/0/0 seg=0/0/0 boundary12=0 notes=wrapper falls back to exact lane
+CASE_RESULT voter=segmented_error_tolerant_voter case=case7_two_accurate_one_approx pass=1 vote=0x00000300 decision=segmented_reference_agreement fault=0 outlier=0 high_eq=1/1/1 low_diff=0/8/8 seg=1/1/1 boundary12=1 notes=rvative ATMR path remains stable
+CASE_RESULT voter=segmented_error_tolerant_voter case=case8_boundary_pair_close pass=1 vote=0x00000202 decision=segmented_median_fallback fault=1 outlier=1 high_eq=0/0/0 low_diff=251/2/249 seg=0/0/0 boundary12=1 notes=undary-near structural agreement
+CASE_RESULT voter=segmented_error_tolerant_voter case=case9_fatmr_pair_close pass=1 vote=0x00000209 decision=segmented_median_fallback fault=1 outlier=0 high_eq=0/0/1 low_diff=5/9/4 seg=0/0/1 boundary12=1 notes=hen only approximate pair agrees
+UNIT_SUMMARY voter=segmented_error_tolerant_voter total=9 passed=9 failed=0
+ATMR VOTER COMPARE UNIT TEST PASSED
+
+EXIT_CODE=0

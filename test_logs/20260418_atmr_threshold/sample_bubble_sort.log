@@ -1,0 +1,19 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 04:25:13 PDT
+Test: sample/bubble_sort
+Run mode: exact
+Startup CSR init: alucsr=0x00080725, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0x00080725 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 sample project=bubble_sort
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project bubble_sort
+
+make: *** [Makefile:57: sample] Terminated
+
+Command exit code: 124
+VCD info: dumpfile phoeniX.vcd opened for output.

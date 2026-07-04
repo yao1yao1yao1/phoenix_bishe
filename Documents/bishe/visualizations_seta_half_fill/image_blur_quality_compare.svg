@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="440" viewBox="0 0 1500 440">
+<rect x="0" y="0" width="1500" height="440" fill="#f8fafc" stroke="none" rx="0" ry="0" />
+<text x="32" y="38" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a" text-anchor="start">Image Blur Quality Compare (16x16 synthetic, 3x3 box blur)</text>
+<text x="32" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Compare the three approximate adders on the host-side image accumulation workload.</text>
+<rect x="32" y="88" width="340" height="310" fill="#ffffff" stroke="#cbd5e1" rx="14" ry="14" />
+<text x="48" y="116" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">MAE</text>
+<line x1="80" y1="140" x2="80" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="80" y1="350" x2="348" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="98.0" y="221.35753176043556" width="48.66666666666667" height="128.64246823956444" fill="#d94841" stroke="none" rx="10" ry="10" />
+<text x="122.33333333333334" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">CSA Aggressive</text>
+<text x="122.33333333333334" y="211.35753176043556" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">25.83</text>
+<rect x="174.66666666666669" y="140.0" width="48.66666666666667" height="210.0" fill="#0f766e" stroke="none" rx="10" ry="10" />
+<text x="199.00000000000003" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Original SETA</text>
+<text x="199.00000000000003" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">42.17</text>
+<rect x="251.33333333333334" y="140.0" width="48.66666666666667" height="210.0" fill="#059669" stroke="none" rx="10" ry="10" />
+<text x="275.6666666666667" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">SETA AW8 T7 Half-Fill</text>
+<text x="275.6666666666667" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">42.17</text>
+<rect x="392" y="88" width="340" height="310" fill="#ffffff" stroke="#cbd5e1" rx="14" ry="14" />
+<text x="408" y="116" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">NMAE</text>
+<line x1="440" y1="140" x2="440" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="440" y1="350" x2="708" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="458.0" y="221.35753176043553" width="48.66666666666667" height="128.64246823956447" fill="#d94841" stroke="none" rx="10" ry="10" />
+<text x="482.3333333333333" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">CSA Aggressive</text>
+<text x="482.3333333333333" y="211.35753176043553" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">0.101</text>
+<rect x="534.6666666666666" y="140.0" width="48.66666666666667" height="210.0" fill="#0f766e" stroke="none" rx="10" ry="10" />
+<text x="559.0" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Original SETA</text>
+<text x="559.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">0.165</text>
+<rect x="611.3333333333334" y="140.0" width="48.66666666666667" height="210.0" fill="#059669" stroke="none" rx="10" ry="10" />
+<text x="635.6666666666667" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">SETA AW8 T7 Half-Fill</text>
+<text x="635.6666666666667" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">0.165</text>
+<rect x="752" y="88" width="340" height="310" fill="#ffffff" stroke="#cbd5e1" rx="14" ry="14" />
+<text x="768" y="116" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">MaxAE</text>
+<line x1="800" y1="140" x2="800" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="800" y1="350" x2="1068" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="818.0" y="176.27272727272728" width="48.66666666666667" height="173.72727272727272" fill="#d94841" stroke="none" rx="10" ry="10" />
+<text x="842.3333333333334" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">CSA Aggressive</text>
+<text x="842.3333333333334" y="166.27272727272728" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">91</text>
+<rect x="894.6666666666666" y="140.0" width="48.66666666666667" height="210.0" fill="#0f766e" stroke="none" rx="10" ry="10" />
+<text x="919.0" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Original SETA</text>
+<text x="919.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">110</text>
+<rect x="971.3333333333334" y="140.0" width="48.66666666666667" height="210.0" fill="#059669" stroke="none" rx="10" ry="10" />
+<text x="995.6666666666667" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">SETA AW8 T7 Half-Fill</text>
+<text x="995.6666666666667" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">110</text>
+<rect x="1112" y="88" width="340" height="310" fill="#ffffff" stroke="#cbd5e1" rx="14" ry="14" />
+<text x="1128" y="116" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">Changed Pixels</text>
+<line x1="1160" y1="140" x2="1160" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1160" y1="350" x2="1428" y2="350" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="1178.0" y="141.07142857142856" width="48.66666666666667" height="208.92857142857144" fill="#d94841" stroke="none" rx="10" ry="10" />
+<text x="1202.3333333333333" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">CSA Aggressive</text>
+<text x="1202.3333333333333" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">195</text>
+<rect x="1254.6666666666667" y="140.0" width="48.66666666666667" height="210.0" fill="#0f766e" stroke="none" rx="10" ry="10" />
+<text x="1279.0" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Original SETA</text>
+<text x="1279.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">196</text>
+<rect x="1331.3333333333333" y="140.0" width="48.66666666666667" height="210.0" fill="#059669" stroke="none" rx="10" ry="10" />
+<text x="1355.6666666666665" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">SETA AW8 T7 Half-Fill</text>
+<text x="1355.6666666666665" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">196</text>
+</svg>

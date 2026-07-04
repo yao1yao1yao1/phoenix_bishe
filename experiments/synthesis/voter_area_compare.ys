@@ -1,0 +1,22 @@
+# Standalone ATMR voter synthesis comparison.
+#
+# Run from the repository root:
+#   yosys -s experiments/synthesis/voter_area_compare.ys
+#
+# This primary flow intentionally avoids ABC and external technology libraries so
+# the output is a generic logic proxy. Optional ABC-mapped runs are launched by
+# experiments/synthesis/run_voter_synthesis.sh when yosys-abc is available.
+
+read_verilog experiments/synthesis/voter_full_32bit_standalone.v
+synth -noabc -top voter_full_32bit_standalone
+tee -o experiments/synthesis/results/full_32bit_stat.txt stat -width
+design -reset
+
+read_verilog experiments/synthesis/voter_seg_original_standalone.v
+synth -noabc -top voter_seg_original_standalone
+tee -o experiments/synthesis/results/seg_original_stat.txt stat -width
+design -reset
+
+read_verilog experiments/synthesis/voter_seg_light_wrap_standalone.v
+synth -noabc -top voter_seg_light_wrap_standalone
+tee -o experiments/synthesis/results/seg_light_wrap_stat.txt stat -width

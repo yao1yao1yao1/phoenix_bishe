@@ -1,0 +1,35 @@
+COMMAND: iverilog -IModules -o /tmp/alu_atmr_fault_tb.vvp Modules/Arithmetic_Logic_Unit_ATMR_Fault_Injection_Testbench.v
+COMMAND: vvp /tmp/alu_atmr_fault_tb.vvp
+VCD info: dumpfile Arithmetic_Logic_Unit_ATMR_Fault_Injection_Testbench.vcd opened for output.
+[segmented_high_bit_fault_rejected] voter_mode=segmented_voter lane0=0x00000123 lane1=0x00010123 lane2=0x00000130 high_eq=0/1/0 low_diff=0/13/13 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000123
+[segmented_low_bit_fault_tolerated] voter_mode=segmented_voter lane0=0x00000120 lane1=0x00000128 lane2=0x00000180 high_eq=1/1/1 low_diff=8/96/88 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x00000120
+[segmented_low_bit_fault_over_threshold] voter_mode=segmented_voter lane0=0x00000120 lane1=0x00000130 lane2=0x00000300 high_eq=1/0/0 low_diff=16/32/48 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000120
+[light_wrap_low_bit_fault_tolerated] voter_mode=seg_high_adj_wrap_light lane0=0x00000120 lane1=0x00000128 lane2=0x00000180 high_eq=1/1/1 low_diff=8/96/88 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x00000120
+[light_wrap_low_bit_fault_over_threshold] voter_mode=seg_high_adj_wrap_light lane0=0x00000120 lane1=0x00000130 lane2=0x00000300 high_eq=1/0/0 low_diff=16/32/48 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000120
+[light_wrap_high_bit_fault_rejected] voter_mode=seg_high_adj_wrap_light lane0=0x00000123 lane1=0x00040123 lane2=0x00000130 high_eq=0/1/0 low_diff=0/13/13 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000123
+[light_wrap_boundary_small_deviation_tolerated] voter_mode=seg_high_adj_wrap_light lane0=0x00000100 lane1=0x000000ff lane2=0x00000300 high_eq=0/0/0 low_diff=255/0/255 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x00000100
+[light_wrap_adjacent_non_boundary_fault_rejected] voter_mode=seg_high_adj_wrap_light lane0=0x00000100 lane1=0x00000000 lane2=0x00000300 high_eq=0/0/0 low_diff=0/0/0 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000100
+[segmented_double_lane_high_fault_limit] voter_mode=segmented_voter lane0=0x00000123 lane1=0x00020123 lane2=0x00020123 high_eq=0/0/1 low_diff=0/0/0 seg_agree=0/0/1 decision=exact_majority output=0x00020123
+ATMR_FAULT_DEBUG scenario=triple_accurate_lane0_fault csr=0x00000605 ref_sel=3 strict=0 seg=0 threshold=0 lane0=0x00000077 lane1=0x00000037 lane2=0x00000037 exact_majority_hit=1 reference_pair_agrees=0 effective_reference_pair_agrees=0 effective_any_pair_agrees=1 median=0x00000037 vote=0x00000037 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[triple_accurate_lane0_fault] lane=0 fault_mask=0x00000040 healthy_out=0x00000037 voted_out=0x00000037
+ATMR_FAULT_DEBUG scenario=triple_accurate_lane1_fault csr=0x00000605 ref_sel=3 strict=0 seg=0 threshold=0 lane0=0x00000037 lane1=0x00000837 lane2=0x00000037 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000037 vote=0x00000037 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[triple_accurate_lane1_fault] lane=1 fault_mask=0x00000800 healthy_out=0x00000037 voted_out=0x00000037
+ATMR_FAULT_DEBUG scenario=triple_accurate_lane2_fault csr=0x00000605 ref_sel=3 strict=0 seg=0 threshold=0 lane0=0x00000037 lane1=0x00000037 lane2=0x04000037 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000037 vote=0x00000037 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[triple_accurate_lane2_fault] lane=2 fault_mask=0x04000000 healthy_out=0x00000037 voted_out=0x00000037
+[mixed_atmr_consensus] consensus vector found: a=0x00000001 b=0x00000002 sum=0x00000003
+ATMR_FAULT_DEBUG scenario=mixed_atmr_lane0_fault csr=0xff080725 ref_sel=3 strict=0 seg=0 threshold=8 lane0=0x00000103 lane1=0x00000003 lane2=0x00000003 exact_majority_hit=1 reference_pair_agrees=0 effective_reference_pair_agrees=0 effective_any_pair_agrees=1 median=0x00000003 vote=0x00000003 decision=exact_majority fault_flag=0 exact_lane_outlier=1
+[mixed_atmr_lane0_fault] lane=0 fault_mask=0x00000100 healthy_out=0x00000003 voted_out=0x00000003
+ATMR_FAULT_DEBUG scenario=mixed_atmr_lane1_fault csr=0xff080725 ref_sel=3 strict=0 seg=0 threshold=8 lane0=0x00000003 lane1=0x00010003 lane2=0x00000003 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000003 vote=0x00000003 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[mixed_atmr_lane1_fault] lane=1 fault_mask=0x00010000 healthy_out=0x00000003 voted_out=0x00000003
+ATMR_FAULT_DEBUG scenario=mixed_atmr_lane2_fault csr=0xff080725 ref_sel=3 strict=0 seg=0 threshold=8 lane0=0x00000003 lane1=0x00000003 lane2=0x10000003 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000003 vote=0x00000003 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[mixed_atmr_lane2_fault] lane=2 fault_mask=0x10000000 healthy_out=0x00000003 voted_out=0x00000003
+[fatmr_consensus] consensus vector found: a=0x00000001 b=0x00000002 sum=0x00000003
+ATMR_FAULT_DEBUG scenario=fatmr_lane0_fault csr=0xff080135 ref_sel=0 strict=0 seg=0 threshold=8 lane0=0x00000007 lane1=0x00000003 lane2=0x00000003 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000003 vote=0x00000003 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[fatmr_lane0_fault] lane=0 fault_mask=0x00000004 healthy_out=0x00000003 voted_out=0x00000003
+ATMR_FAULT_DEBUG scenario=fatmr_lane1_fault csr=0xff080135 ref_sel=0 strict=0 seg=0 threshold=8 lane0=0x00000003 lane1=0x00000403 lane2=0x00000003 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000003 vote=0x00000003 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[fatmr_lane1_fault] lane=1 fault_mask=0x00000400 healthy_out=0x00000003 voted_out=0x00000003
+ATMR_FAULT_DEBUG scenario=fatmr_lane2_fault csr=0xff080135 ref_sel=0 strict=0 seg=0 threshold=8 lane0=0x00000003 lane1=0x00000003 lane2=0x00800003 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0x00000003 vote=0x00000003 decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[fatmr_lane2_fault] lane=2 fault_mask=0x00800000 healthy_out=0x00000003 voted_out=0x00000003
+ATMR_FAULT_DEBUG scenario=triple_accurate_double_fault_limit csr=0x00000605 ref_sel=3 strict=0 seg=0 threshold=0 lane0=0xdeadbeef lane1=0xdeadbeef lane2=0x00000037 exact_majority_hit=1 reference_pair_agrees=1 effective_reference_pair_agrees=1 effective_any_pair_agrees=1 median=0xdeadbeef vote=0xdeadbeef decision=exact_majority fault_flag=0 exact_lane_outlier=0
+[triple_accurate_double_fault_limit] double fault forced lane0/lane1 to 0xdeadbeef, voted_out=0xdeadbeef
+ATMR fault injection test passed.

@@ -1,0 +1,3 @@
+VCD info: dumpfile SETA_AW8_T7_Half_Fill_Search_Testbench.vcd opened for output.
+SETA AW8 T7 half-fill search test passed.
+Modules/SETA_AW8_T7_Half_Fill_Search_Testbench.v:159: $finish called at 10005 (1ns)

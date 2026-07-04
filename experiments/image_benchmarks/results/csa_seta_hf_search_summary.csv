@@ -1,0 +1,4 @@
+method,MAE,NMAE,PSNR,SSIM,MaxAE,Changed_Pixel_Ratio,Pixels_within_1_LSB,case_wins_vs_csa,benchmark_wins_vs_csa,notes
+CSA aggressive,22.951900,0.090007,34.712362,0.688680,107.571429,0.457779,0.573285,0,0,baseline
+SETA-Base,37.641846,0.147615,34.951680,0.697056,107.412698,0.454245,0.602400,39,3,"host-side image benchmark evaluation, not RTL simulation; original fill1/all_or SETA baseline (AW=8, T=7); ALU single-path CSR class maps to alucsr=0x3."
+SETA-HF-Search,35.980659,0.141101,30.039253,0.701837,114.142857,0.512188,0.495927,31,2,"host-side image benchmark evaluation, not RTL simulation; search-aligned half-fill-Z6 model; trigger=1 => {approx_base[7], 1'b1, 6'b000000}; no KeepLow results used in the main comparison."

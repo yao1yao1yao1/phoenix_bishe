@@ -1,0 +1,32 @@
+phoeniX Host-Side ALU Approximation Evaluator
+Input image: 16x16 synthetic grayscale pattern
+Kernel: 3x3 box blur, output pixels: 196
+Acceptance threshold: MAE <= 0.900, NMAE <= 0.35%, MaxAE <= 6, Changed <= 55.00%
+
+Profile aggressive (alucsr = 0x1)
+  MAE = 25.831 gray levels
+  NMAE = 10.13% of full scale
+  MaxAE = 91 gray levels
+  Changed pixels = 99.48%
+  Pixels within 1 LSB = 3.57%
+  Verdict = REJECT
+
+Profile medium (alucsr = 0xf9)
+  MAE = 20.974 gray levels
+  NMAE = 8.22% of full scale
+  MaxAE = 89 gray levels
+  Changed pixels = 80.61%
+  Pixels within 1 LSB = 19.38%
+  Verdict = REJECT
+
+Profile conservative (alucsr = 0x7f9)
+  MAE = 0.000 gray levels
+  NMAE = 0.00% of full scale
+  MaxAE = 0 gray levels
+  Changed pixels = 0.00%
+  Pixels within 1 LSB = 100.00%
+  Verdict = ACCEPT
+
+Guideline:
+  ACCEPT here means the approximation is visually mild for this blur-style preprocessing workload.
+  For restoration, scientific imaging, or downstream-sensitive pipelines, tighten the thresholds.

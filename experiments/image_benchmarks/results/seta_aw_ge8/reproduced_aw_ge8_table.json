@@ -1,0 +1,342 @@
+{
+  "image_count": 9,
+  "benchmark_count": 7,
+  "total_cases": 63,
+  "images": [
+    "gradient_16",
+    "checkerboard_16",
+    "random_noise_16",
+    "gradient_32",
+    "checkerboard_32",
+    "random_noise_32",
+    "gradient_64",
+    "checkerboard_64",
+    "random_noise_64"
+  ],
+  "benchmarks": [
+    "box_blur_3x3",
+    "gaussian_blur_3x3",
+    "sharpening_3x3",
+    "sharpening_5x5",
+    "sobel_edge",
+    "laplacian_filter",
+    "thresholding"
+  ],
+  "configs": {
+    "csa_aggressive": {
+      "aw": null,
+      "fill": null,
+      "low_mode": null,
+      "compensation": null,
+      "global": {
+        "cases": 63,
+        "avg_mae": 22.951900421626984,
+        "avg_nmae": 0.09000745263383135,
+        "avg_mse": 2956.0056036086307,
+        "avg_psnr": 34.712362215993025,
+        "avg_ssim": 0.6886795519692608,
+        "avg_maxae": 107.57142857142857,
+        "avg_changed_ratio": 0.4577791728670635,
+        "avg_within1_ratio": 0.5732848152281746
+      },
+      "benchmark_summary": {
+        "box_blur_3x3": {
+          "benchmark": "box_blur_3x3",
+          "benchmark_label": "3x3 Box Blur",
+          "avg_mae": 17.776041666666668,
+          "avg_nmae": 0.06970996732026143,
+          "avg_mse": 749.5298394097222,
+          "avg_psnr": 25.543608370141797,
+          "avg_ssim": 0.6631367565901728,
+          "avg_maxae": 68.44444444444444,
+          "avg_changed_ratio": 0.809326171875,
+          "avg_within1_ratio": 0.2769097222222222
+        },
+        "gaussian_blur_3x3": {
+          "benchmark": "gaussian_blur_3x3",
+          "benchmark_label": "3x3 Gaussian Blur",
+          "avg_mae": 8.531629774305555,
+          "avg_nmae": 0.03345737166394336,
+          "avg_mse": 151.76920572916666,
+          "avg_psnr": 29.911877879850245,
+          "avg_ssim": 0.8679098667852743,
+          "avg_maxae": 34.22222222222222,
+          "avg_changed_ratio": 0.7945421006944444,
+          "avg_within1_ratio": 0.3329535590277778
+        },
+        "sharpening_3x3": {
+          "benchmark": "sharpening_3x3",
+          "benchmark_label": "3x3 Sharpening",
+          "avg_mae": 26.611572265625,
+          "avg_nmae": 0.1043591069240196,
+          "avg_mse": 2682.2812771267363,
+          "avg_psnr": 34.77707178737566,
+          "avg_ssim": 0.685799721871323,
+          "avg_maxae": 157.66666666666666,
+          "avg_changed_ratio": 0.4160427517361111,
+          "avg_within1_ratio": 0.5846354166666666
+        },
+        "sharpening_5x5": {
+          "benchmark": "sharpening_5x5",
+          "benchmark_label": "5x5 Sharpening",
+          "avg_mae": 14.766981336805555,
+          "avg_nmae": 0.05790973073257081,
+          "avg_mse": 3038.975151909722,
+          "avg_psnr": 34.44505525784856,
+          "avg_ssim": 0.6568315803935333,
+          "avg_maxae": 170.0,
+          "avg_changed_ratio": 0.0856662326388889,
+          "avg_within1_ratio": 0.9146050347222222
+        },
+        "sobel_edge": {
+          "benchmark": "sobel_edge",
+          "benchmark_label": "Sobel Edge Detection",
+          "avg_mae": 54.35986328125,
+          "avg_nmae": 0.21317593443627447,
+          "avg_mse": 8361.613932291666,
+          "avg_psnr": 18.505610028043705,
+          "avg_ssim": 0.4170567703211615,
+          "avg_maxae": 154.66666666666666,
+          "avg_changed_ratio": 0.5218641493055556,
+          "avg_within1_ratio": 0.4802788628472222
+        },
+        "laplacian_filter": {
+          "benchmark": "laplacian_filter",
+          "benchmark_label": "Laplacian Filter",
+          "avg_mae": 38.617214626736114,
+          "avg_nmae": 0.15144005735974947,
+          "avg_mse": 5707.869818793402,
+          "avg_psnr": 19.803312188691272,
+          "avg_ssim": 0.5300221678233608,
+          "avg_maxae": 168.0,
+          "avg_changed_ratio": 0.5770128038194444,
+          "avg_within1_ratio": 0.4236111111111111
+        },
+        "thresholding": {
+          "benchmark": "thresholding",
+          "benchmark_label": "Thresholding (Negative Control)",
+          "avg_mae": 0.0,
+          "avg_nmae": 0.0,
+          "avg_mse": 0.0,
+          "avg_psnr": 80.0,
+          "avg_ssim": 1.0,
+          "avg_maxae": 0.0,
+          "avg_changed_ratio": 0.0,
+          "avg_within1_ratio": 1.0
+        }
+      }
+    },
+    "original_seta": {
+      "aw": 8,
+      "fill": "fill1",
+      "low_mode": "all_or",
+      "compensation": 0,
+      "global": {
+        "cases": 63,
+        "avg_mae": 37.641845703125,
+        "avg_nmae": 0.14761508118872552,
+        "avg_mse": 6651.103790767609,
+        "avg_psnr": 34.95168027104072,
+        "avg_ssim": 0.6970564053567433,
+        "avg_maxae": 107.41269841269842,
+        "avg_changed_ratio": 0.4542449466765873,
+        "avg_within1_ratio": 0.6023995535714286
+      },
+      "benchmark_summary": {
+        "box_blur_3x3": {
+          "benchmark": "box_blur_3x3",
+          "benchmark_label": "3x3 Box Blur",
+          "avg_mae": 30.13506401909722,
+          "avg_nmae": 0.11817672164351853,
+          "avg_mse": 2106.2822536892363,
+          "avg_psnr": 27.909513149711675,
+          "avg_ssim": 0.6812960186332613,
+          "avg_maxae": 65.77777777777777,
+          "avg_changed_ratio": 0.7778049045138888,
+          "avg_within1_ratio": 0.3481174045138889
+        },
+        "gaussian_blur_3x3": {
+          "benchmark": "gaussian_blur_3x3",
+          "benchmark_label": "3x3 Gaussian Blur",
+          "avg_mae": 8.27761501736111,
+          "avg_nmae": 0.032461235362200434,
+          "avg_mse": 157.48963758680554,
+          "avg_psnr": 34.079552315171895,
+          "avg_ssim": 0.8967449519459308,
+          "avg_maxae": 29.11111111111111,
+          "avg_changed_ratio": 0.7628309461805556,
+          "avg_within1_ratio": 0.3843587239583333
+        },
+        "sharpening_3x3": {
+          "benchmark": "sharpening_3x3",
+          "benchmark_label": "3x3 Sharpening",
+          "avg_mae": 61.75244140625,
+          "avg_nmae": 0.24216643688725492,
+          "avg_mse": 10266.113932291666,
+          "avg_psnr": 20.975438118823128,
+          "avg_ssim": 0.6254666665982799,
+          "avg_maxae": 164.55555555555554,
+          "avg_changed_ratio": 0.4680989583333333,
+          "avg_within1_ratio": 0.5329318576388888
+        },
+        "sharpening_5x5": {
+          "benchmark": "sharpening_5x5",
+          "benchmark_label": "5x5 Sharpening",
+          "avg_mae": 33.12757703993056,
+          "avg_nmae": 0.12991206682325707,
+          "avg_mse": 8227.555908203125,
+          "avg_psnr": 32.39393062405601,
+          "avg_ssim": 0.7259695165056189,
+          "avg_maxae": 170.0,
+          "avg_changed_ratio": 0.1415744357638889,
+          "avg_within1_ratio": 0.8585611979166666
+        },
+        "sobel_edge": {
+          "benchmark": "sobel_edge",
+          "benchmark_label": "Sobel Edge Detection",
+          "avg_mae": 38.93052842881944,
+          "avg_nmae": 0.1526687389365468,
+          "avg_mse": 5152.274332682292,
+          "avg_psnr": 26.37043070882201,
+          "avg_ssim": 0.4480586934750332,
+          "avg_maxae": 152.22222222222223,
+          "avg_changed_ratio": 0.4727105034722222,
+          "avg_within1_ratio": 0.5801595052083334
+        },
+        "laplacian_filter": {
+          "benchmark": "laplacian_filter",
+          "benchmark_label": "Laplacian Filter",
+          "avg_mae": 91.26969401041667,
+          "avg_nmae": 0.3579203686683007,
+          "avg_mse": 20648.01047092014,
+          "avg_psnr": 22.93289698070029,
+          "avg_ssim": 0.5018589903390791,
+          "avg_maxae": 170.22222222222223,
+          "avg_changed_ratio": 0.5566948784722222,
+          "avg_within1_ratio": 0.5126681857638888
+        },
+        "thresholding": {
+          "benchmark": "thresholding",
+          "benchmark_label": "Thresholding (Negative Control)",
+          "avg_mae": 0.0,
+          "avg_nmae": 0.0,
+          "avg_mse": 0.0,
+          "avg_psnr": 80.0,
+          "avg_ssim": 1.0,
+          "avg_maxae": 0.0,
+          "avg_changed_ratio": 0.0,
+          "avg_within1_ratio": 1.0
+        }
+      }
+    },
+    "seta_half_fill": {
+      "aw": 8,
+      "fill": "half_fill",
+      "low_mode": "all_or",
+      "compensation": 0,
+      "global": {
+        "cases": 63,
+        "avg_mae": 35.98065863715278,
+        "avg_nmae": 0.14110062210648147,
+        "avg_mse": 5672.2108406188,
+        "avg_psnr": 30.039253012896847,
+        "avg_ssim": 0.7018367719516234,
+        "avg_maxae": 114.14285714285714,
+        "avg_changed_ratio": 0.5121876550099206,
+        "avg_within1_ratio": 0.49592711433531744
+      },
+      "benchmark_summary": {
+        "box_blur_3x3": {
+          "benchmark": "box_blur_3x3",
+          "benchmark_label": "3x3 Box Blur",
+          "avg_mae": 30.60256618923611,
+          "avg_nmae": 0.12001006348720046,
+          "avg_mse": 1963.893527560764,
+          "avg_psnr": 21.361948401074873,
+          "avg_ssim": 0.6843584310540852,
+          "avg_maxae": 65.66666666666667,
+          "avg_changed_ratio": 0.9423556857638888,
+          "avg_within1_ratio": 0.06705729166666667
+        },
+        "gaussian_blur_3x3": {
+          "benchmark": "gaussian_blur_3x3",
+          "benchmark_label": "3x3 Gaussian Blur",
+          "avg_mae": 8.73974609375,
+          "avg_nmae": 0.03427351409313725,
+          "avg_mse": 146.01584201388889,
+          "avg_psnr": 29.390476783364704,
+          "avg_ssim": 0.9010847226272942,
+          "avg_maxae": 29.666666666666668,
+          "avg_changed_ratio": 0.9303927951388888,
+          "avg_within1_ratio": 0.1059841579861111
+        },
+        "sharpening_3x3": {
+          "benchmark": "sharpening_3x3",
+          "benchmark_label": "3x3 Sharpening",
+          "avg_mae": 57.455105251736114,
+          "avg_nmae": 0.22531413824210242,
+          "avg_mse": 8690.669514973959,
+          "avg_psnr": 21.519161768880636,
+          "avg_ssim": 0.6436146139586789,
+          "avg_maxae": 155.77777777777777,
+          "avg_changed_ratio": 0.4868435329861111,
+          "avg_within1_ratio": 0.5146484375
+        },
+        "sharpening_5x5": {
+          "benchmark": "sharpening_5x5",
+          "benchmark_label": "5x5 Sharpening",
+          "avg_mae": 31.17819552951389,
+          "avg_nmae": 0.12226743344907406,
+          "avg_mse": 7277.781765407986,
+          "avg_psnr": 32.772158048485025,
+          "avg_ssim": 0.7323142144677277,
+          "avg_maxae": 170.0,
+          "avg_changed_ratio": 0.14710828993055555,
+          "avg_within1_ratio": 0.8533257378472222
+        },
+        "sobel_edge": {
+          "benchmark": "sobel_edge",
+          "benchmark_label": "Sobel Edge Detection",
+          "avg_mae": 36.32823350694444,
+          "avg_nmae": 0.14246366081154685,
+          "avg_mse": 4087.3967556423613,
+          "avg_psnr": 13.63334258149751,
+          "avg_ssim": 0.4432246466851177,
+          "avg_maxae": 186.77777777777777,
+          "avg_changed_ratio": 0.4933268229166667,
+          "avg_within1_ratio": 0.5137803819444444
+        },
+        "laplacian_filter": {
+          "benchmark": "laplacian_filter",
+          "benchmark_label": "Laplacian Filter",
+          "avg_mae": 87.56076388888889,
+          "avg_nmae": 0.3433755446623094,
+          "avg_mse": 17539.71847873264,
+          "avg_psnr": 11.597683506975194,
+          "avg_ssim": 0.5082607748684617,
+          "avg_maxae": 191.11111111111111,
+          "avg_changed_ratio": 0.5852864583333334,
+          "avg_within1_ratio": 0.4166937934027778
+        },
+        "thresholding": {
+          "benchmark": "thresholding",
+          "benchmark_label": "Thresholding (Negative Control)",
+          "avg_mae": 0.0,
+          "avg_nmae": 0.0,
+          "avg_mse": 0.0,
+          "avg_psnr": 80.0,
+          "avg_ssim": 1.0,
+          "avg_maxae": 0.0,
+          "avg_changed_ratio": 0.0,
+          "avg_within1_ratio": 1.0
+        }
+      },
+      "comparison_vs_csa": {
+        "win_cases_by_mae": 31,
+        "total_cases": 63,
+        "benchmark_win_count": 2,
+        "total_benchmarks": 7
+      }
+    }
+  }
+}

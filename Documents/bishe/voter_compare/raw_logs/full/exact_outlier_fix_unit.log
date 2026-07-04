@@ -1,0 +1,12 @@
+VCD info: dumpfile atmr_majority_voter_exact_outlier_tb.vcd opened for output.
+[case1_exact_majority_unchanged] seg=0 strict=0 ref_sel=0 lane0=0x00000100 lane1=0x00000100 lane2=0x00000108 close=1/1/1 outlier=0 decision=exact_majority vote=0x00000100
+[case2_single_exact_supported] seg=0 strict=0 ref_sel=3 lane0=0x00000200 lane1=0x00000204 lane2=0x00001000 close=1/0/0 outlier=0 decision=full_reference_agreement vote=0x00000200
+[case3_exact_lane_high_side_outlier] seg=0 strict=0 ref_sel=0 lane0=0x00001000 lane1=0x00000205 lane2=0x00000209 close=0/0/1 outlier=1 decision=full_median_fallback vote=0x00000209
+[case4_exact_lane_low_side_outlier] seg=0 strict=0 ref_sel=0 lane0=0x00000010 lane1=0x00000205 lane2=0x00000209 close=0/0/1 outlier=1 decision=full_median_fallback vote=0x00000205
+[case5_strict_blocks_faulty_exact_reference] seg=0 strict=1 ref_sel=3 lane0=0x00001000 lane1=0x00000205 lane2=0x00000209 close=0/0/1 outlier=1 decision=full_median_fallback vote=0x00000209
+[case6_all_far_apart_no_false_outlier] seg=0 strict=0 ref_sel=3 lane0=0x00000100 lane1=0x00000400 lane2=0x00000800 close=0/0/0 outlier=0 decision=accurate_lane_fallback vote=0x00000100
+[case7_two_exact_lanes_keep_majority] seg=0 strict=0 ref_sel=3 lane0=0x00000300 lane1=0x00000300 lane2=0x00000308 close=1/1/1 outlier=0 decision=exact_majority vote=0x00000300
+[case8_segmented_mode_guard_blocks_exact_fallback] seg=1 strict=0 ref_sel=0 lane0=0x00001000 lane1=0x000000ff lane2=0x00000101 close=0/0/1 outlier=1 decision=full_median_fallback vote=0x00000101
+ATMR EXACT LANE OUTLIER FIX TEST PASSED
+
+EXIT_CODE=0

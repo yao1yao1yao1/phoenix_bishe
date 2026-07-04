@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640">
+<rect x="0" y="0" width="1180" height="640" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Sobel Edge Detection: SSIM</text>
+<text x="36.00" y="72.00" font-size="14" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Directional edge extraction; uses signed accumulation and post-magnitude addition.</text>
+<rect x="58.00" y="96.00" width="1076.00" height="452.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="12.00" />
+<line x1="76.00" y1="520.00" x2="1116.00" y2="520.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="64.00" y="524.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.00</text>
+<line x1="76.00" y1="440.00" x2="1116.00" y2="440.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="64.00" y="444.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.22</text>
+<line x1="76.00" y1="360.00" x2="1116.00" y2="360.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="64.00" y="364.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.45</text>
+<line x1="76.00" y1="280.00" x2="1116.00" y2="280.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="64.00" y="284.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.67</text>
+<line x1="76.00" y1="200.00" x2="1116.00" y2="200.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="64.00" y="204.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0.90</text>
+<line x1="76.00" y1="120.00" x2="1116.00" y2="120.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="64.00" y="124.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1.12</text>
+<rect x="94.00" y="162.86" width="128.00" height="357.14" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2" rx="8.00" />
+<text x="158.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ATMR 2E1S</text>
+<text x="158.00" y="154.86" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.000</text>
+<rect x="240.00" y="254.91" width="128.00" height="265.09" fill="#d97706" stroke="#d97706" stroke-width="1.2" rx="8.00" />
+<text x="304.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ATMR E+CSA-aggr+SETA</text>
+<text x="304.00" y="246.91" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.742</text>
+<rect x="386.00" y="162.86" width="128.00" height="357.14" fill="#4338ca" stroke="#4338ca" stroke-width="1.2" rx="8.00" />
+<text x="450.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ATMR E+CSA-safe+SETA</text>
+<text x="450.00" y="154.86" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.000</text>
+<rect x="532.00" y="371.05" width="128.00" height="148.95" fill="#d94841" stroke="#d94841" stroke-width="1.2" rx="8.00" />
+<text x="596.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">CSA Aggressive</text>
+<text x="596.00" y="363.05" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.417</text>
+<rect x="678.00" y="162.86" width="128.00" height="357.14" fill="#64748b" stroke="#64748b" stroke-width="1.2" rx="8.00" />
+<text x="742.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">CSA Safe</text>
+<text x="742.00" y="154.86" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.000</text>
+<rect x="824.00" y="162.86" width="128.00" height="357.14" fill="#155e75" stroke="#155e75" stroke-width="1.2" rx="8.00" />
+<text x="888.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Exact</text>
+<text x="888.00" y="154.86" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">1.000</text>
+<rect x="970.00" y="359.98" width="128.00" height="160.02" fill="#0f766e" stroke="#0f766e" stroke-width="1.2" rx="8.00" />
+<text x="1034.00" y="544.00" font-size="11" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Single SETA</text>
+<text x="1034.00" y="351.98" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0.448</text>
+<text x="24.00" y="320.00" font-size="14" fill="#334155" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SSIM</text>
+</svg>

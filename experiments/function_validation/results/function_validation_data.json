@@ -1,0 +1,771 @@
+{
+  "environment": {
+    "repo_path": "/home/zyao/phoeniX-main",
+    "iverilog_version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+    "vvp_version": "Icarus Verilog runtime version 13.0 (stable) (v13_0)",
+    "python_version": "Python 3.8.10",
+    "os_info": "Linux-5.15.0-139-generic-x86_64-with-glibc2.29",
+    "run_start": "2026-05-06 18:58:15 PDT",
+    "run_end": "2026-05-06 19:04:46 PDT",
+    "run_duration": "0:06:31.120317",
+    "generated_at": "2026-05-06 19:14:47 PDT"
+  },
+  "raw_logs": [
+    {
+      "name": "alu_atmr_fault_tb.log",
+      "path": "experiments/function_validation/raw_logs/alu_atmr_fault_tb.log",
+      "size_bytes": 6951,
+      "modified_time": "2026-05-06 18:58:15 PDT"
+    },
+    {
+      "name": "alu_atmr_hf_tb.log",
+      "path": "experiments/function_validation/raw_logs/alu_atmr_hf_tb.log",
+      "size_bytes": 6341,
+      "modified_time": "2026-05-06 19:04:46 PDT"
+    },
+    {
+      "name": "alu_atmr_tb.log",
+      "path": "experiments/function_validation/raw_logs/alu_atmr_tb.log",
+      "size_bytes": 6307,
+      "modified_time": "2026-05-06 19:04:46 PDT"
+    },
+    {
+      "name": "alu_seta_hf_mode_tb.log",
+      "path": "experiments/function_validation/raw_logs/alu_seta_hf_mode_tb.log",
+      "size_bytes": 740,
+      "modified_time": "2026-05-06 19:02:09 PDT"
+    },
+    {
+      "name": "alu_seta_hf_search_tb.log",
+      "path": "experiments/function_validation/raw_logs/alu_seta_hf_search_tb.log",
+      "size_bytes": 737,
+      "modified_time": "2026-05-06 19:01:00 PDT"
+    },
+    {
+      "name": "alu_seta_tb.log",
+      "path": "experiments/function_validation/raw_logs/alu_seta_tb.log",
+      "size_bytes": 627,
+      "modified_time": "2026-05-06 18:58:15 PDT"
+    },
+    {
+      "name": "full_voter_outlier_tb.log",
+      "path": "experiments/function_validation/raw_logs/full_voter_outlier_tb.log",
+      "size_bytes": 4090,
+      "modified_time": "2026-05-06 18:59:15 PDT"
+    },
+    {
+      "name": "segmented_voter_tb.log",
+      "path": "experiments/function_validation/raw_logs/segmented_voter_tb.log",
+      "size_bytes": 1482,
+      "modified_time": "2026-05-06 18:58:15 PDT"
+    },
+    {
+      "name": "seta_aw8_hf_search_tb.log",
+      "path": "experiments/function_validation/raw_logs/seta_aw8_hf_search_tb.log",
+      "size_bytes": 1309,
+      "modified_time": "2026-05-06 18:58:15 PDT"
+    },
+    {
+      "name": "seta_aw8_hf_tb.log",
+      "path": "experiments/function_validation/raw_logs/seta_aw8_hf_tb.log",
+      "size_bytes": 872,
+      "modified_time": "2026-05-06 19:01:00 PDT"
+    }
+  ],
+  "testbench_results": [
+    {
+      "verification_item": "SETA / CSA / accurate ALU selection",
+      "testbench": "Arithmetic_Logic_Unit_SETA_Testbench.v",
+      "command": "iverilog -IModules -o /tmp/alu_seta_tb.vvp Modules/Arithmetic_Logic_Unit_SETA_Testbench.v && vvp /tmp/alu_seta_tb.vvp",
+      "expected_result": "Accurate / CSA / SETA paths are selected correctly; trigger bit i=7 is observable.",
+      "actual_result": "PASS token 'SETA integration test passed.' found; log contains accurate_adder, approx_csa, seta_adder, seta_trigger_i7.",
+      "status": "PASS",
+      "notes": "Covers CSR=0x0, 0x1, 0x3 on the default ALU build."
+    },
+    {
+      "verification_item": "SETA-HF-Search direct module",
+      "testbench": "SETA_AW8_T7_Half_Fill_Search_Testbench.v",
+      "command": "iverilog -IModules -o /tmp/seta_aw8_hf_search_tb.vvp Modules/SETA_AW8_T7_Half_Fill_Search_Testbench.v && vvp /tmp/seta_aw8_hf_search_tb.vvp",
+      "expected_result": "Deterministic trigger cases plus randomized regression should match the search reference model.",
+      "actual_result": "PASS token 'SETA AW8 T7 half-fill search test passed.' found; log reports 5 deterministic cases and random_cases_passed=10000.",
+      "status": "PASS",
+      "notes": "Standalone module validation for the AW8_T7 half-fill-search / Z6 variant."
+    },
+    {
+      "verification_item": "ATMR integrated ALU / voter flow",
+      "testbench": "Arithmetic_Logic_Unit_ATMR_Testbench.v",
+      "command": "iverilog -IModules -o /tmp/alu_atmr_tb.vvp Modules/Arithmetic_Logic_Unit_ATMR_Testbench.v && vvp /tmp/alu_atmr_tb.vvp",
+      "expected_result": "ATMR exact-majority, segmented, strict, F-ATMR, and integration debug signals should be exercised.",
+      "actual_result": "PASS token 'ATMR integration test passed.' found; log contains ATMR_DEBUG lines and segmented/full-voter case prints.",
+      "status": "PASS",
+      "notes": "Default build uses the original SETA path for circuit 2; ATMR_DEBUG prints a derived fault_flag because the default ALU build does not expose a top-level fault_flag port."
+    },
+    {
+      "verification_item": "ATMR fault injection",
+      "testbench": "Arithmetic_Logic_Unit_ATMR_Fault_Injection_Testbench.v",
+      "command": "iverilog -IModules -o /tmp/alu_atmr_fault_tb.vvp Modules/Arithmetic_Logic_Unit_ATMR_Fault_Injection_Testbench.v && vvp /tmp/alu_atmr_fault_tb.vvp",
+      "expected_result": "Single-lane fault masking and the double-fault limit should be observable.",
+      "actual_result": "PASS token 'ATMR fault injection test passed.' found; log contains 9 single-lane ATMR_FAULT_DEBUG entries and one double-fault negative control.",
+      "status": "PASS",
+      "notes": "Includes triple-accurate TMR, mixed ATMR, F-ATMR, and double-fault negative-control cases; ATMR_FAULT_DEBUG prints a derived fault_flag from decision_type."
+    },
+    {
+      "verification_item": "Standalone segmented_error_tolerant_voter",
+      "testbench": "segmented_error_tolerant_voter_tb.v",
+      "command": "iverilog -IModules -o /tmp/seg_voter_tb.vvp Modules/segmented_error_tolerant_voter_tb.v && vvp /tmp/seg_voter_tb.vvp",
+      "expected_result": "Required PASS banner plus 8 standalone cases covering segmented agree / outlier / strict cases.",
+      "actual_result": "PASS token 'SEGMENTED VOTER TEST PASSED' found.",
+      "status": "PASS",
+      "notes": "Required user-visible PASS string is present in the raw log."
+    },
+    {
+      "verification_item": "Full voter exact-lane-outlier regression",
+      "testbench": "atmr_majority_voter_exact_outlier_tb.v",
+      "command": "iverilog -IModules -o /tmp/atmr_majority_voter_exact_outlier_tb.vvp Modules/atmr_majority_voter_exact_outlier_tb.v && vvp /tmp/atmr_majority_voter_exact_outlier_tb.vvp",
+      "expected_result": "8 explicit cases for exact-majority, outlier, strict, and accurate-fallback behaviors.",
+      "actual_result": "PASS token 'ATMR EXACT LANE OUTLIER FIX TEST PASSED' found.",
+      "status": "PASS",
+      "notes": "Stored together with the compare regression in full_voter_outlier_tb.log."
+    },
+    {
+      "verification_item": "Full voter compare regression",
+      "testbench": "Arithmetic_Logic_Unit_ATMR_Voter_Compare_Testbench.v",
+      "command": "iverilog -IModules -o /tmp/alu_atmr_voter_compare_tb.vvp Modules/Arithmetic_Logic_Unit_ATMR_Voter_Compare_Testbench.v && vvp /tmp/alu_atmr_voter_compare_tb.vvp",
+      "expected_result": "9 case rows plus UNIT_SUMMARY for the full_32bit_voter path.",
+      "actual_result": "PASS token 'ATMR VOTER COMPARE UNIT TEST PASSED' found; UNIT_SUMMARY reports total=9 passed=9 failed=0.",
+      "status": "PASS",
+      "notes": "A minimal Icarus-compatibility patch was applied to the testbench function signature; DUT logic was unchanged."
+    },
+    {
+      "verification_item": "SETA-HF direct module (supplementary)",
+      "testbench": "SETA_AW8_T7_Half_Fill_Testbench.v",
+      "command": "iverilog -IModules -o /tmp/seta_aw8_hf_tb.vvp Modules/SETA_AW8_T7_Half_Fill_Testbench.v && vvp /tmp/seta_aw8_hf_tb.vvp",
+      "expected_result": "Half-fill deterministic trigger cases and randomized regression should pass.",
+      "actual_result": "PASS token 'SETA AW8 T7 half-fill test passed.' found; log reports 10000 random cases and summary statistics.",
+      "status": "PASS",
+      "notes": "Used as a supplementary substitute to cover the fixed AW8_T7 half-fill module."
+    },
+    {
+      "verification_item": "ALU-level SETA-HF-Search mode (supplementary)",
+      "testbench": "Arithmetic_Logic_Unit_SETA_HF_Search_Testbench.v",
+      "command": "iverilog -DUSE_SETA_HF_SEARCH -IModules -o /tmp/alu_seta_hf_search_tb.vvp Modules/Arithmetic_Logic_Unit_SETA_HF_Search_Testbench.v && vvp /tmp/alu_seta_hf_search_tb.vvp",
+      "expected_result": "Macro-selected ALU build should route CSR 0x3 through the SETA-HF-Search variant.",
+      "actual_result": "PASS token 'SETA-HF-Search ALU integration test passed.' found.",
+      "status": "PASS",
+      "notes": "Supplementary macro-selected ALU regression for the USE_SETA_HF_SEARCH build."
+    },
+    {
+      "verification_item": "ALU-level SETA-HF mode (supplementary substitute)",
+      "testbench": "Arithmetic_Logic_Unit_SETA_HF_Search_Testbench.v",
+      "command": "iverilog -DUSE_SETA_AW8_T7_HALF_FILL -IModules -o /tmp/alu_seta_hf_mode_tb.vvp Modules/Arithmetic_Logic_Unit_SETA_HF_Search_Testbench.v && vvp /tmp/alu_seta_hf_mode_tb.vvp",
+      "expected_result": "Macro-selected ALU build should route CSR 0x3 through the fixed AW8_T7 half-fill variant.",
+      "actual_result": "PASS token 'SETA-HF-Search ALU integration test passed.' found under the USE_SETA_AW8_T7_HALF_FILL build.",
+      "status": "PASS",
+      "notes": "Existing ALU integration testbench was reused under a different compile macro; the raw log still carries the original print labels."
+    },
+    {
+      "verification_item": "ATMR + SETA-HF mixed lane sanity (supplementary substitute)",
+      "testbench": "Arithmetic_Logic_Unit_ATMR_Testbench.v",
+      "command": "iverilog -DUSE_SETA_AW8_T7_HALF_FILL -IModules -o /tmp/alu_atmr_hf_tb.vvp Modules/Arithmetic_Logic_Unit_ATMR_Testbench.v && vvp /tmp/alu_atmr_hf_tb.vvp",
+      "expected_result": "ATMR lane-mix flow should still pass when circuit 2 is compiled as AW8_T7 half-fill.",
+      "actual_result": "PASS token 'ATMR integration test passed.' found in alu_atmr_hf_tb.log.",
+      "status": "PASS",
+      "notes": "Supplementary macro-selected ATMR run to back the '1 accurate + CSA + SETA-HF' coverage claim."
+    }
+  ],
+  "summary_rows": [
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "Accurate mode",
+      "csr_config": "0x00000000",
+      "mode": "Accurate",
+      "target_module": "accurate adder",
+      "expected_behavior": "ALU should bypass approximate paths and match the exact 32-bit sum.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_seta_tb.log, alu_seta_hf_search_tb.log, and alu_seta_hf_mode_tb.log."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "CSA mode",
+      "csr_config": "0x00000001",
+      "mode": "CSA",
+      "target_module": "CSA approximate adder",
+      "expected_behavior": "ALU should select the CSA path when CSR[0]=1 and CSR[2:1]=00.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in the default ALU testbench and both macro-selected ALU integration runs."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "SETA mode",
+      "csr_config": "0x00000003",
+      "mode": "SETA",
+      "target_module": "SETA-Base",
+      "expected_behavior": "Default circuit-2 build should drive the original SETA result onto alu_output.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_seta_tb.log with the trigger_i7 case."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "SETA-HF mode",
+      "csr_config": "0x00000003 + USE_SETA_AW8_T7_HALF_FILL",
+      "mode": "SETA-HF",
+      "target_module": "SETA-HF",
+      "expected_behavior": "Macro-selected circuit-2 build should route CSR 0x3 to the AW8_T7 half-fill implementation.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Validated with the supplementary alu_seta_hf_mode_tb.log; direct module behavior is also covered in seta_aw8_hf_tb.log."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "SETA-HF-Search mode",
+      "csr_config": "0x00000003 + USE_SETA_HF_SEARCH",
+      "mode": "SETA-HF-Search",
+      "target_module": "SETA-HF-Search",
+      "expected_behavior": "Macro-selected circuit-2 build should route CSR 0x3 to the AW8_T7 half-fill-search implementation.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Validated with alu_seta_hf_search_tb.log and the standalone search regression."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "ATMR mode",
+      "csr_config": "0x00040705 / 0x00080725",
+      "mode": "ATMR",
+      "target_module": "atmr_adder_lane + atmr_majority_voter",
+      "expected_behavior": "CSR lane-select bits and voter controls should enable 3-lane ATMR operation.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_atmr_tb.log via ATMR_DEBUG scenario=atmr_two_accurate_one_seta and atmr_one_accurate_csa_seta_threshold."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "full_32bit_voter / atmr_majority_voter",
+      "csr_config": "ATMR with segmented_voter_enable=0",
+      "mode": "Full voter",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Full 32-bit threshold voter should cover exact majority, reference agreement, strict, median, and accurate fallback paths.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by full_voter_outlier_tb.log and the full_32bit_voter_compatibility case in alu_atmr_tb.log."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "segmented_voter_original",
+      "csr_config": "ATMR with segmented_voter_enable=1",
+      "mode": "Segmented/original voter",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Segmented mode should switch the decision path from full-threshold agreement to high-equal + low-threshold agreement.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by segmented_* and light_wrap_* cases in alu_atmr_tb.log."
+    },
+    {
+      "test_group": "CSR Mode Switch",
+      "test_name": "segmented_error_tolerant_voter standalone",
+      "csr_config": "N/A",
+      "mode": "Standalone voter",
+      "target_module": "segmented_error_tolerant_voter",
+      "expected_behavior": "Standalone segmented ET voter should be verified independently from the ALU CSR path.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by segmented_voter_tb.log; this module is not directly selected by the ALU CSR in the default build."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "accurate adder",
+      "csr_config": "0x00000000",
+      "mode": "Accurate",
+      "target_module": "accurate adder",
+      "expected_behavior": "Exact 32-bit addition should match the reference sum.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Default and macro-selected ALU integration logs all show alu=0x00010000 for 0xFFFF + 1."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "CSA approximate adder",
+      "csr_config": "0x00000001",
+      "mode": "CSA",
+      "target_module": "CSA",
+      "expected_behavior": "Approximate CSA output should be selected and remain stable.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed as approx=0x0001000e in ALU logs."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "SETA-Base",
+      "csr_config": "0x00000003",
+      "mode": "SETA",
+      "target_module": "SETA-Base",
+      "expected_behavior": "Original SETA output and trigger_i7 behavior should be observable.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Default ALU log reports seta=0x0000ffff and trigger case output 0x000001ff."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "SETA-HF",
+      "csr_config": "N/A / 0x00000003 + USE_SETA_AW8_T7_HALF_FILL",
+      "mode": "SETA-HF",
+      "target_module": "SETA-HF",
+      "expected_behavior": "Half-fill module should match its reference model and ALU-level macro-selected route should remain functional.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by seta_aw8_hf_tb.log and supplementary alu_seta_hf_mode_tb.log."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "SETA-HF-Search",
+      "csr_config": "N/A / 0x00000003 + USE_SETA_HF_SEARCH",
+      "mode": "SETA-HF-Search",
+      "target_module": "SETA-HF-Search",
+      "expected_behavior": "Search variant should match its reference model and route correctly through the ALU when selected by macro.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by seta_aw8_hf_search_tb.log and alu_seta_hf_search_tb.log."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "atmr_adder_lane",
+      "csr_config": "0x00040705 / 0x00080725 / 0x00000135",
+      "mode": "ATMR / F-ATMR",
+      "target_module": "atmr_adder_lane",
+      "expected_behavior": "Lane-select fields should produce the expected mix of accurate / CSA / SETA-family lanes.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in ATMR_DEBUG lane0/lane1/lane2 results for default and HF macro ATMR runs."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "atmr_majority_voter",
+      "csr_config": "N/A",
+      "mode": "Full voter",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Standalone majority voter should cover exact majority, outlier guard, strict, and fallback behaviors.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by atmr_majority_voter_exact_outlier_tb.v and Arithmetic_Logic_Unit_ATMR_Voter_Compare_Testbench.v."
+    },
+    {
+      "test_group": "Arithmetic Unit",
+      "test_name": "segmented_error_tolerant_voter",
+      "csr_config": "N/A",
+      "mode": "Segmented ET standalone",
+      "target_module": "segmented_error_tolerant_voter",
+      "expected_behavior": "Standalone segmented ET voter should expose seg_01/seg_02/seg_12, boundary_12, vote, fault_flag, and exact_lane_outlier.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Covered by segmented_voter_tb.log with the required PASS banner."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "ATMR 2 accurate + 1 SETA",
+      "csr_config": "0x00040705",
+      "mode": "ATMR",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Two accurate lanes plus one SETA-family lane should resolve by exact majority.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_atmr_tb.log and alu_atmr_hf_tb.log via scenario=atmr_two_accurate_one_seta."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "ATMR 1 accurate + CSA + SETA-HF",
+      "csr_config": "0x00080725 + USE_SETA_AW8_T7_HALF_FILL",
+      "mode": "ATMR",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Mixed accurate/CSA/HF lane composition should still vote back to the accurate reference lane when supported.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Backed by supplementary alu_atmr_hf_tb.log plus the ALU-level half-fill mode sanity run."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "F-ATMR",
+      "csr_config": "0x00000135",
+      "mode": "F-ATMR",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "All-approximate lanes should still form a stable majority when two lanes agree.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_atmr_tb.log scenario=fatmr_seta_csa_seta and compare case9_fatmr_pair_close."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "exact majority",
+      "csr_config": "N/A",
+      "mode": "Full / segmented voter",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Exact equality between at least two lanes should dominate the decision path.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in exact-outlier regression cases 1 and 7, compare cases 1 and 7, and ATMR_DEBUG exact-majority logs."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "strict fallback",
+      "csr_config": "0x00000f25 / strict=1",
+      "mode": "Strict",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Strict mode should bypass approximate closeness and fall back to the reference or median guard path.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_atmr_tb.log scenario=strict_reference_fallback and compare case5_strict_exact_outlier_guard."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "reference fallback",
+      "csr_config": "0x00080725 / ref_sel=3",
+      "mode": "Reference fallback",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "Reference lane should be kept when it agrees with one neighboring lane under the active rule set.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in ATMR_DEBUG scenario=atmr_one_accurate_csa_seta_threshold and compare case2_single_exact_supported."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "median fallback",
+      "csr_config": "N/A",
+      "mode": "Median fallback",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "When a close non-reference pair exists or the exact lane is an outlier, the voter should use the median path.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in compare cases 3, 4, 5, 8, 9 and exact-outlier cases 3, 4, 5, 8."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "accurate fallback",
+      "csr_config": "N/A",
+      "mode": "Accurate fallback",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "If no pair agrees but a trustworthy accurate lane exists, the voter should fall back to that accurate lane.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in compare case6_three_way_unrelated and exact-outlier case6_all_far_apart_no_false_outlier."
+    },
+    {
+      "test_group": "ATMR Voter",
+      "test_name": "exact_lane_outlier",
+      "csr_config": "N/A",
+      "mode": "Outlier guard",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "A lone exact lane disagreeing with an approximate pair should be flagged as an outlier and not be blindly trusted.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in exact-outlier cases 3, 4, 5, 8; compare cases 3, 4, 5, 8; segmented_voter_tb case3/case4/case7/case8."
+    },
+    {
+      "test_group": "Fault Injection",
+      "test_name": "single lane fault masking (triple accurate)",
+      "csr_config": "0x00000605",
+      "mode": "TMR baseline",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "One faulty lane should be masked by the remaining two accurate lanes.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in alu_atmr_fault_tb.log scenarios triple_accurate_lane0_fault / lane1_fault / lane2_fault."
+    },
+    {
+      "test_group": "Fault Injection",
+      "test_name": "single lane fault masking (mixed ATMR)",
+      "csr_config": "0xff080725",
+      "mode": "Mixed ATMR",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "One faulty lane should be masked when the healthy mixed ATMR lanes still form a majority.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in mixed_atmr_lane0_fault / lane1_fault / lane2_fault."
+    },
+    {
+      "test_group": "Fault Injection",
+      "test_name": "single lane fault masking (F-ATMR)",
+      "csr_config": "0xff080135",
+      "mode": "F-ATMR",
+      "target_module": "atmr_majority_voter",
+      "expected_behavior": "One faulty approximate lane should be masked as long as the healthy approximate outputs keep a majority.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in fatmr_lane0_fault / lane1_fault / lane2_fault."
+    },
+    {
+      "test_group": "Segmented Voter",
+      "test_name": "segmented reference agreement",
+      "csr_config": "N/A",
+      "mode": "Segmented voter",
+      "target_module": "segmented_error_tolerant_voter",
+      "expected_behavior": "seg_01 or seg_02 should steer the vote to the reference lane without raising a fault.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in segmented_voter_tb case1/case2 and in alu_atmr_tb segmented_reference_agreement cases."
+    },
+    {
+      "test_group": "Segmented Voter",
+      "test_name": "segmented strict fallback",
+      "csr_config": "N/A",
+      "mode": "Strict",
+      "target_module": "segmented_error_tolerant_voter",
+      "expected_behavior": "Strict mode should fall back to the reference lane when segmented agreement is absent.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in segmented_voter_tb case5 and in alu_atmr_tb segmented_strict_reference_fallback."
+    },
+    {
+      "test_group": "Segmented Voter",
+      "test_name": "segmented boundary tolerance",
+      "csr_config": "N/A",
+      "mode": "Boundary tolerance",
+      "target_module": "segmented_error_tolerant_voter",
+      "expected_behavior": "boundary_12 and boundary-adjacent cases should be distinguishable in the standalone segmented voter.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in segmented_voter_tb case4 plus multiple light_wrap boundary cases in alu_atmr_tb.log."
+    },
+    {
+      "test_group": "Segmented Voter",
+      "test_name": "segmented exact-lane-outlier masking",
+      "csr_config": "N/A",
+      "mode": "Median fallback",
+      "target_module": "segmented_error_tolerant_voter",
+      "expected_behavior": "When the exact lane is the outlier, the standalone segmented voter should assert exact_lane_outlier and vote by median.",
+      "pass_count": 1,
+      "fail_count": 0,
+      "skip_count": 0,
+      "status": "PASS",
+      "notes": "Observed in segmented_voter_tb case3, case7, and case8."
+    }
+  ],
+  "totals": {
+    "PASS": 33,
+    "FAIL": 0,
+    "SKIP": 0,
+    "PARTIAL": 0,
+    "TOTAL": 33
+  },
+  "csr_mode_coverage_matrix": {
+    "columns": [
+      "Accurate",
+      "CSA",
+      "SETA",
+      "SETA-HF",
+      "SETA-HF-Search",
+      "ATMR",
+      "Full Voter",
+      "Segmented Original",
+      "F-ATMR",
+      "Standalone Seg-ET"
+    ],
+    "rows": [
+      {
+        "csr_config": "0x00000000",
+        "cells": {
+          "Accurate": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00000001",
+        "cells": {
+          "CSA": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00000003 (default)",
+        "cells": {
+          "SETA": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00000003 + USE_SETA_AW8_T7_HALF_FILL",
+        "cells": {
+          "SETA-HF": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00000003 + USE_SETA_HF_SEARCH",
+        "cells": {
+          "SETA-HF-Search": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00040705",
+        "cells": {
+          "ATMR": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00080725",
+        "cells": {
+          "ATMR": "PASS",
+          "Full Voter": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00081725",
+        "cells": {
+          "ATMR": "PASS",
+          "Segmented Original": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00000F25",
+        "cells": {
+          "ATMR": "PASS",
+          "Full Voter": "PASS"
+        }
+      },
+      {
+        "csr_config": "0x00000135",
+        "cells": {
+          "F-ATMR": "PASS",
+          "ATMR": "PASS"
+        }
+      },
+      {
+        "csr_config": "N/A",
+        "cells": {
+          "Standalone Seg-ET": "PASS"
+        }
+      }
+    ]
+  },
+  "module_status_rows": [
+    {
+      "module": "accurate adder",
+      "status": "PASS"
+    },
+    {
+      "module": "CSA",
+      "status": "PASS"
+    },
+    {
+      "module": "SETA-Base",
+      "status": "PASS"
+    },
+    {
+      "module": "SETA-HF",
+      "status": "PASS"
+    },
+    {
+      "module": "SETA-HF-Search",
+      "status": "PASS"
+    },
+    {
+      "module": "atmr_adder_lane",
+      "status": "PASS"
+    },
+    {
+      "module": "atmr_majority_voter",
+      "status": "PASS"
+    },
+    {
+      "module": "segmented_error_tolerant_voter",
+      "status": "PASS"
+    }
+  ],
+  "atmr_path_rows": [
+    {
+      "path": "exact majority",
+      "status": "PASS",
+      "evidence": "full_voter_outlier_tb.log: case1/case7; alu_atmr_tb.log: atmr_two_accurate_one_seta"
+    },
+    {
+      "path": "reference fallback",
+      "status": "PASS",
+      "evidence": "alu_atmr_tb.log: atmr_one_accurate_csa_seta_threshold; full_voter_outlier_tb.log: case2"
+    },
+    {
+      "path": "strict fallback",
+      "status": "PASS",
+      "evidence": "alu_atmr_tb.log: strict_reference_fallback"
+    },
+    {
+      "path": "median fallback",
+      "status": "PASS",
+      "evidence": "full_voter_outlier_tb.log: case3/case4/case5/case8/case9"
+    },
+    {
+      "path": "accurate fallback",
+      "status": "PASS",
+      "evidence": "full_voter_outlier_tb.log: case6"
+    },
+    {
+      "path": "exact_lane_outlier",
+      "status": "PASS",
+      "evidence": "full_voter_outlier_tb.log: case3/case4/case5/case8; segmented_voter_tb.log: case3/case4/case7/case8"
+    },
+    {
+      "path": "single lane fault masking",
+      "status": "PASS",
+      "evidence": "alu_atmr_fault_tb.log: triple_accurate_*, mixed_atmr_*, fatmr_*"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+
+4. Printing statistics.
+
+=== voter_full_32bit_standalone ===
+
+   Number of wires:               4132
+   Number of wire bits:           4296
+   Number of public wires:          11
+   Number of public wire bits:     175
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2056
+     $_AND_                        724
+     $_MUX_                        207
+     $_NOT_                        168
+     $_OR_                         711
+     $_XNOR_                       117
+     $_XOR_                        129
+

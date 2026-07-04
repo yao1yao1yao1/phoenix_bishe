@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="760" viewBox="0 0 1220 760">
+<rect x="0" y="0" width="1220" height="760" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA Revision: Paper-Style Trigger Logic</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Before vs after: the revised Phoenix SETA keeps platform stability while simplifying the lower-fill decision network to the paper-style i = 7 trigger.</text>
+<rect x="36.00" y="118.00" width="556.00" height="252.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="54.00" y="148.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Legacy SETA</text>
+<text x="54.00" y="172.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Previous repository implementation: OR-reduction over all higher pair_detect bits.</text>
+<rect x="54.00" y="190.00" width="126.00" height="28.00" fill="#d97706" rx="10" />
+<text x="117.00" y="209.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i = 7</text>
+<text x="54.00" y="248.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Approx width</text>
+<text x="274.00" y="248.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">8</text>
+<text x="54.00" y="276.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Total fill sources</text>
+<text x="274.00" y="276.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">28</text>
+<text x="54.00" y="304.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Worst fill sources</text>
+<text x="274.00" y="304.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7</text>
+<text x="54.00" y="332.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">OR2 eq. for fill</text>
+<text x="274.00" y="332.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">21</text>
+<text x="54.00" y="360.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Logic depth est.</text>
+<text x="274.00" y="360.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">3</text>
+<rect x="628.00" y="118.00" width="556.00" height="252.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="646.00" y="148.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised SETA</text>
+<text x="646.00" y="172.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Current implementation: single trigger bit i = 7, matching the paper&#x27;s simplified lower-part idea.</text>
+<rect x="646.00" y="190.00" width="126.00" height="28.00" fill="#0f766e" rx="10" />
+<text x="709.00" y="209.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">i = 7</text>
+<text x="646.00" y="248.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Approx width</text>
+<text x="866.00" y="248.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">8</text>
+<text x="646.00" y="276.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Total fill sources</text>
+<text x="866.00" y="276.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7</text>
+<text x="646.00" y="304.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Worst fill sources</text>
+<text x="866.00" y="304.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1</text>
+<text x="646.00" y="332.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">OR2 eq. for fill</text>
+<text x="866.00" y="332.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<text x="646.00" y="360.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Logic depth est.</text>
+<text x="866.00" y="360.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1</text>
+<rect x="36.00" y="402.00" width="1148.00" height="136.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="56.00" y="432.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Measured Program Stability</text>
+<text x="56.00" y="468.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact bubble_sort</text>
+<text x="276.00" y="468.00" font-size="12" fill="#155e75" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">PASS @ 37818 cycles</text>
+<text x="56.00" y="496.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Legacy SETA bubble_sort</text>
+<text x="276.00" y="496.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">PASS @ 37818 cycles</text>
+<text x="56.00" y="524.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised SETA bubble_sort</text>
+<text x="276.00" y="524.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">PASS @ 37818 cycles</text>
+<text x="650.00" y="468.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Legacy SETA summary</text>
+<text x="870.00" y="468.00" font-size="12" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7 PASS / 0 FAIL</text>
+<text x="650.00" y="496.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Revised SETA summary</text>
+<text x="870.00" y="496.00" font-size="12" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7 PASS / 0 FAIL</text>
+<text x="650.00" y="524.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Skipped tests</text>
+<text x="870.00" y="524.00" font-size="12" fill="#64748b" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">2</text>
+<rect x="36.00" y="570.00" width="1148.00" height="130.00" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2" rx="16" />
+<text x="56.00" y="600.00" font-size="20" fill="#164e63" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">What improved</text>
+<text x="56.00" y="630.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. The lower-fill network is now constant-trigger and structurally closer to the paper SETA architecture.</text>
+<text x="56.00" y="654.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. Estimated fill-generation complexity drops from 21 OR2-equivalent reductions to 0 explicit reduction OR gates.</text>
+<text x="56.00" y="678.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. The platform-level result is preserved: 7 sample/user passes and the same 37,818-cycle bubble_sort completion as exact.</text>
+</svg>

@@ -1,0 +1,11 @@
+COMMAND: iverilog -IModules -o /tmp/seta_aw8_hf_search_tb.vvp Modules/SETA_AW8_T7_Half_Fill_Search_Testbench.v
+COMMAND: vvp /tmp/seta_aw8_hf_search_tb.vvp
+VCD info: dumpfile SETA_AW8_T7_Half_Fill_Search_Testbench.vcd opened for output.
+SETA_HF_SEARCH case=trigger_miss_or a=0x00000012 b=0x00000021 cin=0 trigger=0 approx_base=0x33 high_cin=0 search_sum=0x00000033 search_cout=0 keep_low_sum=0x00000033 keep_low_cout=0
+SETA_HF_SEARCH case=trigger_hit_9f a=0x0000009f b=0x00000080 cin=0 trigger=1 approx_base=0x9f high_cin=1 search_sum=0x000001c0 search_cout=0 keep_low_sum=0x000001df keep_low_cout=0
+SETA_HF_SEARCH case=trigger_hit_bf a=0x000000bf b=0x00000080 cin=0 trigger=1 approx_base=0xbf high_cin=1 search_sum=0x000001c0 search_cout=0 keep_low_sum=0x000001ff keep_low_cout=0
+SETA_HF_SEARCH case=high_cin_trigger a=0x00000080 b=0x00000080 cin=0 trigger=1 approx_base=0x80 high_cin=1 search_sum=0x000001c0 search_cout=0 keep_low_sum=0x000001c0 keep_low_cout=0
+SETA_HF_SEARCH case=sub_like_cin a=0x00000000 b=0xffffffff cin=1 trigger=0 approx_base=0xff high_cin=1 search_sum=0x000000ff search_cout=1 keep_low_sum=0x000000ff keep_low_cout=1
+SETA_HF_SEARCH random_cases_passed=10000
+SETA AW8 T7 half-fill search test passed.
+Modules/SETA_AW8_T7_Half_Fill_Search_Testbench.v:183: $finish called at 10005 (1ns)

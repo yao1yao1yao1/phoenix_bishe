@@ -1,0 +1,27 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 00:51:07 PDT
+Test: sample/sum1ton
+Run mode: exact
+Startup CSR init: alucsr=0, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 sample project=sum1ton
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project sum1ton
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Sum of 1 to 100 is 5050!
+--> EXECUTION FINISHED @                14264 <--
+
+Firmware File: Software/Sample_C_Codes/sum1ton/sum1ton_firmware.hex
+
+ON  TIME:	      11836
+OFF TIME:	       2428
+CPU USAGE:	         82%
+phoeniX_Testbench.v:267: $finish called at 14264 (1ns)
+
+Command exit code: 0

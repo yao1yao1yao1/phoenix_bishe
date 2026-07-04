@@ -1,0 +1,16 @@
+Test summary
+Log directory: /home/zyao/phoeniX-main/test_logs/20260418_010258
+Per-test timeout: 120s
+Run mode: approx
+Startup CSR init: alucsr=0x1, mulcsr=0, divcsr=0
+Use prebuilt fibonacci: 0
+Passed: 0
+Failed: 1
+Skipped: 2
+
+Failed tests
+FAIL sample/bubble_sort -> /home/zyao/phoeniX-main/test_logs/20260418_010258/sample_bubble_sort.log
+
+Skipped tests
+SKIP user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)
+SKIP user/image_approx_eval (missing image_approx_eval.c/.s/.S entry file)

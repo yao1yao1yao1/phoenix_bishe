@@ -1,0 +1,22 @@
+VCD info: dumpfile Arithmetic_Logic_Unit_ATMR_Testbench.vcd opened for output.
+[segmented_exact_majority_priority] voter_mode=segmented_voter lane0=0x00000123 lane1=0x00000123 lane2=0x0000012a high_eq=1/1/1 low_diff=0/7/7 seg_agree=1/1/1 decision=exact_majority output=0x00000123
+[segmented_high_equal_low_close_reference] voter_mode=segmented_voter lane0=0x00000120 lane1=0x00000125 lane2=0x00000180 high_eq=1/1/1 low_diff=5/96/91 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x00000120
+[segmented_high_equal_low_not_close] voter_mode=segmented_voter lane0=0x00000100 lane1=0x000001ff lane2=0x00000200 high_eq=1/0/0 low_diff=255/0/255 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000100
+[segmented_reject_low_only_match] voter_mode=segmented_voter lane0=0x00000103 lane1=0x00000203 lane2=0x00000104 high_eq=0/1/0 low_diff=0/1/1 seg_agree=0/1/0 decision=segmented_reference_agreement output=0x00000103
+[segmented_cross_boundary_pair_rejected] voter_mode=segmented_voter lane0=0x00000100 lane1=0x000000ff lane2=0x00000101 high_eq=0/1/0 low_diff=255/1/254 seg_agree=0/1/0 decision=segmented_reference_agreement output=0x00000100
+[light_wrap_original_segmented_accept] voter_mode=seg_high_adj_wrap_light lane0=0x00000120 lane1=0x00000125 lane2=0x00000180 high_eq=1/1/1 low_diff=5/96/91 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x00000120
+[light_wrap_low_over_threshold_reject] voter_mode=seg_high_adj_wrap_light lane0=0x00000100 lane1=0x000001ff lane2=0x00000300 high_eq=1/0/0 low_diff=255/0/255 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000100
+[light_wrap_cross_boundary_accept] voter_mode=seg_high_adj_wrap_light lane0=0x00000100 lane1=0x000000ff lane2=0x00000300 high_eq=0/0/0 low_diff=255/0/255 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x00000100
+[light_wrap_cross_boundary_reverse_accept] voter_mode=seg_high_adj_wrap_light lane0=0x000000ff lane1=0x00000100 lane2=0x00000300 high_eq=0/0/0 low_diff=255/255/0 seg_agree=1/0/0 decision=segmented_reference_agreement output=0x000000ff
+[light_wrap_adjacent_non_boundary_reject] voter_mode=seg_high_adj_wrap_light lane0=0x00000100 lane1=0x00000000 lane2=0x00000300 high_eq=0/0/0 low_diff=0/0/0 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000100
+[light_wrap_high_large_diff_reject] voter_mode=seg_high_adj_wrap_light lane0=0x00000103 lane1=0x00000403 lane2=0x00000120 high_eq=0/1/0 low_diff=0/29/29 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000103
+[light_wrap_adjacent_low_not_boundary_reject] voter_mode=seg_high_adj_wrap_light lane0=0x00000180 lane1=0x00000080 lane2=0x00000300 high_eq=0/0/0 low_diff=0/128/128 seg_agree=0/0/0 decision=exact_lane_fallback output=0x00000180
+[light_wrap_strict_reference_fallback] voter_mode=seg_high_adj_wrap_light lane0=0x00000100 lane1=0x000000ff lane2=0x00000300 high_eq=0/0/0 low_diff=255/0/255 seg_agree=1/0/0 decision=strict_reference_fallback output=0x00000100
+[segmented_strict_reference_fallback] voter_mode=segmented_voter lane0=0x00000120 lane1=0x00000125 lane2=0x00000180 high_eq=1/1/1 low_diff=5/96/91 seg_agree=1/0/0 decision=strict_reference_fallback output=0x00000120
+[segmented_f_atmr_median_from_nonref_agreement] voter_mode=segmented_voter lane0=0x00000120 lane1=0x00000125 lane2=0x00000300 high_eq=1/0/0 low_diff=5/32/37 seg_agree=1/0/0 decision=segmented_median_fallback output=0x00000125
+[segmented_f_atmr_no_agreement_median] voter_mode=segmented_voter lane0=0x00000100 lane1=0x000002ff lane2=0x00000300 high_eq=0/0/0 low_diff=255/0/255 seg_agree=0/0/0 decision=f_atmr_median_fallback output=0x000002ff
+[full_32bit_voter_compatibility] voter_mode=full_32bit_voter lane0=0x00000120 lane1=0x00000125 lane2=0x00000180 high_eq=1/1/1 low_diff=5/96/91 seg_agree=1/0/0 decision=full_reference_agreement output=0x00000120
+[segmented_csr_reference_agreement] a=0x00000001 b=0x00000003 lane0=0x00000004 lane1=0x00000002 lane2=0x00000003 high_eq=1/1/1 low_diff=2/1/1 seg_agree=1/1/1 output=0x00000004
+ATMR integration test passed.
+
+EXIT_CODE=0

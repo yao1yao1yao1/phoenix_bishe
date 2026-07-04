@@ -1,0 +1,8 @@
+WORKLOAD_RESULT voter=full_32bit_voter workload=box_blur_3x3 mae=0.000000 nmae=0.000000 psnr=inf ssim=1.000000 maxae=0 changed_pixels=0 pixels_within_1lsb=768 total_pixels=768
+WORKLOAD_RESULT voter=full_32bit_voter workload=gaussian_blur_3x3 mae=0.000000 nmae=0.000000 psnr=inf ssim=1.000000 maxae=0 changed_pixels=0 pixels_within_1lsb=768 total_pixels=768
+WORKLOAD_RESULT voter=full_32bit_voter workload=sobel_edge mae=77.393229 nmae=0.303503 psnr=7.7603 ssim=0.070793 maxae=255 changed_pixels=421 pixels_within_1lsb=347 total_pixels=768
+WORKLOAD_RESULT voter=segmented_error_tolerant_voter workload=box_blur_3x3 mae=0.000000 nmae=0.000000 psnr=inf ssim=1.000000 maxae=0 changed_pixels=0 pixels_within_1lsb=768 total_pixels=768
+WORKLOAD_RESULT voter=segmented_error_tolerant_voter workload=gaussian_blur_3x3 mae=0.000000 nmae=0.000000 psnr=inf ssim=1.000000 maxae=0 changed_pixels=0 pixels_within_1lsb=768 total_pixels=768
+WORKLOAD_RESULT voter=segmented_error_tolerant_voter workload=sobel_edge mae=77.393229 nmae=0.303503 psnr=7.7603 ssim=0.070793 maxae=255 changed_pixels=421 pixels_within_1lsb=347 total_pixels=768
+
+EXIT_CODE=0

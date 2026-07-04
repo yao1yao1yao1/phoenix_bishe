@@ -1,0 +1,17 @@
+nohup: ignoring input
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project factorial
+
+make: *** wait: No child processes.  Stop.
+make: *** Waiting for unfinished jobs....
+make: *** wait: No child processes.  Stop.
+VCD info: dumpfile phoeniX.vcd opened for output.
+make: *** wait: No child processes.  Stop.
+make: *** Waiting for unfinished jobs....
+make: *** wait: No child processes.  Stop.
+VCD info: dumpfile phoeniX.vcd opened for output.

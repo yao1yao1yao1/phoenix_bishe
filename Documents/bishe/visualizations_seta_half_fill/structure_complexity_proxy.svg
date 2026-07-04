@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="334" viewBox="0 0 1280 334">
+<rect x="0" y="0" width="1280" height="334" fill="#f8fafc" stroke="none" rx="0" ry="0" />
+<text x="28" y="38" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a" text-anchor="start">Structure Complexity Proxy</text>
+<text x="28" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">This is a structural proxy only; it is not measured silicon area, power, or timing.</text>
+<rect x="240" y="82" width="170" height="58" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="325.0" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Low 8b carry path</text>
+<rect x="410" y="82" width="170" height="58" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="495.0" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Trigger fill scope</text>
+<rect x="580" y="82" width="170" height="58" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="665.0" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Runtime tuning</text>
+<rect x="750" y="82" width="170" height="58" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="835.0" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Lookup / compensation</text>
+<rect x="920" y="82" width="170" height="58" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1005.0" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Fixed standalone RTL</text>
+<rect x="1090" y="82" width="170" height="58" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1175.0" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Paper reproducibility</text>
+<rect x="20" y="140" width="200" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="34" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">CSA Aggressive</text>
+<rect x="240" y="140" width="170" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="325.0" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Approximate 8-bit carry path present</text>
+<rect x="410" y="140" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="495.0" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No</text>
+<rect x="580" y="140" width="170" height="58" fill="#dcfce7" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="665.0" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Yes (ALUCSR[10:3] error-control bits)</text>
+<rect x="750" y="140" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="835.0" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No</text>
+<rect x="920" y="140" width="170" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1005.0" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Built-in circuit, but profile chosen at runtime</text>
+<rect x="1090" y="140" width="170" height="58" fill="#fff7ed" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1175.0" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Moderate</text>
+<rect x="20" y="198" width="200" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="34" y="231" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Original SETA</text>
+<rect x="240" y="198" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="325.0" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No low-region exact carry chain</text>
+<rect x="410" y="198" width="170" height="58" fill="#dcfce7" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="495.0" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Yes, bit[6:0] fill1</text>
+<rect x="580" y="198" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="665.0" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No runtime tuning in the single SETA path</text>
+<rect x="750" y="198" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="835.0" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No</text>
+<rect x="920" y="198" width="170" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1005.0" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Parameterized original SETA path</text>
+<rect x="1090" y="198" width="170" height="58" fill="#dbeafe" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1175.0" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Good</text>
+<rect x="20" y="256" width="200" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="34" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">SETA AW8 T7 Half-Fill</text>
+<rect x="240" y="256" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="325.0" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No low-region exact carry chain</text>
+<rect x="410" y="256" width="170" height="58" fill="#ffffff" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="495.0" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Sparse: only bit6 forced to 1</text>
+<rect x="580" y="256" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="665.0" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No</text>
+<rect x="750" y="256" width="170" height="58" fill="#fef2f2" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="835.0" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">No</text>
+<rect x="920" y="256" width="170" height="58" fill="#dcfce7" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1005.0" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Yes, dedicated fixed module</text>
+<rect x="1090" y="256" width="170" height="58" fill="#dcfce7" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="1175.0" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Strong</text>
+</svg>

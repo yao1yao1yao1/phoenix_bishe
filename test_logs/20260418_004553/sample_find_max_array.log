@@ -1,0 +1,27 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 00:46:21 PDT
+Test: sample/find_max_array
+Run mode: exact
+Startup CSR init: alucsr=0, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 sample project=find_max_array
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project find_max_array
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Largest in given array is 9808
+--> EXECUTION FINISHED @                 8986 <--
+
+Firmware File: Software/Sample_C_Codes/find_max_array/find_max_array_firmware.hex
+
+ON  TIME:	       7696
+OFF TIME:	       1288
+CPU USAGE:	         85%
+phoeniX_Testbench.v:267: $finish called at 8986 (1ns)
+
+Command exit code: 0

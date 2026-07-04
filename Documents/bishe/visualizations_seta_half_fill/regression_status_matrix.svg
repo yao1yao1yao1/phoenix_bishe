@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="386" viewBox="0 0 1340 386">
+<rect x="0" y="0" width="1340" height="386" fill="#f8fafc" stroke="none" rx="0" ry="0" />
+<text x="28" y="38" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a" text-anchor="start">Regression Status Matrix</text>
+<text x="28" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">PASS / FAIL / TIMEOUT / SKIP across sample and user programs under each ALU approximation configuration.</text>
+<rect x="240" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="300.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">sample/bubble_sort</text>
+<rect x="360" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="420.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">sample/factorial</text>
+<rect x="480" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="540.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">sample/factorial_abi</text>
+<rect x="600" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="660.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">sample/fibonacci</text>
+<rect x="720" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="780.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">sample/find_max_array</text>
+<rect x="840" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="900.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">sample/sum1ton</text>
+<rect x="960" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="1020.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">user/TellMeWhy</text>
+<rect x="1080" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="1140.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">user/fibonacci_assembly</text>
+<rect x="1200" y="82" width="120" height="44" fill="#e2e8f0" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="1260.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">user/image_approx_eval</text>
+<rect x="20" y="120" width="200" height="44" fill="#ffffff" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="34" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Exact</text>
+<rect x="240" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="300.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="300.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">37818</text>
+<rect x="360" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="420.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="420.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">12944</text>
+<rect x="480" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="540.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="540.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">12128</text>
+<rect x="600" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="660.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="660.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">11858</text>
+<rect x="720" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="780.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="780.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">8986</text>
+<rect x="840" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="900.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="900.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">14264</text>
+<rect x="960" y="120" width="120" height="44" fill="#16a34a" stroke="#ffffff" rx="10" ry="10" />
+<text x="1020.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PASS</text>
+<text x="1020.0" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="500" fill="#ffffff" text-anchor="middle">8114</text>
+<rect x="1080" y="120" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1140.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="1200" y="120" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1260.0" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="20" y="164" width="200" height="44" fill="#ffffff" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="34" y="192" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">CSA Aggressive</text>
+<rect x="240" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="300.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="360" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="420.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="480" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="540.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="600" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="660.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="720" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="780.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="840" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="900.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="960" y="164" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="1020.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="1080" y="164" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1140.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="1200" y="164" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1260.0" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="20" y="208" width="200" height="44" fill="#ffffff" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="34" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Original SETA</text>
+<rect x="240" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="300.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="360" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="420.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="480" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="540.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="600" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="660.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="720" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="780.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="840" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="900.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="960" y="208" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="1020.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="1080" y="208" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1140.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="1200" y="208" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1260.0" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="20" y="252" width="200" height="44" fill="#ffffff" stroke="#cbd5e1" rx="10" ry="10" />
+<text x="34" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">SETA AW8 T7 Half-Fill</text>
+<rect x="240" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="300.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="360" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="420.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="480" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="540.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="600" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="660.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="720" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="780.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="840" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="900.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="960" y="252" width="120" height="44" fill="#d97706" stroke="#ffffff" rx="10" ry="10" />
+<text x="1020.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">TIMEOUT</text>
+<rect x="1080" y="252" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1140.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="1200" y="252" width="120" height="44" fill="#94a3b8" stroke="#ffffff" rx="10" ry="10" />
+<text x="1260.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">SKIP</text>
+<rect x="26" y="344" width="18" height="18" fill="#16a34a" stroke="#ffffff" rx="4" ry="4" />
+<text x="52" y="358" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start">PASS</text>
+<rect x="146" y="344" width="18" height="18" fill="#dc2626" stroke="#ffffff" rx="4" ry="4" />
+<text x="172" y="358" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start">FAIL</text>
+<rect x="266" y="344" width="18" height="18" fill="#d97706" stroke="#ffffff" rx="4" ry="4" />
+<text x="292" y="358" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start">TIMEOUT</text>
+<rect x="386" y="344" width="18" height="18" fill="#94a3b8" stroke="#ffffff" rx="4" ry="4" />
+<text x="412" y="358" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start">SKIP</text>
+</svg>

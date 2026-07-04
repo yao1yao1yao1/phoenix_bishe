@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="712" viewBox="0 0 1220 712">
+<rect x="0" y="0" width="1220" height="712" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Fault-Injection Results and Reliability Boundary</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Single-lane transient faults are injected with force/release at the voter inputs. The retained log shows successful masking in all tested one-fault cases and a clear failure boundary for coordinated double faults.</text>
+<rect x="36.00" y="122.00" width="276.00" height="228.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="56.00" y="154.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Triple Accurate TMR</text>
+<text x="56.00" y="190.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Injection pattern</text>
+<text x="56.00" y="214.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">lane0/lane1/lane2 single-bit flips</text>
+<text x="56.00" y="254.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed outcome</text>
+<text x="56.00" y="278.00" font-size="13" fill="#155e75" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">healthy_out stays equal to voted_out</text>
+<rect x="56.00" y="306.00" width="114.00" height="28.00" fill="#155e75" stroke="#155e75" stroke-width="1.2" rx="10.00" />
+<text x="113.00" y="325.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">MASKED</text>
+<rect x="332.00" y="122.00" width="276.00" height="228.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="352.00" y="154.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Mixed ATMR</text>
+<text x="352.00" y="190.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Injection pattern</text>
+<text x="352.00" y="214.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">a=1, b=2 -&gt; exact sum 3</text>
+<text x="352.00" y="254.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed outcome</text>
+<text x="352.00" y="278.00" font-size="13" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">single fault on any lane still votes to 3</text>
+<rect x="352.00" y="306.00" width="114.00" height="28.00" fill="#0f766e" stroke="#0f766e" stroke-width="1.2" rx="10.00" />
+<text x="409.00" y="325.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">MASKED</text>
+<rect x="628.00" y="122.00" width="276.00" height="228.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="648.00" y="154.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">F-ATMR</text>
+<text x="648.00" y="190.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Injection pattern</text>
+<text x="648.00" y="214.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">a=1, b=2 -&gt; approximate consensus</text>
+<text x="648.00" y="254.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed outcome</text>
+<text x="648.00" y="278.00" font-size="13" fill="#1d4ed8" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">single fault on any lane still votes to 3</text>
+<rect x="648.00" y="306.00" width="114.00" height="28.00" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2" rx="10.00" />
+<text x="705.00" y="325.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">MASKED</text>
+<rect x="924.00" y="122.00" width="276.00" height="228.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="944.00" y="154.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Double-Fault Limit</text>
+<text x="944.00" y="190.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Injection pattern</text>
+<text x="944.00" y="214.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">lane0/lane1 forced to 0xdeadbeef</text>
+<text x="944.00" y="254.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed outcome</text>
+<text x="944.00" y="278.00" font-size="13" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">voted_out becomes 0xdeadbeef</text>
+<rect x="944.00" y="306.00" width="114.00" height="28.00" fill="#d94841" stroke="#d94841" stroke-width="1.2" rx="10.00" />
+<text x="1001.00" y="325.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">BOUNDARY</text>
+<rect x="36.00" y="386.00" width="1148.00" height="176.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="56.00" y="420.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Log excerpt</text>
+<text x="72.00" y="456.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">[mixed_atmr_consensus] a=0x00000001 b=0x00000002 sum=0x00000003</text>
+<text x="72.00" y="480.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">[mixed_atmr_lane2_fault] voted_out=0x00000003</text>
+<text x="72.00" y="504.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">[fatmr_lane2_fault] voted_out=0x00000003</text>
+<text x="72.00" y="528.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">[double_fault_limit] lane0/lane1 -&gt; 0xdeadbeef, voted_out=0xdeadbeef</text>
+<text x="72.00" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">ATMR fault injection test passed.</text>
+<rect x="36.00" y="592.00" width="1148.00" height="92.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="56.00" y="624.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Reliability interpretation</text>
+<text x="56.00" y="652.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Current RTL has already demonstrated single-fault masking at the voter-input level, but it should still be described as a single-fault-tolerant design rather than a full multi-fault solution.</text>
+</svg>

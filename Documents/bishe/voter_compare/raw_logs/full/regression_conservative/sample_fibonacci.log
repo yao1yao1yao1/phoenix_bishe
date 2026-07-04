@@ -1,0 +1,31 @@
+phoeniX Test Log
+Timestamp: 2026-05-06 04:25:46 PDT
+Test: sample/fibonacci
+Run mode: exact
+Startup CSR init: alucsr=0x00040605, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: (none)
+Command: make PHOENIX_ALUCSR_INIT=0x00040605 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 PHOENIX_ALU_SETA_TRIGGER_BIT=7 USE_PREBUILT_FIBONACCI=0 sample project=fibonacci
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project fibonacci
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+
+Number 10 from Fibonacci sequence is 34
+
+--> EXECUTION FINISHED @                11860 <--
+
+Firmware File: Software/Sample_C_Codes/fibonacci/fibonacci_firmware.hex
+
+ON  TIME:	      10502
+OFF TIME:	       1358
+CPU USAGE:	         88%
+phoeniX_Testbench.v:267: $finish called at 11860 (1ns)
+
+Command exit code: 0

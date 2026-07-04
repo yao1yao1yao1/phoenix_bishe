@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect x="0" y="0" width="1280" height="900" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Phoenix Integration: Delivered Progress vs Remaining Gap</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">This figure separates the gains already measured in Phoenix from the remaining gaps that still need workload-level tuning.</text>
+<rect x="36.00" y="118.00" width="590.00" height="286.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="56.00" y="148.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Measured Program-Level Progress</text>
+<text x="56.00" y="176.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">What the current Phoenix integration already proves</text>
+<rect x="56.00" y="208.00" width="160.00" height="84.00" fill="#f8fafc" stroke="#155e75" stroke-width="1.4" rx="14" />
+<text x="70.00" y="236.00" font-size="13" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact baseline</text>
+<text x="70.00" y="268.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">7 PASS / 0 FAIL</text>
+<rect x="234.00" y="208.00" width="160.00" height="84.00" fill="#f8fafc" stroke="#0f766e" stroke-width="1.4" rx="14" />
+<text x="248.00" y="236.00" font-size="13" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA active</text>
+<text x="248.00" y="268.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">7 PASS / 0 FAIL</text>
+<rect x="412.00" y="208.00" width="160.00" height="84.00" fill="#f8fafc" stroke="#d94841" stroke-width="1.4" rx="14" />
+<text x="426.00" y="236.00" font-size="13" fill="#475569" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Aggressive CSA</text>
+<text x="426.00" y="268.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">0 PASS / 1 FAIL</text>
+<text x="56.00" y="326.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA ALU mode</text>
+<text x="258.00" y="326.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr=0x3, mulcsr=0, divcsr=0</text>
+<text x="56.00" y="352.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">bubble_sort exact</text>
+<text x="258.00" y="352.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS @ 37818 cycles</text>
+<text x="56.00" y="378.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">bubble_sort SETA</text>
+<text x="258.00" y="378.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS @ 37818 cycles</text>
+<text x="56.00" y="404.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">bubble_sort CSA 0x1</text>
+<text x="258.00" y="404.00" font-size="12" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">FAIL</text>
+<rect x="36.00" y="424.00" width="590.00" height="136.00" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2" rx="14" />
+<text x="56.00" y="452.00" font-size="18" fill="#14532d" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Delivered now</text>
+<text x="56.00" y="482.00" font-size="12" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. Phoenix can run with ALU approximation truly enabled (`alucsr = 0x3`) and still retain the current 7-test pass set.</text>
+<text x="56.00" y="506.00" font-size="12" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. The representative integer program bubble_sort finishes with the same 37,818-cycle completion as exact.</text>
+<text x="56.00" y="530.00" font-size="12" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. Relative to the older aggressive CSA path, SETA is a more usable active-ALU mode in this repository.</text>
+<rect x="654.00" y="118.00" width="590.00" height="442.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="674.00" y="148.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Measured Image-Quality Reality Check</text>
+<text x="674.00" y="176.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Current blur workload metrics from evaluate_seta_comparison.py</text>
+<rect x="674.00" y="206.00" width="258.00" height="118.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="14" />
+<text x="690.00" y="232.00" font-size="15" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">MAE</text>
+<rect x="694.00" y="265.24" width="52.00" height="28.76" fill="#d94841" rx="8" />
+<text x="720.00" y="312.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">CSA 0x1</text>
+<text x="720.00" y="257.24" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">25.831</text>
+<rect x="812.00" y="247.04" width="52.00" height="46.96" fill="#0f766e" rx="8" />
+<text x="838.00" y="312.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA 0x3</text>
+<text x="838.00" y="239.04" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">42.168</text>
+<rect x="952.00" y="206.00" width="258.00" height="118.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="14" />
+<text x="968.00" y="232.00" font-size="15" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">NMAE (%)</text>
+<rect x="972.00" y="265.22" width="52.00" height="28.78" fill="#d94841" rx="8" />
+<text x="998.00" y="312.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">CSA 0x1</text>
+<text x="998.00" y="257.22" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">10.13</text>
+<rect x="1090.00" y="247.04" width="52.00" height="46.96" fill="#0f766e" rx="8" />
+<text x="1116.00" y="312.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA 0x3</text>
+<text x="1116.00" y="239.04" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">16.53</text>
+<rect x="674.00" y="348.00" width="258.00" height="118.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="14" />
+<text x="690.00" y="374.00" font-size="15" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Changed (%)</text>
+<rect x="694.00" y="389.29" width="52.00" height="46.71" fill="#d94841" rx="8" />
+<text x="720.00" y="454.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">CSA 0x1</text>
+<text x="720.00" y="381.29" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">99.48</text>
+<rect x="812.00" y="389.04" width="52.00" height="46.96" fill="#0f766e" rx="8" />
+<text x="838.00" y="454.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA 0x3</text>
+<text x="838.00" y="381.04" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">100</text>
+<rect x="952.00" y="348.00" width="258.00" height="118.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="14" />
+<text x="968.00" y="374.00" font-size="15" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Within 1 LSB (%)</text>
+<rect x="972.00" y="424.67" width="52.00" height="11.33" fill="#d94841" rx="8" />
+<text x="998.00" y="454.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">CSA 0x1</text>
+<text x="998.00" y="416.67" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">3.571</text>
+<rect x="1090.00" y="389.04" width="52.00" height="46.96" fill="#0f766e" rx="8" />
+<text x="1116.00" y="454.00" font-size="10" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SETA 0x3</text>
+<text x="1116.00" y="381.04" font-size="10" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">14.796</text>
+<rect x="674.00" y="482.00" width="550.00" height="54.00" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="12" />
+<text x="694.00" y="514.00" font-size="12" fill="#7c2d12" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Measured result: on the current blur workload, SETA error is larger than the older aggressive CSA profile, so no image-error reduction has been demonstrated yet.</text>
+<rect x="36.00" y="586.00" width="1208.00" height="244.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="56.00" y="616.00" font-size="20" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Paper / RTL Alignment Note</text>
+<text x="56.00" y="644.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">After the i = 7 revision, the Phoenix RTL now matches the paper&#x27;s single-trigger lower-fill pattern more closely; the remaining gap is evaluation outcome, not trigger structure.</text>
+<rect x="56.00" y="674.00" width="560.00" height="122.00" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2" rx="14" />
+<text x="76.00" y="702.00" font-size="18" fill="#164e63" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Paper reference</text>
+<text x="76.00" y="730.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. The paper describes a simplified lower-part approximation with one selected trigger position i.</text>
+<text x="76.00" y="754.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. Table I says i = 7 is the best power-accuracy tradeoff among the tested choices.</text>
+<text x="76.00" y="778.00" font-size="12" fill="#164e63" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. The paper&#x27;s application-level claim is acceptable output quality, not exact arithmetic.</text>
+<rect x="648.00" y="674.00" width="576.00" height="122.00" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2" rx="14" />
+<text x="668.00" y="702.00" font-size="18" fill="#14532d" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Current Phoenix RTL / host model</text>
+<text x="668.00" y="730.00" font-size="12" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. The RTL now uses one trigger bit i = 7 for lower-fill control, matching the paper&#x27;s simplified structure.</text>
+<text x="668.00" y="754.00" font-size="12" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. The host evaluator mirrors the same single-trigger logic, so RTL and software-side screening are aligned again.</text>
+<text x="668.00" y="778.00" font-size="12" fill="#14532d" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. Remaining issue: workload-level image metrics are still not improved, so quality tuning is the next step rather than logic-shape alignment.</text>
+</svg>

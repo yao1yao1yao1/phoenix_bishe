@@ -1,0 +1,15 @@
+{
+  "custom": [
+    "ch5_mode_switch_summary.svg",
+    "ch5_seta_unit_validation.svg",
+    "ch5_atmr_unit_validation.svg",
+    "ch5_fault_injection_summary.svg"
+  ],
+  "exported_existing": [
+    "seta_bubble_sort_focus.svg",
+    "seta_image_tradeoff.svg",
+    "seta_image_output_compare.svg",
+    "seta_trigger_sweep_tradeoff.svg",
+    "seta_phoenix_progress_gap.svg"
+  ]
+}

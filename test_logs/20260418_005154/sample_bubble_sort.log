@@ -1,0 +1,30 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 00:51:54 PDT
+Test: sample/bubble_sort
+Run mode: approx
+Startup CSR init: alucsr=0x3, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0x3 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 sample project=bubble_sort
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project bubble_sort
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Unsorted array:
+12 3 51 1 7 2 4 
+Sorted array:
+1 2 3 4 7 12 51 
+--> EXECUTION FINISHED @                37818 <--
+
+Firmware File: Software/Sample_C_Codes/bubble_sort/bubble_sort_firmware.hex
+
+ON  TIME:	      34142
+OFF TIME:	       3674
+CPU USAGE:	         90%
+phoeniX_Testbench.v:267: $finish called at 37818 (1ns)
+
+Command exit code: 0

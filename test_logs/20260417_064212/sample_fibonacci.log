@@ -1,0 +1,21 @@
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project fibonacci
+
+Using bundled prebuilt simulation image for fibonacci
+VCD info: dumpfile phoeniX.vcd opened for output.
+
+Number 10 from Fibonacci sequence is 34
+
+--> EXECUTION FINISHED <--
+
+Firmware File: Software/Sample_C_Codes/fibonacci/fibonacci_firmware.hex
+
+ON  TIME:	       9390
+OFF TIME:	       1312
+CPU USAGE:	         87%
+phoeniX_Testbench.v:268: $finish called at 10704 (1ns)

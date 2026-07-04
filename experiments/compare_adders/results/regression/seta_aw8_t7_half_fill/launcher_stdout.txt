@@ -1,0 +1,39 @@
+[SKIP] user/fibonacci_assembly - missing fibonacci_assembly.c/.s/.S entry file
+[SKIP] user/image_approx_eval - missing image_approx_eval.c/.s/.S entry file
+Log directory: /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill
+Per-test timeout: 30s
+Run mode: exact
+Startup CSR init: alucsr=0x3, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: USE_SETA_AW8_T7_HALF_FILL
+
+[RUN ] sample/bubble_sort
+[FAIL] sample/bubble_sort - timed out after 30s
+[RUN ] sample/factorial
+[FAIL] sample/factorial - timed out after 30s
+[RUN ] sample/factorial_abi
+[FAIL] sample/factorial_abi - timed out after 30s
+[RUN ] sample/fibonacci
+[FAIL] sample/fibonacci - timed out after 30s
+[RUN ] sample/find_max_array
+[FAIL] sample/find_max_array - timed out after 30s
+[RUN ] sample/sum1ton
+[FAIL] sample/sum1ton - timed out after 30s
+[RUN ] user/TellMeWhy
+[FAIL] user/TellMeWhy - timed out after 30s
+
+Test summary
+Summary file: /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/summary.txt
+Latest logs: /home/zyao/phoeniX-main/test_logs/latest
+Passed: 0
+Failed: 7
+Skipped: 2
+  FAIL  sample/bubble_sort -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/sample_bubble_sort.log
+  FAIL  sample/factorial -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/sample_factorial.log
+  FAIL  sample/factorial_abi -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/sample_factorial_abi.log
+  FAIL  sample/fibonacci -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/sample_fibonacci.log
+  FAIL  sample/find_max_array -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/sample_find_max_array.log
+  FAIL  sample/sum1ton -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/sample_sum1ton.log
+  FAIL  user/TellMeWhy -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/seta_aw8_t7_half_fill/user_TellMeWhy.log
+  SKIP  user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)
+  SKIP  user/image_approx_eval (missing image_approx_eval.c/.s/.S entry file)

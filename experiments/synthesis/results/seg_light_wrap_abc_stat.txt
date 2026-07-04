@@ -1,0 +1,20 @@
+
+4. Printing statistics.
+
+=== voter_seg_light_wrap_standalone ===
+
+   Number of wires:               4064
+   Number of wire bits:           4265
+   Number of public wires:          13
+   Number of public wire bits:     214
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2133
+     $_AND_                        889
+     $_MUX_                        219
+     $_NOT_                        217
+     $_OR_                         611
+     $_XNOR_                       136
+     $_XOR_                         61
+

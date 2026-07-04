@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+PREFIX="${HOME}/.local/phoenix-tools"
+IVL_BASE="${PREFIX}/usr/lib/x86_64-linux-gnu/ivl"
+IVERILOG_BIN="${PREFIX}/usr/bin/iverilog"
+
+if [ ! -x "${IVERILOG_BIN}" ]; then
+    echo "phoeniX local iverilog not found: ${IVERILOG_BIN}" >&2
+    exit 1
+fi
+
+exec "${IVERILOG_BIN}" -B "${IVL_BASE}" "$@"

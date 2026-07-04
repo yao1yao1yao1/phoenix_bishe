@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="620" viewBox="0 0 1220 620">
+<rect x="0" y="0" width="1220" height="620" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA Unit-Level Validation Coverage</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">The SETA testbench checks path selection, arithmetic compatibility, and the paper-style i = 7 trigger behavior inside the ALU.</text>
+<rect x="36.00" y="120.00" width="560.00" height="164.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="54.00" y="138.00" width="112.00" height="28.00" fill="#155e75" stroke="#155e75" stroke-width="1.2" rx="10.00" />
+<text x="110.00" y="157.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Case A</text>
+<text x="186.00" y="158.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr = 0</text>
+<text x="54.00" y="194.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Validation focus</text>
+<text x="216.00" y="194.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact adder selected</text>
+<text x="54.00" y="226.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Stimulus</text>
+<text x="216.00" y="226.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">a=0x0000ffff, b=0x00000001</text>
+<text x="54.00" y="258.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed result</text>
+<text x="216.00" y="258.00" font-size="13" fill="#155e75" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">sum = 0x00010000</text>
+<rect x="620.00" y="120.00" width="560.00" height="164.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="638.00" y="138.00" width="112.00" height="28.00" fill="#d97706" stroke="#d97706" stroke-width="1.2" rx="10.00" />
+<text x="694.00" y="157.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Case B</text>
+<text x="770.00" y="158.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr = 0x1</text>
+<text x="638.00" y="194.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Validation focus</text>
+<text x="800.00" y="194.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CSA path selected</text>
+<text x="638.00" y="226.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Stimulus</text>
+<text x="800.00" y="226.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">same arithmetic vector</text>
+<text x="638.00" y="258.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed result</text>
+<text x="800.00" y="258.00" font-size="13" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">output differs from exact when approximation is active</text>
+<rect x="36.00" y="308.00" width="560.00" height="164.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="54.00" y="326.00" width="112.00" height="28.00" fill="#0f766e" stroke="#0f766e" stroke-width="1.2" rx="10.00" />
+<text x="110.00" y="345.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Case C</text>
+<text x="186.00" y="346.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">alucsr = 0x3</text>
+<text x="54.00" y="382.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Validation focus</text>
+<text x="216.00" y="382.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SETA path selected</text>
+<text x="54.00" y="414.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Stimulus</text>
+<text x="216.00" y="414.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">same arithmetic vector</text>
+<text x="54.00" y="446.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed result</text>
+<text x="216.00" y="446.00" font-size="13" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">low-part approximation is observable</text>
+<rect x="620.00" y="308.00" width="560.00" height="164.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="638.00" y="326.00" width="112.00" height="28.00" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2" rx="10.00" />
+<text x="694.00" y="345.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Case D</text>
+<text x="770.00" y="346.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">trigger vector</text>
+<text x="638.00" y="382.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Validation focus</text>
+<text x="800.00" y="382.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">paper-style lower-fill check</text>
+<text x="638.00" y="414.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Stimulus</text>
+<text x="800.00" y="414.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">a=0x00000080, b=0x00000080</text>
+<text x="638.00" y="446.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Observed result</text>
+<text x="800.00" y="446.00" font-size="13" fill="#1d4ed8" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">trigger=1, lower_fill=0x7f, sum=0x000001ff</text>
+<rect x="36.00" y="500.00" width="1148.00" height="92.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="56.00" y="532.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Why this matters</text>
+<text x="56.00" y="560.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">The testbench confirms not only that SETA can be selected through CSR, but also that the final fixed parameter i = 7 is functionally exercised inside the RTL.</text>
+</svg>

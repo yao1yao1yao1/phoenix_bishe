@@ -1,0 +1,190 @@
+{
+  "exact_run": {
+    "mode": "exact",
+    "log_dir": "/home/zyao/phoeniX-main/test_logs/20260417_071933",
+    "timeout_s": 120,
+    "csr_summary": "alucsr=0, mulcsr=0, divcsr=0",
+    "passed": 7,
+    "failed": 0,
+    "skipped": 1,
+    "cases": {
+      "sample/bubble_sort": {
+        "label": "sample/bubble_sort",
+        "display_label": "sample/bubble_sort",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_bubble_sort.log",
+        "cycles": 37818,
+        "cpu_usage": 90
+      },
+      "sample/factorial": {
+        "label": "sample/factorial",
+        "display_label": "sample/factorial",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_factorial.log",
+        "cycles": 12944,
+        "cpu_usage": 80
+      },
+      "sample/factorial_abi": {
+        "label": "sample/factorial_abi",
+        "display_label": "sample/factorial_abi",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_factorial_abi.log",
+        "cycles": 12128,
+        "cpu_usage": 79
+      },
+      "sample/fibonacci": {
+        "label": "sample/fibonacci",
+        "display_label": "sample/fibonacci",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_fibonacci.log",
+        "cycles": 11858,
+        "cpu_usage": 88
+      },
+      "sample/find_max_array": {
+        "label": "sample/find_max_array",
+        "display_label": "sample/find_max_array",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_find_max_array.log",
+        "cycles": 8986,
+        "cpu_usage": 85
+      },
+      "sample/sum1ton": {
+        "label": "sample/sum1ton",
+        "display_label": "sample/sum1ton",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/sample_sum1ton.log",
+        "cycles": 14264,
+        "cpu_usage": 82
+      },
+      "user/TellMeWhy": {
+        "label": "user/TellMeWhy",
+        "display_label": "user/TellMeWhy",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071933/user_TellMeWhy.log",
+        "cycles": 8114,
+        "cpu_usage": 94
+      },
+      "user/fibonacci_assembly": {
+        "label": "user/fibonacci_assembly",
+        "display_label": "user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)",
+        "status": "SKIP",
+        "log_path": null,
+        "cycles": null,
+        "cpu_usage": null
+      }
+    }
+  },
+  "approx_run": {
+    "mode": "approx",
+    "log_dir": "/home/zyao/phoeniX-main/test_logs/20260417_071106",
+    "timeout_s": 120,
+    "csr_summary": "alucsr=0, mulcsr=1, divcsr=1",
+    "passed": 7,
+    "failed": 0,
+    "skipped": 1,
+    "cases": {
+      "sample/bubble_sort": {
+        "label": "sample/bubble_sort",
+        "display_label": "sample/bubble_sort",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_bubble_sort.log",
+        "cycles": 37818,
+        "cpu_usage": 90
+      },
+      "sample/factorial": {
+        "label": "sample/factorial",
+        "display_label": "sample/factorial",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_factorial.log",
+        "cycles": 12944,
+        "cpu_usage": 80
+      },
+      "sample/factorial_abi": {
+        "label": "sample/factorial_abi",
+        "display_label": "sample/factorial_abi",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_factorial_abi.log",
+        "cycles": 12128,
+        "cpu_usage": 79
+      },
+      "sample/fibonacci": {
+        "label": "sample/fibonacci",
+        "display_label": "sample/fibonacci",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_fibonacci.log",
+        "cycles": 11858,
+        "cpu_usage": 88
+      },
+      "sample/find_max_array": {
+        "label": "sample/find_max_array",
+        "display_label": "sample/find_max_array",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_find_max_array.log",
+        "cycles": 8986,
+        "cpu_usage": 85
+      },
+      "sample/sum1ton": {
+        "label": "sample/sum1ton",
+        "display_label": "sample/sum1ton",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/sample_sum1ton.log",
+        "cycles": 14264,
+        "cpu_usage": 82
+      },
+      "user/TellMeWhy": {
+        "label": "user/TellMeWhy",
+        "display_label": "user/TellMeWhy",
+        "status": "PASS",
+        "log_path": "/home/zyao/phoeniX-main/test_logs/20260417_071106/user_TellMeWhy.log",
+        "cycles": 8114,
+        "cpu_usage": 94
+      },
+      "user/fibonacci_assembly": {
+        "label": "user/fibonacci_assembly",
+        "display_label": "user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)",
+        "status": "SKIP",
+        "log_path": null,
+        "cycles": null,
+        "cpu_usage": null
+      }
+    }
+  },
+  "image_threshold": {
+    "mae": 0.9,
+    "nmae_percent": 0.35,
+    "maxae": 6.0,
+    "changed_percent": 55.0
+  },
+  "image_metrics": [
+    {
+      "name": "aggressive",
+      "alucsr_hex": "0x1",
+      "mae": 25.831,
+      "nmae_percent": 10.13,
+      "maxae": 91.0,
+      "changed_percent": 99.48,
+      "within_1_percent": 3.57,
+      "verdict": "REJECT"
+    },
+    {
+      "name": "medium",
+      "alucsr_hex": "0xf9",
+      "mae": 20.974,
+      "nmae_percent": 8.22,
+      "maxae": 89.0,
+      "changed_percent": 80.61,
+      "within_1_percent": 19.38,
+      "verdict": "REJECT"
+    },
+    {
+      "name": "conservative",
+      "alucsr_hex": "0x7f9",
+      "mae": 0.0,
+      "nmae_percent": 0.0,
+      "maxae": 0.0,
+      "changed_percent": 0.0,
+      "within_1_percent": 100.0,
+      "verdict": "ACCEPT"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+COMMAND: iverilog -IModules -o /tmp/seg_voter_tb.vvp Modules/segmented_error_tolerant_voter_tb.v
+COMMAND: vvp /tmp/seg_voter_tb.vvp
+VCD info: dumpfile segmented_error_tolerant_voter_tb.vcd opened for output.
+[case1_r0_r1_segmented_agree] r0=0x00000105 r1=0x00000108 r2=0x00001000 seg01=1 seg02=0 seg12=0 boundary12=0 vote=0x00000105 fault=0 outlier=0
+[case2_r0_r2_segmented_agree] r0=0x00000210 r1=0x00002000 r2=0x00000215 seg01=0 seg02=1 seg12=0 boundary12=0 vote=0x00000210 fault=0 outlier=0
+[se3_exact_lane_outlier_segmented] r0=0x00001000 r1=0x00000205 r2=0x00000209 seg01=0 seg02=0 seg12=1 boundary12=1 vote=0x00000209 fault=1 outlier=1
+[case4_boundary_segmented_agree] r0=0x00001000 r1=0x000001fe r2=0x00000203 seg01=0 seg02=0 seg12=0 boundary12=1 vote=0x00000203 fault=1 outlier=1
+[case5_strict_reference_fallback] r0=0x00000100 r1=0x00000340 r2=0x00000580 seg01=0 seg02=0 seg12=0 boundary12=0 vote=0x00000100 fault=1 outlier=0
+[6_non_strict_exact_lane_fallback] r0=0x00000100 r1=0x00000340 r2=0x00000580 seg01=0 seg02=0 seg12=0 boundary12=0 vote=0x00000100 fault=1 outlier=0
+[ase7_exact_lane_low_side_outlier] r0=0x00000010 r1=0x00000205 r2=0x00000209 seg01=0 seg02=0 seg12=1 boundary12=1 vote=0x00000205 fault=1 outlier=1
+[se8_exact_lane_high_side_outlier] r0=0x00001000 r1=0x00000205 r2=0x00000209 seg01=0 seg02=0 seg12=1 boundary12=1 vote=0x00000209 fault=1 outlier=1
+SEGMENTED VOTER TEST PASSED
+Modules/segmented_error_tolerant_voter_tb.v:167: $finish called at 8 (1ns)

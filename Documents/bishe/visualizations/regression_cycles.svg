@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640">
+<rect x="0" y="0" width="1180" height="640" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Execution Cycles by Testcase</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact and approximate runs produce the same cycle counts on the retained regression set</text>
+<rect x="58.00" y="96.00" width="1076.00" height="452.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<line x1="76.00" y1="520.00" x2="1116.00" y2="520.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="62.00" y="525.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="76.00" y1="440.00" x2="1116.00" y2="440.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="62.00" y="445.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7,564</text>
+<line x1="76.00" y1="360.00" x2="1116.00" y2="360.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="62.00" y="365.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">15,127</text>
+<line x1="76.00" y1="280.00" x2="1116.00" y2="280.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="62.00" y="285.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">22,691</text>
+<line x1="76.00" y1="200.00" x2="1116.00" y2="200.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="62.00" y="205.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">30,254</text>
+<line x1="76.00" y1="120.00" x2="1116.00" y2="120.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="62.00" y="125.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">37,818</text>
+<line x1="76.00" y1="520.00" x2="1116.00" y2="520.00" stroke="#94a3b8" stroke-width="1.4" />
+<line x1="76.00" y1="120.00" x2="76.00" y2="520.00" stroke="#94a3b8" stroke-width="1.4" />
+<text x="24.00" y="320.00" font-size="15" fill="#334155" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start" transform="rotate(-90 24 320.00)">Cycles</text>
+<rect x="108.80" y="120.00" width="32.69" height="400.00" fill="#155e75" rx="8" />
+<rect x="159.09" y="120.00" width="32.69" height="400.00" fill="#2563eb" rx="8" />
+<text x="150.29" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 150.29 552.00)">bubble_sort [sample]</text>
+<text x="150.29" y="108.00" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">37,818</text>
+<rect x="257.37" y="383.09" width="32.69" height="136.91" fill="#155e75" rx="8" />
+<rect x="307.66" y="383.09" width="32.69" height="136.91" fill="#2563eb" rx="8" />
+<text x="298.86" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 298.86 552.00)">factorial [sample]</text>
+<text x="298.86" y="371.09" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">12,944</text>
+<rect x="405.94" y="391.72" width="32.69" height="128.28" fill="#155e75" rx="8" />
+<rect x="456.23" y="391.72" width="32.69" height="128.28" fill="#2563eb" rx="8" />
+<text x="447.43" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 447.43 552.00)">factorial_abi [sample]</text>
+<text x="447.43" y="379.72" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">12,128</text>
+<rect x="554.51" y="394.58" width="32.69" height="125.42" fill="#155e75" rx="8" />
+<rect x="604.80" y="394.58" width="32.69" height="125.42" fill="#2563eb" rx="8" />
+<text x="596.00" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 596.00 552.00)">fibonacci [sample]</text>
+<text x="596.00" y="382.58" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">11,858</text>
+<rect x="703.09" y="424.96" width="32.69" height="95.04" fill="#155e75" rx="8" />
+<rect x="753.37" y="424.96" width="32.69" height="95.04" fill="#2563eb" rx="8" />
+<text x="744.57" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 744.57 552.00)">find_max_array [sample]</text>
+<text x="744.57" y="412.96" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">8,986</text>
+<rect x="851.66" y="369.13" width="32.69" height="150.87" fill="#155e75" rx="8" />
+<rect x="901.94" y="369.13" width="32.69" height="150.87" fill="#2563eb" rx="8" />
+<text x="893.14" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 893.14 552.00)">sum1ton [sample]</text>
+<text x="893.14" y="357.13" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">14,264</text>
+<rect x="1000.23" y="434.18" width="32.69" height="85.82" fill="#155e75" rx="8" />
+<rect x="1050.51" y="434.18" width="32.69" height="85.82" fill="#2563eb" rx="8" />
+<text x="1041.71" y="552.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end" transform="rotate(-30 1041.71 552.00)">TellMeWhy [user]</text>
+<text x="1041.71" y="422.18" font-size="11" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">8,114</text>
+<rect x="820.00" y="78.00" width="24.00" height="24.00" fill="#155e75" rx="6" />
+<text x="856.00" y="96.00" font-size="14" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact</text>
+<rect x="948.00" y="78.00" width="24.00" height="24.00" fill="#2563eb" rx="6" />
+<text x="984.00" y="96.00" font-size="14" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Approx</text>
+<text x="76.00" y="584.00" font-size="14" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">All seven runnable retained tests keep identical cycle counts because the current approx profile leaves alucsr = 0.</text>
+</svg>

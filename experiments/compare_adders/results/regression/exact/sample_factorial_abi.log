@@ -1,0 +1,29 @@
+phoeniX Test Log
+Timestamp: 2026-05-05 00:43:15 PDT
+Test: sample/factorial_abi
+Run mode: exact
+Startup CSR init: alucsr=0x0, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: (none)
+Command: make PHOENIX_ALUCSR_INIT=0x0 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 PHOENIX_ALU_SETA_TRIGGER_BIT=7 USE_PREBUILT_FIBONACCI=0 sample project=factorial_abi
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project factorial_abi
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Result of 10! is 3628800
+--> EXECUTION FINISHED @                12128 <--
+
+Firmware File: Software/Sample_C_Codes/factorial_abi/factorial_abi_firmware.hex
+
+ON  TIME:	       9694
+OFF TIME:	       2434
+CPU USAGE:	         79%
+phoeniX_Testbench.v:267: $finish called at 12128 (1ns)
+
+Command exit code: 0

@@ -1,0 +1,54 @@
+=== HIGH_LEVEL_STAT ===
+
+9. Printing statistics.
+
+=== segmented_error_tolerant_voter ===
+
+   Number of wires:                 72
+   Number of wire bits:            647
+   Number of public wires:          30
+   Number of public wire bits:     346
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 59
+     $eq_2                           2
+     $eq_24                          3
+     $ge_24                          1
+     $ge_32                          4
+     $ge_8                           3
+     $le_25                          1
+     $le_32                          4
+     $le_9                           5
+     $logic_and_1                    8
+     $logic_or_1                     3
+     $mux_1                          4
+     $mux_25                         1
+     $mux_32                         6
+     $mux_9                          4
+     $pmux_32                        1
+     $sub_25                         2
+     $sub_9                          7
+
+
+=== GENERIC_ABC_STAT ===
+
+17. Printing statistics.
+
+=== segmented_error_tolerant_voter ===
+
+   Number of wires:               1590
+   Number of wire bits:           1819
+   Number of public wires:          20
+   Number of public wire bits:     249
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1608
+     $_AND_                        618
+     $_MUX_                        164
+     $_NOT_                        186
+     $_OR_                         547
+     $_XNOR_                        57
+     $_XOR_                         36
+

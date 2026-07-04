@@ -1,0 +1,21 @@
+phoeniX Test Log
+Timestamp: 2026-05-05 00:51:19 PDT
+Test: sample/factorial
+Run mode: exact
+Startup CSR init: alucsr=0x3, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: USE_SETA_AW8_T7_HALF_FILL
+Command: make PHOENIX_ALUCSR_INIT=0x3 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 PHOENIX_ALU_SETA_TRIGGER_BIT=7 USE_PREBUILT_FIBONACCI=0 PHOENIX_VERILOG_DEFINES=-DUSE_SETA_AW8_T7_HALF_FILL sample project=factorial
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project factorial
+
+make: *** [Makefile:59: sample] Terminated
+
+Command exit code: 124
+VCD info: dumpfile phoeniX.vcd opened for output.

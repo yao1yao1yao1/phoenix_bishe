@@ -1,0 +1,872 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2019  Clifford Wolf <clifford@clifford.at>           |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.9 (git sha1 1979e0b)
+
+
+-- Executing script file `/home/zyao/phoeniX-main/Documents/bishe/voter_synth_compare/tmp/segmented_error_tolerant_voter_generic.ys' --
+
+1. Executing Verilog-2005 frontend: Modules/segmented_error_tolerant_voter.v
+Parsing Verilog input from `Modules/segmented_error_tolerant_voter.v' to AST representation.
+Generating RTLIL representation for module `\segmented_error_tolerant_voter'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \segmented_error_tolerant_voter
+
+2.2. Analyzing design hierarchy..
+Top module:  \segmented_error_tolerant_voter
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:92$125 in module segmented_error_tolerant_voter.
+Marked 1 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:81$116 in module segmented_error_tolerant_voter.
+Marked 1 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:70$107 in module segmented_error_tolerant_voter.
+Marked 1 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:70$98 in module segmented_error_tolerant_voter.
+Marked 1 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:70$89 in module segmented_error_tolerant_voter.
+Marked 8 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:132$27 in module segmented_error_tolerant_voter.
+Marked 1 switch rules as full_case in process $proc$Modules/segmented_error_tolerant_voter.v:123$26 in module segmented_error_tolerant_voter.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_INIT pass (extract init attributes).
+
+3.4. Executing PROC_ARST pass (detect async resets in processes).
+
+3.5. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+     1/11: $1$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\wrap_low_diff[8:0]$141
+     2/11: $1$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\abs_low_diff[8:0]$136
+     3/11: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$5$\wrap_low_diff[8:0]$126
+     4/11: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\wrap_low_diff[8:0]$127
+     5/11: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\wrapped_diff[8:0]$131
+     6/11: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\direct_diff[8:0]$130
+     7/11: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\abs_low_diff[8:0]$132
+     8/11: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\rhs[7:0]$134
+     9/11: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\lhs[7:0]$133
+    10/11: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\rhs[7:0]$129
+    11/11: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\lhs[7:0]$128
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+     1/5: $1$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\abs_high_diff[24:0]$122
+     2/5: $0$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$4$\abs_high_diff[24:0]$117
+     3/5: $0$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\abs_high_diff[24:0]$118
+     4/5: $0$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\rhs[23:0]$120
+     5/5: $0$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\lhs[23:0]$119
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+     1/5: $1$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\abs_low_diff[8:0]$113
+     2/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$3$\abs_low_diff[8:0]$108
+     3/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\abs_low_diff[8:0]$109
+     4/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\rhs[7:0]$111
+     5/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\lhs[7:0]$110
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+     1/5: $1$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\abs_low_diff[8:0]$104
+     2/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$2$\abs_low_diff[8:0]$99
+     3/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\abs_low_diff[8:0]$100
+     4/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\rhs[7:0]$102
+     5/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\lhs[7:0]$101
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+     1/5: $1$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\abs_low_diff[8:0]$95
+     2/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$1$\abs_low_diff[8:0]$90
+     3/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\abs_low_diff[8:0]$91
+     4/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\rhs[7:0]$93
+     5/5: $0$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\lhs[7:0]$92
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+     1/47: $4\exact_lane_outlier[0:0]
+     2/47: $4\fault_flag[0:0]
+     3/47: $4\vote[31:0]
+     4/47: $5$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed[31:0]$88
+     5/47: $4$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed[31:0]$80
+     6/47: $3\exact_lane_outlier[0:0]
+     7/47: $3\fault_flag[0:0]
+     8/47: $3\vote[31:0]
+     9/47: $3$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed[31:0]$69
+    10/47: $3$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\c[31:0]$72
+    11/47: $3$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\b[31:0]$71
+    12/47: $3$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\a[31:0]$70
+    13/47: $4$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\median3_signed[31:0]$68
+    14/47: $3$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\median3_signed[31:0]$60
+    15/47: $2\exact_lane_outlier[0:0]
+    16/47: $2\fault_flag[0:0]
+    17/47: $2\vote[31:0]
+    18/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\median3_signed[31:0]$45
+    19/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\c[31:0]$48
+    20/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\b[31:0]$47
+    21/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\a[31:0]$46
+    22/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\c[31:0]$52
+    23/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\b[31:0]$51
+    24/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\a[31:0]$50
+    25/47: $2$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed[31:0]$49
+    26/47: $1\exact_lane_outlier[0:0]
+    27/47: $1\fault_flag[0:0]
+    28/47: $1\vote[31:0]
+    29/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\c[31:0]$44
+    30/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\b[31:0]$43
+    31/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\a[31:0]$42
+    32/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed[31:0]$41
+    33/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\c[31:0]$40
+    34/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\b[31:0]$39
+    35/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\a[31:0]$38
+    36/47: $1$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\median3_signed[31:0]$37
+    37/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\c[31:0]$35
+    38/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\b[31:0]$34
+    39/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\a[31:0]$33
+    40/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed[31:0]$32
+    41/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\c[31:0]$31
+    42/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\b[31:0]$30
+    43/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\a[31:0]$29
+    44/47: $0$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\median3_signed[31:0]$28
+    45/47: $0\exact_lane_outlier[0:0]
+    46/47: $0\fault_flag[0:0]
+    47/47: $0\vote[31:0]
+Creating decoders for process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:123$26'.
+     1/2: $1\reference_lane[31:0]
+     2/2: $0\reference_lane[31:0]
+
+3.6. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$5$\wrap_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\wrap_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\lhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\rhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\direct_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\wrapped_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\lhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:98$13$\rhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$4$\abs_high_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\abs_high_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\lhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_high_diff$Modules/segmented_error_tolerant_voter.v:60$11$\rhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$3$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\lhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:59$10$\rhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$2$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\lhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:58$9$\rhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$1$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\abs_low_diff' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\lhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\abs_low_diff$Modules/segmented_error_tolerant_voter.v:57$8$\rhs' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+No latch inferred for signal `\segmented_error_tolerant_voter.\vote' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.\fault_flag' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.\exact_lane_outlier' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\median3_signed' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\a' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\b' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:146$6$\c' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\median3_signed' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\a' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\b' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.$func$\median3_signed$Modules/segmented_error_tolerant_voter.v:152$7$\c' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+No latch inferred for signal `\segmented_error_tolerant_voter.\reference_lane' from process `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:123$26'.
+
+3.7. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:92$125'.
+Found and cleaned up 1 empty switch in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:81$116'.
+Found and cleaned up 1 empty switch in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$107'.
+Found and cleaned up 1 empty switch in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$98'.
+Found and cleaned up 1 empty switch in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:70$89'.
+Found and cleaned up 8 empty switches in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:132$27'.
+Found and cleaned up 1 empty switch in `\segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:123$26'.
+Removing empty process `segmented_error_tolerant_voter.$proc$Modules/segmented_error_tolerant_voter.v:123$26'.
+Cleaned up 15 empty switches.
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+<suppressed ~51 debug messages>
+Removed a total of 17 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$360.
+    dead port 2/2 on $mux $procmux$360.
+    dead port 1/2 on $mux $procmux$357.
+    dead port 2/2 on $mux $procmux$357.
+    dead port 1/2 on $mux $procmux$354.
+    dead port 2/2 on $mux $procmux$354.
+    dead port 1/2 on $mux $procmux$351.
+    dead port 2/2 on $mux $procmux$351.
+    dead port 1/2 on $mux $procmux$348.
+    dead port 2/2 on $mux $procmux$348.
+    dead port 1/2 on $mux $procmux$345.
+    dead port 2/2 on $mux $procmux$345.
+    dead port 1/2 on $mux $procmux$342.
+    dead port 2/2 on $mux $procmux$342.
+    dead port 1/2 on $mux $procmux$339.
+    dead port 2/2 on $mux $procmux$339.
+    dead port 1/2 on $mux $procmux$336.
+    dead port 2/2 on $mux $procmux$336.
+    dead port 1/2 on $mux $procmux$333.
+    dead port 2/2 on $mux $procmux$333.
+    dead port 1/2 on $mux $procmux$330.
+    dead port 2/2 on $mux $procmux$330.
+    dead port 1/2 on $mux $procmux$327.
+    dead port 2/2 on $mux $procmux$327.
+    dead port 1/2 on $mux $procmux$324.
+    dead port 2/2 on $mux $procmux$324.
+    dead port 1/2 on $mux $procmux$321.
+    dead port 1/2 on $mux $procmux$315.
+    dead port 1/2 on $mux $procmux$309.
+    dead port 1/2 on $mux $procmux$303.
+    dead port 2/2 on $mux $procmux$300.
+    dead port 1/2 on $mux $procmux$294.
+    dead port 2/2 on $mux $procmux$291.
+    dead port 1/2 on $mux $procmux$289.
+    dead port 1/2 on $mux $procmux$282.
+    dead port 2/2 on $mux $procmux$282.
+    dead port 1/2 on $mux $procmux$279.
+    dead port 2/2 on $mux $procmux$279.
+    dead port 1/2 on $mux $procmux$276.
+    dead port 2/2 on $mux $procmux$276.
+    dead port 1/2 on $mux $procmux$273.
+    dead port 2/2 on $mux $procmux$273.
+    dead port 1/2 on $mux $procmux$270.
+    dead port 2/2 on $mux $procmux$270.
+    dead port 1/2 on $mux $procmux$267.
+    dead port 2/2 on $mux $procmux$267.
+    dead port 1/2 on $mux $procmux$264.
+    dead port 2/2 on $mux $procmux$264.
+    dead port 1/2 on $mux $procmux$261.
+    dead port 2/2 on $mux $procmux$261.
+    dead port 1/2 on $mux $procmux$258.
+    dead port 2/2 on $mux $procmux$258.
+    dead port 1/2 on $mux $procmux$255.
+    dead port 2/2 on $mux $procmux$255.
+    dead port 1/2 on $mux $procmux$252.
+    dead port 2/2 on $mux $procmux$252.
+    dead port 1/2 on $mux $procmux$249.
+    dead port 2/2 on $mux $procmux$249.
+    dead port 1/2 on $mux $procmux$246.
+    dead port 1/2 on $mux $procmux$243.
+    dead port 1/2 on $mux $procmux$237.
+    dead port 1/2 on $mux $procmux$234.
+    dead port 1/2 on $mux $procmux$228.
+    dead port 1/2 on $mux $procmux$225.
+    dead port 1/2 on $mux $procmux$219.
+    dead port 1/2 on $mux $procmux$216.
+    dead port 2/2 on $mux $procmux$213.
+    dead port 1/2 on $mux $procmux$207.
+    dead port 1/2 on $mux $procmux$204.
+    dead port 2/2 on $mux $procmux$201.
+    dead port 1/2 on $mux $procmux$199.
+    dead port 1/2 on $mux $procmux$192.
+    dead port 1/2 on $mux $procmux$189.
+    dead port 1/2 on $mux $procmux$186.
+    dead port 1/2 on $mux $procmux$180.
+    dead port 1/2 on $mux $procmux$177.
+    dead port 1/2 on $mux $procmux$174.
+    dead port 1/2 on $mux $procmux$169.
+    dead port 1/2 on $mux $procmux$166.
+    dead port 1/2 on $mux $procmux$163.
+    dead port 1/2 on $mux $procmux$366.
+    dead port 2/2 on $mux $procmux$366.
+    dead port 1/2 on $mux $procmux$402.
+    dead port 2/2 on $mux $procmux$402.
+    dead port 1/2 on $mux $procmux$399.
+    dead port 2/2 on $mux $procmux$399.
+    dead port 1/2 on $mux $procmux$396.
+    dead port 2/2 on $mux $procmux$396.
+    dead port 1/2 on $mux $procmux$393.
+    dead port 2/2 on $mux $procmux$393.
+    dead port 1/2 on $mux $procmux$363.
+    dead port 2/2 on $mux $procmux$363.
+    dead port 1/2 on $mux $procmux$390.
+    dead port 2/2 on $mux $procmux$390.
+    dead port 1/2 on $mux $procmux$387.
+    dead port 2/2 on $mux $procmux$387.
+    dead port 1/2 on $mux $procmux$369.
+    dead port 2/2 on $mux $procmux$369.
+    dead port 1/2 on $mux $procmux$384.
+    dead port 2/2 on $mux $procmux$384.
+    dead port 1/2 on $mux $procmux$381.
+    dead port 2/2 on $mux $procmux$381.
+Removed 102 multiplexer ports.
+<suppressed ~11 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+    New ctrl vector for $mux cell $procmux$231: { }
+    New ctrl vector for $mux cell $procmux$312: { }
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 2 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+4.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+Removed 0 unused cells and 304 unused wires.
+<suppressed ~1 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+4.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+4.16. Finished OPT passes. (There is nothing left to do.)
+
+5. Executing FSM pass (extract and optimize FSM).
+
+5.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+5.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+5.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+6.9. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing MEMORY pass.
+
+7.1. Executing MEMORY_DFF pass (merging $dff cells to $memrd and $memwr).
+
+7.2. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+7.3. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+7.5. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.6. Executing MEMORY_MAP pass (converting $mem cells to logic and flip-flops).
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+8.9. Finished OPT passes. (There is nothing left to do.)
+
+9. Printing statistics.
+
+=== segmented_error_tolerant_voter ===
+
+   Number of wires:                 72
+   Number of wire bits:            647
+   Number of public wires:          30
+   Number of public wire bits:     346
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 59
+     $eq_2                           2
+     $eq_24                          3
+     $ge_24                          1
+     $ge_32                          4
+     $ge_8                           3
+     $le_25                          1
+     $le_32                          4
+     $le_9                           5
+     $logic_and_1                    8
+     $logic_or_1                     3
+     $mux_1                          4
+     $mux_25                         1
+     $mux_32                         6
+     $mux_9                          4
+     $pmux_32                        1
+     $sub_25                         2
+     $sub_9                          7
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: <techmap.v>
+Parsing Verilog input from `<techmap.v>' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_and.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=9:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=9:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=9:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=25:B_SIGNED=0:B_WIDTH=25:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=25:B_SIGNED=0:B_WIDTH=25:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=25:B_SIGNED=0:B_WIDTH=25:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $logic_or.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=9:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=9:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=9:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=24:B_SIGNED=0:B_WIDTH=24:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=24:B_SIGNED=0:B_WIDTH=24:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=24:B_SIGNED=0:B_WIDTH=24:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=25:B_SIGNED=0:B_WIDTH=25:Y_WIDTH=25:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=25:B_SIGNED=0:B_WIDTH=25:Y_WIDTH=25:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=25:B_SIGNED=0:B_WIDTH=25:Y_WIDTH=25:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod\_90_pmux\WIDTH=32\S_WIDTH=2 for cells of type $pmux.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_alu\A_SIGNED=0\B_SIGNED=0\A_WIDTH=9\B_WIDTH=9\Y_WIDTH=9 for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod\_90_alu\A_SIGNED=0\B_SIGNED=0\A_WIDTH=25\B_WIDTH=25\Y_WIDTH=25 for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod\_90_alu\A_SIGNED=1\B_SIGNED=1\A_WIDTH=32\B_WIDTH=32\Y_WIDTH=32 for cells of type $alu.
+Using template $paramod\_90_alu\A_SIGNED=0\B_SIGNED=0\A_WIDTH=8\B_WIDTH=8\Y_WIDTH=8 for cells of type $alu.
+Using template $paramod\_90_alu\A_SIGNED=0\B_SIGNED=0\A_WIDTH=24\B_WIDTH=24\Y_WIDTH=24 for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_lcu\WIDTH=9 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu\WIDTH=25 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=8 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=24 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3335 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+<suppressed ~677 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+<suppressed ~6663 debug messages>
+Removed a total of 2221 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+Removed 384 unused cells and 1976 unused wires.
+<suppressed ~385 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+11.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+11.16. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing FLATTEN pass (flatten design).
+No more expansions possible.
+
+13. Executing OPT pass (performing simple optimizations).
+
+13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+13.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+
+13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+13.9. Finished OPT passes. (There is nothing left to do.)
+
+14. Executing LTP pass (find longest path).
+
+Longest topological path in segmented_error_tolerant_voter (length=47):
+    0: \r2 [0]
+    1: $techmap$ge$Modules/segmented_error_tolerant_voter.v:113$77.$auto$alumacc.cc:474:replace_alu$661.BB [0] (via $auto$simplemap.cc:37:simplemap_not$4084)
+    2: $techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.p [0] (via $auto$simplemap.cc:85:simplemap_bitop$3724)
+    3: $techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.g [0] (via $auto$simplemap.cc:85:simplemap_bitop$5923)
+    4: $techmap$techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.$and$<techmap.v>:221$2458_Y (via $auto$simplemap.cc:85:simplemap_bitop$5840)
+    5: $techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.g [1] (via $auto$simplemap.cc:85:simplemap_bitop$6797)
+    6: $techmap$techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.$and$<techmap.v>:221$2506_Y (via $auto$simplemap.cc:85:simplemap_bitop$6784)
+    7: $techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.g [3] (via $auto$simplemap.cc:85:simplemap_bitop$6801)
+    8: $techmap$techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.$and$<techmap.v>:221$2530_Y (via $auto$simplemap.cc:85:simplemap_bitop$6786)
+    9: $techmap$ge$Modules/segmented_error_tolerant_voter.v:116$85.$auto$alumacc.cc:474:replace_alu$661.lcu.g [7] (via $auto$simplemap.cc:85:simplemap_bitop$6803)
+   10: $techmap$ge$Modules/segmented_error_tolerant_voter.v:74$135.$auto$rtlil.cc:1832:Not$701 (via $auto$simplemap.cc:37:simplemap_not$1542)
+   11: $techmap$ge$Modules/segmented_error_tolerant_voter.v:74$135.$auto$rtlil.cc:1863:Or$703 (via $auto$simplemap.cc:85:simplemap_bitop$1541)
+   12: $techmap$ge$Modules/segmented_error_tolerant_voter.v:74$135.$auto$rtlil.cc:1832:Not$705 (via $auto$simplemap.cc:37:simplemap_not$1540)
+   13: $ge$Modules/segmented_error_tolerant_voter.v:74$112_Y (via $auto$simplemap.cc:136:simplemap_reduce$1554)
+   14: \low_diff_12 [3] (via $auto$simplemap.cc:277:simplemap_mux$765)
+   15: $techmap$sub$Modules/segmented_error_tolerant_voter.v:99$139.$auto$alumacc.cc:474:replace_alu$708.BB [3] (via $auto$simplemap.cc:37:simplemap_not$4862)
+   16: $techmap$techmap$sub$Modules/segmented_error_tolerant_voter.v:99$139.$auto$alumacc.cc:474:replace_alu$708.lcu.$and$<techmap.v>:222$1806_Y (via $auto$simplemap.cc:85:simplemap_bitop$6847)
+   17: $techmap$sub$Modules/segmented_error_tolerant_voter.v:99$139.$auto$alumacc.cc:474:replace_alu$708.lcu.g [3] (via $auto$simplemap.cc:85:simplemap_bitop$6844)
+   18: $techmap$sub$Modules/segmented_error_tolerant_voter.v:99$139.$auto$alumacc.cc:474:replace_alu$708.lcu.g [4] (via $auto$simplemap.cc:85:simplemap_bitop$6853)
+   19: $0$func$\wrap_low_diff$Modules/segmented_error_tolerant_voter.v:61$12$\wrapped_diff[8:0]$131 [5] (via $auto$simplemap.cc:85:simplemap_bitop$4836)
+   20: $techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.BB [5] (via $auto$simplemap.cc:37:simplemap_not$4901)
+   21: $techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:490:replace_alu$638 [5] (via $auto$simplemap.cc:85:simplemap_bitop$4883)
+   22: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:221$1807_Y (via $auto$simplemap.cc:85:simplemap_bitop$6872)
+   23: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.$or$<techmap.v>:221$1808_Y (via $auto$simplemap.cc:85:simplemap_bitop$6889)
+   24: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:221$1816_Y (via $auto$simplemap.cc:85:simplemap_bitop$6875)
+   25: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.$or$<techmap.v>:221$1817_Y (via $auto$simplemap.cc:85:simplemap_bitop$6892)
+   26: $techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.g [7] (via $auto$simplemap.cc:85:simplemap_bitop$6893)
+   27: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:229$1834_Y (via $auto$simplemap.cc:85:simplemap_bitop$6885)
+   28: $techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$alumacc.cc:474:replace_alu$637.lcu.g [8] (via $auto$simplemap.cc:85:simplemap_bitop$6898)
+   29: $techmap$le$Modules/segmented_error_tolerant_voter.v:100$140.$auto$rtlil.cc:1832:Not$641 (via $auto$simplemap.cc:37:simplemap_not$1567)
+   30: $le$Modules/segmented_error_tolerant_voter.v:100$140_Y (via $auto$simplemap.cc:136:simplemap_reduce$1569)
+   31: \low_wrap_diff_12 [0] (via $auto$simplemap.cc:277:simplemap_mux$452)
+   32: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.p [0] (via $auto$simplemap.cc:85:simplemap_bitop$2264)
+   33: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.g [0] (via $auto$simplemap.cc:85:simplemap_bitop$5116)
+   34: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:221$1801_Y (via $auto$simplemap.cc:85:simplemap_bitop$5100)
+   35: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.g [1] (via $auto$simplemap.cc:85:simplemap_bitop$5117)
+   36: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:221$1813_Y (via $auto$simplemap.cc:85:simplemap_bitop$5104)
+   37: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.g [3] (via $auto$simplemap.cc:85:simplemap_bitop$5121)
+   38: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:221$1819_Y (via $auto$simplemap.cc:85:simplemap_bitop$5106)
+   39: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.g [7] (via $auto$simplemap.cc:85:simplemap_bitop$5123)
+   40: $techmap$techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.$and$<techmap.v>:229$1834_Y (via $auto$simplemap.cc:85:simplemap_bitop$5115)
+   41: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$alumacc.cc:474:replace_alu$637.lcu.g [8] (via $auto$simplemap.cc:85:simplemap_bitop$5128)
+   42: $techmap$le$Modules/segmented_error_tolerant_voter.v:68$24.$auto$rtlil.cc:1832:Not$641 (via $auto$simplemap.cc:37:simplemap_not$1131)
+   43: $le$Modules/segmented_error_tolerant_voter.v:68$24_Y (via $auto$simplemap.cc:136:simplemap_reduce$1133)
+   44: \boundary_12 (via $auto$simplemap.cc:235:simplemap_logbin$647)
+   45: $3\vote[31:0] [31] (via $auto$simplemap.cc:277:simplemap_mux$908)
+   46: $2\vote[31:0] [31] (via $auto$simplemap.cc:277:simplemap_mux$941)
+   47: \vote [31] (via $auto$simplemap.cc:277:simplemap_mux$975)
+
+15. Executing ABC pass (technology mapping using ABC).
+
+15.1. Extracting gate netlist of module `\segmented_error_tolerant_voter' to `<abc-temp-dir>/input.blif'..
+Extracted 2139 gates and 2256 wires to a netlist network with 115 inputs and 38 outputs.
+
+15.1.1. Executing ABC.
+Running ABC command: berkeley-abc -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: Entered genlib library with 9 gates from file "<abc-temp-dir>/stdcells.genlib".
+ABC: + strash 
+ABC: + ifraig 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+15.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      618
+ABC RESULTS:               MUX cells:      164
+ABC RESULTS:               NOT cells:      186
+ABC RESULTS:                OR cells:      547
+ABC RESULTS:              XNOR cells:       57
+ABC RESULTS:               XOR cells:       36
+ABC RESULTS:        internal signals:     2103
+ABC RESULTS:           input signals:      115
+ABC RESULTS:          output signals:       38
+Removing temp directory.
+
+16. Executing OPT pass (performing simple optimizations).
+
+16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+<suppressed ~1 debug messages>
+
+16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \segmented_error_tolerant_voter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \segmented_error_tolerant_voter.
+Performed a total of 0 changes.
+
+16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\segmented_error_tolerant_voter'.
+Removed a total of 0 cells.
+
+16.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \segmented_error_tolerant_voter..
+Removed 0 unused cells and 873 unused wires.
+<suppressed ~11 debug messages>
+
+16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module segmented_error_tolerant_voter.
+
+16.9. Finished OPT passes. (There is nothing left to do.)
+
+17. Printing statistics.
+
+=== segmented_error_tolerant_voter ===
+
+   Number of wires:               1590
+   Number of wire bits:           1819
+   Number of public wires:          20
+   Number of public wire bits:     249
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1608
+     $_AND_                        618
+     $_MUX_                        164
+     $_NOT_                        186
+     $_OR_                         547
+     $_XNOR_                        57
+     $_XOR_                         36
+
+18. Executing LTP pass (find longest path).
+
+Longest topological path in segmented_error_tolerant_voter (length=40):
+    0: \r2 [9]
+    1: $abc$6899$new_n206_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$6952)
+    2: $abc$6899$new_n800_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7546)
+    3: $abc$6899$new_n917_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7663)
+    4: $abc$6899$new_n918_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7664)
+    5: $abc$6899$new_n919_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7665)
+    6: $abc$6899$new_n922_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7668)
+    7: $abc$6899$new_n923_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7669)
+    8: $abc$6899$new_n926_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7672)
+    9: $abc$6899$new_n927_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7673)
+   10: $abc$6899$new_n930_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7676)
+   11: $abc$6899$new_n931_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7677)
+   12: $abc$6899$new_n932_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7678)
+   13: $abc$6899$new_n933_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7679)
+   14: $abc$6899$new_n936_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7682)
+   15: $abc$6899$new_n937_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7683)
+   16: $abc$6899$new_n941_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7687)
+   17: $abc$6899$new_n942_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7688)
+   18: $abc$6899$new_n945_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7691)
+   19: $abc$6899$new_n946_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7692)
+   20: $abc$6899$new_n950_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7696)
+   21: $abc$6899$new_n951_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7697)
+   22: $abc$6899$new_n954_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7700)
+   23: $abc$6899$new_n994_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7740)
+   24: $abc$6899$new_n995_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7741)
+   25: $abc$6899$new_n999_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7745)
+   26: $abc$6899$new_n1000_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7746)
+   27: $abc$6899$new_n1004_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7750)
+   28: $abc$6899$new_n1103_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7849)
+   29: $abc$6899$new_n1104_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7850)
+   30: $abc$6899$new_n1105_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7851)
+   31: $abc$6899$new_n1106_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7852)
+   32: $abc$6899$new_n1108_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7854)
+   33: $abc$6899$new_n1109_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7855)
+   34: $abc$6899$new_n1110_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$7856)
+   35: \boundary_12 (via $abc$6899$auto$blifparse.cc:371:parse_blif$8005)
+   36: $abc$6899$new_n1290_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$8036)
+   37: $abc$6899$new_n1745_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$8491)
+   38: $abc$6899$new_n1749_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$8495)
+   39: $abc$6899$new_n1750_ (via $abc$6899$auto$blifparse.cc:371:parse_blif$8496)
+   40: \vote [30] (via $abc$6899$auto$blifparse.cc:371:parse_blif$8497)
+
+19. Executing JSON backend.
+
+End of script. Logfile hash: 4ee910154b
+CPU: user 4.54s system 0.00s, MEM: 42.11 MB total, 34.18 MB resident
+Yosys 0.9 (git sha1 1979e0b)
+Time spent: 41% 19x opt_merge (1 sec), 16% 19x opt_expr (0 sec), ...

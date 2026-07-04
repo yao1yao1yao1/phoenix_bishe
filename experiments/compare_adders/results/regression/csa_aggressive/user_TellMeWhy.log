@@ -1,0 +1,21 @@
+phoeniX Test Log
+Timestamp: 2026-05-05 00:46:48 PDT
+Test: user/TellMeWhy
+Run mode: exact
+Startup CSR init: alucsr=0x1, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: (none)
+Command: make PHOENIX_ALUCSR_INIT=0x1 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 PHOENIX_ALU_SETA_TRIGGER_BIT=7 USE_PREBUILT_FIBONACCI=0 code project=TellMeWhy
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project TellMeWhy
+
+make: *** [Makefile:59: code] Terminated
+
+Command exit code: 124
+VCD info: dumpfile phoeniX.vcd opened for output.

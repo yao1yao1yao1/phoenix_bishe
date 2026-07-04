@@ -1,0 +1,14 @@
+VCD info: dumpfile Arithmetic_Logic_Unit_ATMR_Fault_Injection_Testbench.vcd opened for output.
+[triple_accurate_lane0_fault] lane=0 fault_mask=0x00000040 healthy_out=0x00000037 voted_out=0x00000037
+[triple_accurate_lane1_fault] lane=1 fault_mask=0x00000800 healthy_out=0x00000037 voted_out=0x00000037
+[triple_accurate_lane2_fault] lane=2 fault_mask=0x04000000 healthy_out=0x00000037 voted_out=0x00000037
+[mixed_atmr_consensus] consensus vector found: a=0x00000001 b=0x00000002 sum=0x00000003
+[mixed_atmr_lane0_fault] lane=0 fault_mask=0x00000100 healthy_out=0x00000003 voted_out=0x00000003
+[mixed_atmr_lane1_fault] lane=1 fault_mask=0x00010000 healthy_out=0x00000003 voted_out=0x00000003
+[mixed_atmr_lane2_fault] lane=2 fault_mask=0x10000000 healthy_out=0x00000003 voted_out=0x00000003
+[fatmr_consensus] consensus vector found: a=0x00000001 b=0x00000002 sum=0x00000003
+[fatmr_lane0_fault] lane=0 fault_mask=0x00000004 healthy_out=0x00000003 voted_out=0x00000003
+[fatmr_lane1_fault] lane=1 fault_mask=0x00000400 healthy_out=0x00000003 voted_out=0x00000003
+[fatmr_lane2_fault] lane=2 fault_mask=0x00800000 healthy_out=0x00000003 voted_out=0x00000003
+[iple_accurate_double_fault_limit] double fault forced lane0/lane1 to 0xdeadbeef, voted_out=0xdeadbeef
+ATMR fault injection test passed.

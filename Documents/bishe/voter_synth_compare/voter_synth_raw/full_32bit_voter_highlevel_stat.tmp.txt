@@ -1,0 +1,27 @@
+
+9. Printing statistics.
+
+=== full_32bit_voter_for_synth ===
+
+   Number of wires:                 68
+   Number of wire bits:            813
+   Number of public wires:          33
+   Number of public wire bits:     400
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 54
+     $eq_2                           2
+     $eq_32                          3
+     $le_32                          6
+     $le_33                          3
+     $logic_and_1                    6
+     $logic_not_1                    3
+     $logic_or_1                    10
+     $mux_1                          2
+     $mux_32                         9
+     $mux_33                         3
+     $neg_33                         3
+     $pmux_32                        1
+     $sub_33                         3
+

@@ -1,0 +1,24 @@
+Test summary
+Log directory: /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid
+Per-test timeout: 120s
+Run mode: exact
+Startup CSR init: alucsr=0xFF080725, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: USE_SEGMENTED_ET_VOTER
+Use prebuilt fibonacci: 0
+Passed: 7
+Failed: 0
+Skipped: 2
+
+Passed tests
+PASS sample/bubble_sort -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/sample_bubble_sort.log
+PASS sample/factorial -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/sample_factorial.log
+PASS sample/factorial_abi -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/sample_factorial_abi.log
+PASS sample/fibonacci -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/sample_fibonacci.log
+PASS sample/find_max_array -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/sample_find_max_array.log
+PASS sample/sum1ton -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/sample_sum1ton.log
+PASS user/TellMeWhy -> /home/zyao/phoeniX-main/Documents/bishe/voter_compare/raw_logs/segmented/regression_hybrid/user_TellMeWhy.log
+
+Skipped tests
+SKIP user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)
+SKIP user/image_approx_eval (missing image_approx_eval.c/.s/.S entry file)

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="756" viewBox="0 0 1220 756">
+<rect x="0" y="0" width="1220" height="756" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">ATMR Unit-Level Validation Coverage</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">The dedicated ATMR testbench covers exact majority, threshold-aware voting, strict fallback, and F-ATMR behavior under multiple lane mixes.</text>
+<rect x="36.00" y="126.00" width="1148.00" height="108.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="54.00" y="144.00" width="138.00" height="28.00" fill="#155e75" stroke="#155e75" stroke-width="1.2" rx="10.00" />
+<text x="123.00" y="163.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Scenario 1</text>
+<text x="220.00" y="164.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">0x00040605</text>
+<text x="54.00" y="198.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Lane mix</text>
+<text x="162.00" y="198.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2 accurate + 1 SETA</text>
+<text x="466.00" y="198.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Expected voter behavior</text>
+<text x="676.00" y="198.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact majority is formed directly</text>
+<text x="1076.00" y="198.00" font-size="16" fill="#155e75" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<rect x="36.00" y="252.00" width="1148.00" height="108.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="54.00" y="270.00" width="138.00" height="28.00" fill="#0f766e" stroke="#0f766e" stroke-width="1.2" rx="10.00" />
+<text x="123.00" y="289.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Scenario 2</text>
+<text x="220.00" y="290.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">0xFF080725</text>
+<text x="54.00" y="324.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Lane mix</text>
+<text x="162.00" y="324.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1 accurate + CSA + SETA</text>
+<text x="466.00" y="324.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Expected voter behavior</text>
+<text x="676.00" y="324.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Reference lane + threshold voting is triggered</text>
+<text x="1076.00" y="324.00" font-size="16" fill="#0f766e" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<rect x="36.00" y="378.00" width="1148.00" height="108.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="54.00" y="396.00" width="138.00" height="28.00" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2" rx="10.00" />
+<text x="123.00" y="415.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Scenario 3</text>
+<text x="220.00" y="416.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">strict = 1</text>
+<text x="54.00" y="450.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Lane mix</text>
+<text x="162.00" y="450.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">same mixed-lane vector</text>
+<text x="466.00" y="450.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Expected voter behavior</text>
+<text x="676.00" y="450.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">No exact majority -&gt; fallback to reference accurate lane</text>
+<text x="1076.00" y="450.00" font-size="16" fill="#1d4ed8" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<rect x="36.00" y="504.00" width="1148.00" height="108.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<rect x="54.00" y="522.00" width="138.00" height="28.00" fill="#d97706" stroke="#d97706" stroke-width="1.2" rx="10.00" />
+<text x="123.00" y="541.00" font-size="12" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Scenario 4</text>
+<text x="220.00" y="542.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">F-ATMR</text>
+<text x="54.00" y="576.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Lane mix</text>
+<text x="162.00" y="576.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3 approximate lanes</text>
+<text x="466.00" y="576.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Expected voter behavior</text>
+<text x="676.00" y="576.00" font-size="13" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Near-consensus uses approximate majority / median fallback</text>
+<text x="1076.00" y="576.00" font-size="16" fill="#d97706" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<rect x="36.00" y="616.00" width="1148.00" height="110.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18.00" />
+<text x="56.00" y="650.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Validated voter capabilities</text>
+<text x="56.00" y="680.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">1. exact majority first</text>
+<text x="56.00" y="704.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">2. threshold-aware reference voting</text>
+<text x="360.00" y="680.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">3. strict-mode fallback</text>
+<text x="360.00" y="704.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">4. F-ATMR approximate majority / median path</text>
+</svg>

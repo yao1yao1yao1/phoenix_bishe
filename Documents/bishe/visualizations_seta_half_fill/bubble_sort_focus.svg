@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="380" viewBox="0 0 980 380">
+<rect x="0" y="0" width="980" height="380" fill="#f8fafc" stroke="none" rx="0" ry="0" />
+<text x="32" y="38" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a" text-anchor="start">bubble_sort Focus</text>
+<text x="32" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Program-level completion and cycle count under exact / CSA aggressive / original SETA / half-fill.</text>
+<text x="34" y="137" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Exact</text>
+<rect x="260" y="110" width="640" height="42" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<rect x="260" y="110" width="640.0" height="42" fill="#1d4ed8" stroke="none" rx="12" ry="12" />
+<text x="912.0" y="137" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">37818 cycles</text>
+<text x="34" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">CSA Aggressive</text>
+<rect x="260" y="170" width="640" height="42" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="278" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706" text-anchor="start">TIMEOUT</text>
+<text x="34" y="257" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Original SETA</text>
+<rect x="260" y="230" width="640" height="42" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="278" y="257" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706" text-anchor="start">TIMEOUT</text>
+<text x="34" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">SETA AW8 T7 Half-Fill</text>
+<rect x="260" y="290" width="640" height="42" fill="#e2e8f0" stroke="#cbd5e1" rx="12" ry="12" />
+<text x="278" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706" text-anchor="start">TIMEOUT</text>
+</svg>

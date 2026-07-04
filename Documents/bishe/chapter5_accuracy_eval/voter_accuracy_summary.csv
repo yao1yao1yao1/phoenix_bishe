@@ -1,0 +1,3 @@
+voter,MAE,NMAE,MaxAE,Error_Rate,exact_lane_outlier_hits,boundary_hits,win_cases,lose_cases,same_output_cases,tie_cases,notes
+full_32bit_voter,11877.168600,0.000002765369,262055,0.288000,2597,0,1120,0,8880,0,"host-side behavioral model, not RTL simulation; healthy_out=r0; samples=10000; seed=0x1BADF00D."
+segmented_error_tolerant_voter,26630.655900,0.000006200433,262055,0.400000,4000,2020,0,1120,8880,0,"host-side behavioral model, not RTL simulation; healthy_out=r0; samples=10000; seed=0x1BADF00D."

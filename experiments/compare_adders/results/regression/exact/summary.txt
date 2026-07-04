@@ -1,0 +1,24 @@
+Test summary
+Log directory: /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact
+Per-test timeout: 30s
+Run mode: exact
+Startup CSR init: alucsr=0x0, mulcsr=0, divcsr=0
+SETA trigger bit: 7
+Verilog defines: (none)
+Use prebuilt fibonacci: 0
+Passed: 7
+Failed: 0
+Skipped: 2
+
+Passed tests
+PASS sample/bubble_sort -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/sample_bubble_sort.log
+PASS sample/factorial -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/sample_factorial.log
+PASS sample/factorial_abi -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/sample_factorial_abi.log
+PASS sample/fibonacci -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/sample_fibonacci.log
+PASS sample/find_max_array -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/sample_find_max_array.log
+PASS sample/sum1ton -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/sample_sum1ton.log
+PASS user/TellMeWhy -> /home/zyao/phoeniX-main/experiments/compare_adders/results/regression/exact/user_TellMeWhy.log
+
+Skipped tests
+SKIP user/fibonacci_assembly (missing fibonacci_assembly.c/.s/.S entry file)
+SKIP user/image_approx_eval (missing image_approx_eval.c/.s/.S entry file)

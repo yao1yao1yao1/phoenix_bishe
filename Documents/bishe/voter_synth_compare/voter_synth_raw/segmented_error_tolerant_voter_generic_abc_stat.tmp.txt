@@ -1,0 +1,20 @@
+
+17. Printing statistics.
+
+=== segmented_error_tolerant_voter ===
+
+   Number of wires:               1590
+   Number of wire bits:           1819
+   Number of public wires:          20
+   Number of public wire bits:     249
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1608
+     $_AND_                        618
+     $_MUX_                        164
+     $_NOT_                        186
+     $_OR_                         547
+     $_XNOR_                        57
+     $_XOR_                         36
+

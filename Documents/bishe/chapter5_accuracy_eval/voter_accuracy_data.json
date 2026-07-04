@@ -1,0 +1,132 @@
+{
+  "config": {
+    "seed": "0x1BADF00D",
+    "samples": 10000,
+    "full_threshold": 8,
+    "t_low": 8,
+    "t_wrap": 8,
+    "low_width": 8,
+    "notes": "host-side behavioral model, not RTL simulation"
+  },
+  "scenario_counts": {
+    "r0-r1 close": 2000,
+    "r0-r2 close": 2000,
+    "r1-r2 close / r0 outlier": 2000,
+    "r1-r2 boundary close": 2000,
+    "fully unrelated random": 2000
+  },
+  "summary": [
+    {
+      "voter": "full_32bit_voter",
+      "MAE": 11877.1686,
+      "NMAE": 2.7653688105673926e-06,
+      "MaxAE": 262055,
+      "Error_Rate": 0.288,
+      "exact_lane_outlier_hits": 2597,
+      "boundary_hits": 0,
+      "win_cases": 1120,
+      "lose_cases": 0,
+      "same_output_cases": 8880,
+      "tie_cases": 0,
+      "notes": "host-side behavioral model, not RTL simulation; healthy_out=r0; samples=10000; seed=0x1BADF00D."
+    },
+    {
+      "voter": "segmented_error_tolerant_voter",
+      "MAE": 26630.6559,
+      "NMAE": 6.200432755565372e-06,
+      "MaxAE": 262055,
+      "Error_Rate": 0.4,
+      "exact_lane_outlier_hits": 4000,
+      "boundary_hits": 2020,
+      "win_cases": 0,
+      "lose_cases": 1120,
+      "same_output_cases": 8880,
+      "tie_cases": 0,
+      "notes": "host-side behavioral model, not RTL simulation; healthy_out=r0; samples=10000; seed=0x1BADF00D."
+    }
+  ],
+  "pairwise_counts": {
+    "different_output_cases": 1120,
+    "full_better_cases": 1120,
+    "segmented_better_cases": 0,
+    "same_output_cases": 8880,
+    "tie_cases": 0
+  },
+  "scenario_summary": {
+    "r0-r1 close": {
+      "count": 2000,
+      "full_MAE": 0.0,
+      "segmented_MAE": 0.0,
+      "full_Error_Rate": 0.0,
+      "segmented_Error_Rate": 0.0,
+      "different_output_cases": 0,
+      "same_output_cases": 2000,
+      "tie_cases": 0,
+      "full_better_cases": 0,
+      "segmented_better_cases": 0,
+      "full_exact_lane_outlier_hits": 0,
+      "segmented_exact_lane_outlier_hits": 0,
+      "segmented_boundary_hits": 0
+    },
+    "r0-r2 close": {
+      "count": 2000,
+      "full_MAE": 0.0,
+      "segmented_MAE": 0.0,
+      "full_Error_Rate": 0.0,
+      "segmented_Error_Rate": 0.0,
+      "different_output_cases": 0,
+      "same_output_cases": 2000,
+      "tie_cases": 0,
+      "full_better_cases": 0,
+      "segmented_better_cases": 0,
+      "full_exact_lane_outlier_hits": 0,
+      "segmented_exact_lane_outlier_hits": 0,
+      "segmented_boundary_hits": 0
+    },
+    "r1-r2 close / r0 outlier": {
+      "count": 2000,
+      "full_MAE": 525.1975,
+      "segmented_MAE": 525.1975,
+      "full_Error_Rate": 1.0,
+      "segmented_Error_Rate": 1.0,
+      "different_output_cases": 0,
+      "same_output_cases": 2000,
+      "tie_cases": 0,
+      "full_better_cases": 0,
+      "segmented_better_cases": 0,
+      "full_exact_lane_outlier_hits": 1717,
+      "segmented_exact_lane_outlier_hits": 2000,
+      "segmented_boundary_hits": 20
+    },
+    "r1-r2 boundary close": {
+      "count": 2000,
+      "full_MAE": 58860.6455,
+      "segmented_MAE": 132628.082,
+      "full_Error_Rate": 0.44,
+      "segmented_Error_Rate": 1.0,
+      "different_output_cases": 1120,
+      "same_output_cases": 880,
+      "tie_cases": 0,
+      "full_better_cases": 1120,
+      "segmented_better_cases": 0,
+      "full_exact_lane_outlier_hits": 880,
+      "segmented_exact_lane_outlier_hits": 2000,
+      "segmented_boundary_hits": 2000
+    },
+    "fully unrelated random": {
+      "count": 2000,
+      "full_MAE": 0.0,
+      "segmented_MAE": 0.0,
+      "full_Error_Rate": 0.0,
+      "segmented_Error_Rate": 0.0,
+      "different_output_cases": 0,
+      "same_output_cases": 2000,
+      "tie_cases": 0,
+      "full_better_cases": 0,
+      "segmented_better_cases": 0,
+      "full_exact_lane_outlier_hits": 0,
+      "segmented_exact_lane_outlier_hits": 0,
+      "segmented_boundary_hits": 0
+    }
+  }
+}

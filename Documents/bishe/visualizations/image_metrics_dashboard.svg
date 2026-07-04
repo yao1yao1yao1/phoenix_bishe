@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760">
+<rect x="0" y="0" width="1160" height="760" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Image Approximation Metrics Dashboard</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Application-level image quality metrics derived from the retained blur testcase and the host-side ALU model</text>
+<rect x="36.00" y="112.00" width="340.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="54.00" y="142.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">MAE</text>
+<line x1="58.00" y1="350.00" x2="354.00" y2="350.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="354.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="58.00" y1="305.00" x2="354.00" y2="305.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="309.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7.426</text>
+<line x1="58.00" y1="260.00" x2="354.00" y2="260.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="264.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">14.853</text>
+<line x1="58.00" y1="215.00" x2="354.00" y2="215.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="219.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">22.279</text>
+<line x1="58.00" y1="170.00" x2="354.00" y2="170.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="174.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">29.706</text>
+<line x1="58.00" y1="344.55" x2="354.00" y2="344.55" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6" />
+<text x="350.00" y="336.55" font-size="11" fill="#b91c1c" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">threshold 0.9</text>
+<rect x="89.57" y="193.48" width="35.52" height="156.52" fill="#d94841" rx="8" />
+<text x="107.33" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Aggressive</text>
+<text x="107.33" y="183.48" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">25.831</text>
+<rect x="188.24" y="222.91" width="35.52" height="127.09" fill="#f59e0b" rx="8" />
+<text x="206.00" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Medium</text>
+<text x="206.00" y="212.91" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">20.974</text>
+<rect x="286.91" y="350.00" width="35.52" height="0.00" fill="#1d9a6c" rx="8" />
+<text x="304.67" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Conservative</text>
+<text x="304.67" y="340.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0</text>
+<rect x="410.00" y="112.00" width="340.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="428.00" y="142.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">NMAE (%)</text>
+<line x1="432.00" y1="350.00" x2="728.00" y2="350.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="354.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="432.00" y1="305.00" x2="728.00" y2="305.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="309.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">2.912</text>
+<line x1="432.00" y1="260.00" x2="728.00" y2="260.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="264.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">5.825</text>
+<line x1="432.00" y1="215.00" x2="728.00" y2="215.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="219.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">8.737</text>
+<line x1="432.00" y1="170.00" x2="728.00" y2="170.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="174.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">11.649</text>
+<line x1="432.00" y1="344.59" x2="728.00" y2="344.59" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6" />
+<text x="724.00" y="336.59" font-size="11" fill="#b91c1c" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">threshold 0.35</text>
+<rect x="463.57" y="193.48" width="35.52" height="156.52" fill="#d94841" rx="8" />
+<text x="481.33" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Aggressive</text>
+<text x="481.33" y="183.48" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">10.13</text>
+<rect x="562.24" y="222.99" width="35.52" height="127.01" fill="#f59e0b" rx="8" />
+<text x="580.00" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Medium</text>
+<text x="580.00" y="212.99" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">8.22</text>
+<rect x="660.91" y="350.00" width="35.52" height="0.00" fill="#1d9a6c" rx="8" />
+<text x="678.67" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Conservative</text>
+<text x="678.67" y="340.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0</text>
+<rect x="784.00" y="112.00" width="340.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="802.00" y="142.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">MaxAE</text>
+<line x1="806.00" y1="350.00" x2="1102.00" y2="350.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="800.00" y="354.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="806.00" y1="305.00" x2="1102.00" y2="305.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="800.00" y="309.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">26.162</text>
+<line x1="806.00" y1="260.00" x2="1102.00" y2="260.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="800.00" y="264.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">52.325</text>
+<line x1="806.00" y1="215.00" x2="1102.00" y2="215.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="800.00" y="219.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">78.487</text>
+<line x1="806.00" y1="170.00" x2="1102.00" y2="170.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="800.00" y="174.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">104.65</text>
+<line x1="806.00" y1="339.68" x2="1102.00" y2="339.68" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6" />
+<text x="1098.00" y="331.68" font-size="11" fill="#b91c1c" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">threshold 6</text>
+<rect x="837.57" y="193.48" width="35.52" height="156.52" fill="#d94841" rx="8" />
+<text x="855.33" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Aggressive</text>
+<text x="855.33" y="183.48" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">91</text>
+<rect x="936.24" y="196.92" width="35.52" height="153.08" fill="#f59e0b" rx="8" />
+<text x="954.00" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Medium</text>
+<text x="954.00" y="186.92" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">89</text>
+<rect x="1034.91" y="350.00" width="35.52" height="0.00" fill="#1d9a6c" rx="8" />
+<text x="1052.67" y="372.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Conservative</text>
+<text x="1052.67" y="340.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0</text>
+<rect x="36.00" y="424.00" width="340.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="54.00" y="454.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Changed Pixels (%)</text>
+<line x1="58.00" y1="662.00" x2="354.00" y2="662.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="666.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="58.00" y1="617.00" x2="354.00" y2="617.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="621.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">28.601</text>
+<line x1="58.00" y1="572.00" x2="354.00" y2="572.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="576.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">57.201</text>
+<line x1="58.00" y1="527.00" x2="354.00" y2="527.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="531.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">85.802</text>
+<line x1="58.00" y1="482.00" x2="354.00" y2="482.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="52.00" y="486.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">114.402</text>
+<line x1="58.00" y1="575.46" x2="354.00" y2="575.46" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6" />
+<text x="350.00" y="567.46" font-size="11" fill="#b91c1c" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">threshold 55</text>
+<rect x="89.57" y="505.48" width="35.52" height="156.52" fill="#d94841" rx="8" />
+<text x="107.33" y="684.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Aggressive</text>
+<text x="107.33" y="495.48" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">99.48</text>
+<rect x="188.24" y="535.17" width="35.52" height="126.83" fill="#f59e0b" rx="8" />
+<text x="206.00" y="684.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Medium</text>
+<text x="206.00" y="525.17" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">80.61</text>
+<rect x="286.91" y="662.00" width="35.52" height="0.00" fill="#1d9a6c" rx="8" />
+<text x="304.67" y="684.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Conservative</text>
+<text x="304.67" y="652.00" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">0</text>
+<rect x="410.00" y="424.00" width="340.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="428.00" y="454.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Pixels Within 1 LSB (%)</text>
+<line x1="432.00" y1="662.00" x2="728.00" y2="662.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="666.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="432.00" y1="617.00" x2="728.00" y2="617.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="621.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">28.75</text>
+<line x1="432.00" y1="572.00" x2="728.00" y2="572.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="576.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">57.5</text>
+<line x1="432.00" y1="527.00" x2="728.00" y2="527.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="531.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">86.25</text>
+<line x1="432.00" y1="482.00" x2="728.00" y2="482.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="426.00" y="486.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">115</text>
+<rect x="463.57" y="656.41" width="35.52" height="5.59" fill="#d94841" rx="8" />
+<text x="481.33" y="684.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Aggressive</text>
+<text x="481.33" y="646.41" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">3.57</text>
+<rect x="562.24" y="631.67" width="35.52" height="30.33" fill="#f59e0b" rx="8" />
+<text x="580.00" y="684.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Medium</text>
+<text x="580.00" y="621.67" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">19.38</text>
+<rect x="660.91" y="505.48" width="35.52" height="156.52" fill="#1d9a6c" rx="8" />
+<text x="678.67" y="684.00" font-size="12" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Conservative</text>
+<text x="678.67" y="495.48" font-size="12" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">100</text>
+<text x="732.00" y="680.00" font-size="11" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">higher is better</text>
+<rect x="784.00" y="424.00" width="340.00" height="270.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="20" />
+<text x="802.00" y="454.00" font-size="18" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Verdict Summary</text>
+<text x="802.00" y="482.00" font-size="12" fill="#64748b" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Threshold-based decision used in the local report</text>
+<rect x="802.00" y="504.00" width="304.00" height="44.00" fill="#f8fafc" stroke="#d94841" stroke-width="1.2" rx="12" />
+<text x="816.00" y="532.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Aggressive (0x1)</text>
+<rect x="1004.00" y="512.00" width="88.00" height="28.00" fill="#d94841" rx="10" />
+<text x="1048.00" y="531.00" font-size="13" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">REJECT</text>
+<rect x="802.00" y="562.00" width="304.00" height="44.00" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.2" rx="12" />
+<text x="816.00" y="590.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Medium (0xf9)</text>
+<rect x="1004.00" y="570.00" width="88.00" height="28.00" fill="#d94841" rx="10" />
+<text x="1048.00" y="589.00" font-size="13" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">REJECT</text>
+<rect x="802.00" y="620.00" width="304.00" height="44.00" fill="#f8fafc" stroke="#1d9a6c" stroke-width="1.2" rx="12" />
+<text x="816.00" y="648.00" font-size="14" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Conservative (0x7f9)</text>
+<rect x="1004.00" y="628.00" width="88.00" height="28.00" fill="#1d9a6c" rx="10" />
+<text x="1048.00" y="647.00" font-size="13" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">ACCEPT</text>
+</svg>

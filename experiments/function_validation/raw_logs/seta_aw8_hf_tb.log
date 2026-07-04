@@ -1,0 +1,13 @@
+COMMAND: iverilog -IModules -o /tmp/seta_aw8_hf_tb.vvp Modules/SETA_AW8_T7_Half_Fill_Testbench.v
+COMMAND: vvp /tmp/seta_aw8_hf_tb.vvp
+VCD info: dumpfile SETA_AW8_T7_Half_Fill_Testbench.vcd opened for output.
+[basic_or] a=0x00000001 b=0x00000002 cin=0 exact=0x00000003 orig=0x00000003 half=0x00000003 cout=0
+[trigger_miss] a=0x00000040 b=0x00000020 cin=0 exact=0x00000060 orig=0x00000060 half=0x00000060 cout=0
+[trigger_hit] a=0x00000080 b=0x00000080 cin=0 exact=0x00000100 orig=0x000001ff half=0x000001c0 cout=0
+[sub_like_cin] a=0x00000000 b=0xffffffff cin=1 exact=0x00000000 orig=0x00000000 half=0x000000ff cout=1
+
+Random statistics versus exact 32-bit add-with-cin
+  Cases = 10000
+  Original SETA (ALU-style b+cin): MAE=55.884100 MaxAE=253 MeanBias=7.846700
+  AW8_T7_half_fill            : MAE=124.481600 MaxAE=255 MeanBias=101.234400
+SETA AW8 T7 half-fill test passed.

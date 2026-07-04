@@ -1,0 +1,8 @@
+COMMAND: iverilog -IModules -o /tmp/alu_seta_tb.vvp Modules/Arithmetic_Logic_Unit_SETA_Testbench.v
+COMMAND: vvp /tmp/alu_seta_tb.vvp
+VCD info: dumpfile Arithmetic_Logic_Unit_SETA_Testbench.vcd opened for output.
+[accurate_adder] csr=0x00000000 accurate=0x00010000 approx=0x00000000 seta=0x00000000 alu=0x00010000
+[approx_csa] csr=0x00000001 accurate=0x00000000 approx=0x0001000e seta=0x00000000 alu=0x0001000e
+[seta_adder] csr=0x00000003 accurate=0x00000000 approx=0x00000000 seta=0x0000ffff alu=0x0000ffff
+[seta_trigger_i7] csr=0x00000003 trigger=1 lower_fill=0x7f seta=0x000001ff alu=0x000001ff
+SETA integration test passed.

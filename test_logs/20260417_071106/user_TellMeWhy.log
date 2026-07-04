@@ -1,0 +1,21 @@
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project TellMeWhy
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Tell Me Why
+Aint Nothin' but a mistake
+(Now Number Five)
+
+--> EXECUTION FINISHED @                 8114 <--
+
+Firmware File: Software/User_Codes/TellMeWhy/TellMeWhy_firmware.hex
+
+ON  TIME:	       7652
+OFF TIME:	        460
+CPU USAGE:	         94%
+phoeniX_Testbench.v:267: $finish called at 8114 (1ns)

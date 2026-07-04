@@ -1,0 +1,20 @@
+# Template script rendered by run_voter_synth_compare.sh
+read_verilog Modules/full_32bit_voter_for_synth.v
+hierarchy -check -top full_32bit_voter_for_synth
+proc
+opt
+fsm
+opt
+memory
+opt
+tee -o /home/zyao/phoeniX-main/Documents/bishe/voter_synth_compare/voter_synth_raw/full_32bit_voter_highlevel_stat.tmp.txt stat -width
+techmap
+opt
+flatten
+opt
+tee -o /home/zyao/phoeniX-main/Documents/bishe/voter_synth_compare/voter_synth_raw/full_32bit_voter_preabc_ltp.tmp.txt ltp -noff
+abc -g AND,OR,XOR,XNOR,MUX
+opt
+tee -o /home/zyao/phoeniX-main/Documents/bishe/voter_synth_compare/voter_synth_raw/full_32bit_voter_generic_abc_stat.tmp.txt stat
+tee -o /home/zyao/phoeniX-main/Documents/bishe/voter_synth_compare/voter_synth_raw/full_32bit_voter_generic_abc_ltp.tmp.txt ltp -noff
+write_json /home/zyao/phoeniX-main/Documents/bishe/voter_synth_compare/voter_synth_raw/full_32bit_voter_generic_abc.json

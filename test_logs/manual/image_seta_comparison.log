@@ -1,0 +1,52 @@
+phoeniX Host-Side SETA Comparison Evaluator
+Input image: 16x16 synthetic grayscale pattern
+Kernel: 3x3 box blur, output pixels: 196
+Acceptance threshold: MAE <= 0.900, NMAE <= 0.35%, MaxAE <= 6, Changed <= 55.00%
+
+Profile aggressive (circuit = CSA, alucsr = 0x1)
+  MAE = 25.831 gray levels
+  NMAE = 10.13% of full scale
+  MaxAE = 91 gray levels
+  Changed pixels = 99.48%
+  Pixels within 1 LSB = 3.57%
+  Mean signed error = -1.689 gray levels
+  Signed error distribution = +:78, -:117, 0:1
+  Signed error range = [-72, 91]
+  Verdict = REJECT
+
+Profile medium (circuit = CSA, alucsr = 0xf9)
+  MAE = 20.974 gray levels
+  NMAE = 8.22% of full scale
+  MaxAE = 89 gray levels
+  Changed pixels = 80.61%
+  Pixels within 1 LSB = 19.38%
+  Mean signed error = -0.240 gray levels
+  Signed error distribution = +:72, -:86, 0:38
+  Signed error range = [-71, 89]
+  Verdict = REJECT
+
+Profile conservative (circuit = CSA, alucsr = 0x7f9)
+  MAE = 0.000 gray levels
+  NMAE = 0.00% of full scale
+  MaxAE = 0 gray levels
+  Changed pixels = 0.00%
+  Pixels within 1 LSB = 100.00%
+  Mean signed error = 0.000 gray levels
+  Signed error distribution = +:0, -:0, 0:196
+  Signed error range = [0, 0]
+  Verdict = ACCEPT
+
+Profile seta (circuit = SETA, alucsr = 0x3)
+  MAE = 42.168 gray levels
+  NMAE = 16.53% of full scale
+  MaxAE = 110 gray levels
+  Changed pixels = 100.00%
+  Pixels within 1 LSB = 14.79%
+  Mean signed error = 17.709 gray levels
+  Signed error distribution = +:146, -:50, 0:0
+  Signed error range = [-81, 110]
+  Verdict = REJECT
+
+Guideline:
+  This report is intended to compare the newly integrated SETA path against the previously visualized CSA profiles.
+  Program-level stability and image-quality metrics should be read together before choosing a default ALU profile.

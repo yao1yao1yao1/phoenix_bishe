@@ -1,0 +1,3 @@
+VCD info: dumpfile Documents/bishe/voter_synth_compare/voter_synth_raw/segmented_error_tolerant_voter_activity.vcd opened for output.
+SEGMENTED_VOTER_ACTIVITY vectors=10000 vote_bit_toggles=159902 total_output_toggles=163901 internal_observed_toggles=19846
+/home/zyao/phoeniX-main/Modules/segmented_error_tolerant_voter_activity_tb.v:244: $finish called at 10001 (1ns)

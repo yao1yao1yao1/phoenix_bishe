@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="696" viewBox="0 0 980 696">
+<rect x="0" y="0" width="980" height="696" fill="#f8fafc" />
+<text x="36.00" y="42.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">phoeniX Regression Status Matrix</text>
+<text x="36.00" y="72.00" font-size="15" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Existing sample and user testcases under the exact profile and the current safe approximate profile</text>
+<rect x="36.00" y="102.00" width="430.00" height="150.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="56.00" y="134.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Exact Mode</text>
+<text x="56.00" y="164.00" font-size="14" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CSR: alucsr=0, mulcsr=0, divcsr=0</text>
+<rect x="54.00" y="200.00" width="125.33" height="74.00" fill="#f8fafc" stroke="#1d9a6c" stroke-width="1.2" rx="14" />
+<text x="70.00" y="230.00" font-size="14" fill="#1d9a6c" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<text x="163.33" y="248.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7</text>
+<rect x="185.33" y="200.00" width="125.33" height="74.00" fill="#f8fafc" stroke="#d94841" stroke-width="1.2" rx="14" />
+<text x="201.33" y="230.00" font-size="14" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">FAIL</text>
+<text x="294.67" y="248.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<rect x="316.67" y="200.00" width="125.33" height="74.00" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.2" rx="14" />
+<text x="332.67" y="230.00" font-size="14" fill="#f59e0b" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SKIP</text>
+<text x="426.00" y="248.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1</text>
+<rect x="514.00" y="102.00" width="430.00" height="150.00" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="18" />
+<text x="534.00" y="134.00" font-size="22" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Approx Mode</text>
+<text x="534.00" y="164.00" font-size="14" fill="#475569" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">CSR: alucsr=0, mulcsr=1, divcsr=1</text>
+<rect x="532.00" y="200.00" width="125.33" height="74.00" fill="#f8fafc" stroke="#1d9a6c" stroke-width="1.2" rx="14" />
+<text x="548.00" y="230.00" font-size="14" fill="#1d9a6c" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<text x="641.33" y="248.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">7</text>
+<rect x="663.33" y="200.00" width="125.33" height="74.00" fill="#f8fafc" stroke="#d94841" stroke-width="1.2" rx="14" />
+<text x="679.33" y="230.00" font-size="14" fill="#d94841" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">FAIL</text>
+<text x="772.67" y="248.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<rect x="794.67" y="200.00" width="125.33" height="74.00" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.2" rx="14" />
+<text x="810.67" y="230.00" font-size="14" fill="#f59e0b" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SKIP</text>
+<text x="904.00" y="248.00" font-size="30" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="end">1</text>
+<rect x="36.00" y="260.00" width="908.00" height="44.00" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1" rx="10" />
+<text x="54.00" y="288.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">Testcase</text>
+<text x="636.00" y="288.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Exact</text>
+<text x="796.00" y="288.00" font-size="16" fill="#0f172a" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">Approx</text>
+<rect x="36.00" y="304.00" width="908.00" height="44.00" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="332.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">bubble_sort [sample]</text>
+<rect x="574.00" y="312.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="336.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="312.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="336.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="348.00" width="908.00" height="44.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="376.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">factorial [sample]</text>
+<rect x="574.00" y="356.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="380.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="356.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="380.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="392.00" width="908.00" height="44.00" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="420.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">factorial_abi [sample]</text>
+<rect x="574.00" y="400.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="424.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="400.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="424.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="436.00" width="908.00" height="44.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="464.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">fibonacci [sample]</text>
+<rect x="574.00" y="444.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="468.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="444.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="468.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="480.00" width="908.00" height="44.00" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="508.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">find_max_array [sample]</text>
+<rect x="574.00" y="488.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="512.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="488.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="512.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="524.00" width="908.00" height="44.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="552.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">sum1ton [sample]</text>
+<rect x="574.00" y="532.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="556.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="532.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="556.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="568.00" width="908.00" height="44.00" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="596.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">TellMeWhy [user]</text>
+<rect x="574.00" y="576.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="636.00" y="600.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="734.00" y="576.00" width="124.00" height="28.00" fill="#1d9a6c" stroke="#1d9a6c" stroke-width="1" rx="10" />
+<text x="796.00" y="600.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">PASS</text>
+<rect x="36.00" y="612.00" width="908.00" height="44.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+<text x="54.00" y="640.00" font-size="15" fill="#0f172a" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">fibonacci_assembly [user]</text>
+<rect x="574.00" y="620.00" width="124.00" height="28.00" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" rx="10" />
+<text x="636.00" y="644.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SKIP</text>
+<rect x="734.00" y="620.00" width="124.00" height="28.00" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" rx="10" />
+<text x="796.00" y="644.00" font-size="14" fill="#ffffff" font-weight="700" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="middle">SKIP</text>
+<rect x="38.00" y="650.00" width="24.00" height="24.00" fill="#1d9a6c" rx="6" />
+<text x="72.00" y="668.00" font-size="14" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">PASS</text>
+<rect x="158.00" y="650.00" width="24.00" height="24.00" fill="#d94841" rx="6" />
+<text x="192.00" y="668.00" font-size="14" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">FAIL</text>
+<rect x="278.00" y="650.00" width="24.00" height="24.00" fill="#f59e0b" rx="6" />
+<text x="312.00" y="668.00" font-size="14" fill="#334155" font-weight="400" font-family="IBM Plex Sans, DejaVu Sans, Arial, sans-serif" text-anchor="start">SKIP</text>
+</svg>

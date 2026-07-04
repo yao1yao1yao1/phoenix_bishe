@@ -1,0 +1,30 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 03:48:56 PDT
+Test: user/TellMeWhy
+Run mode: approx
+Startup CSR init: alucsr=0x3, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0x3 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 code project=TellMeWhy
+
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project TellMeWhy
+
+VCD info: dumpfile phoeniX.vcd opened for output.
+Tell Me Why
+Aint Nothin' but a mistake
+(Now Number Five)
+
+--> EXECUTION FINISHED @                 8114 <--
+
+Firmware File: Software/User_Codes/TellMeWhy/TellMeWhy_firmware.hex
+
+ON  TIME:	       7652
+OFF TIME:	        460
+CPU USAGE:	         94%
+phoeniX_Testbench.v:267: $finish called at 8114 (1ns)
+
+Command exit code: 0

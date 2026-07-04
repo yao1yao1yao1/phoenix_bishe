@@ -1,0 +1,15 @@
+phoeniX Test Log
+Timestamp: 2026-04-18 00:45:54 PDT
+Test: sample/bubble_sort
+Run mode: exact
+Startup CSR init: alucsr=0, mulcsr=0, divcsr=0
+Command: make PHOENIX_ALUCSR_INIT=0 PHOENIX_MULCSR_INIT=0 PHOENIX_DIVCSR_INIT=0 USE_PREBUILT_FIBONACCI=0 sample project=bubble_sort
+
+Creating start program elf file
+
+Creating firmware elf file
+
+riscv64-unknown-elf-objcopy:Software/Sample_C_Codes/bubble_sort/bubble_sort_firmware.elf: file format not recognized
+make: *** [Makefile:76: firmware.elf] Error 1
+
+Command exit code: 2
