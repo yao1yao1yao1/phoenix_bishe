@@ -77,6 +77,7 @@ module Multiplier_Unit
     wire [31 : 0] multiplier_input_2;   // Latched modules input 2
 
     wire [63 : 0] result;               
+    reg  [63 : 0] exact_product_result;
 
     reg  multiplier_0_enable;
     reg  multiplier_1_enable;
@@ -106,13 +107,26 @@ module Multiplier_Unit
     localparam signal_high = 2'b01;
     localparam signal_low  = 2'b10;
 
-    reg reset_controller_enable;
-    reg state_machine_enable;
+    reg reset_controller_enable = 1'b0;
+    reg state_machine_enable = 1'b0;
+    reg multiplier_force_exact_accuracy;
+    reg multiplier_use_exact_result;
 
     always @(*) 
     begin
         operand_1 = rs1;
         operand_2 = rs2;
+        input_1 = 32'b0;
+        input_2 = 32'b0;
+        multiplier_unit_output = 32'b0;
+        multiplier_0_enable = 1'b0;
+        multiplier_1_enable = 1'b0;
+        multiplier_2_enable = 1'b0;
+        multiplier_3_enable = 1'b0;
+        multiplier_force_exact_accuracy = 1'b0;
+        multiplier_use_exact_result = 1'b0;
+        exact_product_result = 64'b0;
+
         if (!reset_enable_signals)
         begin
         case ({funct7, funct3, opcode})
@@ -120,67 +134,100 @@ module Multiplier_Unit
             begin
                 input_1 = $signed(operand_1);
                 input_2 = $signed(operand_2);
+                exact_product_result = {32'b0, operand_1} * {32'b0, operand_2};
                 multiplier_unit_output = result[31 : 0];
-                case (control_status_register[2 : 1])
-                    2'b00:   begin multiplier_0_enable = 1'b1; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b01:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b1; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b10:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b1; multiplier_3_enable = 1'b0; end
-                    2'b11:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b1; end 
-                    default: begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                endcase
+                select_multiplier_path(1'b1);
             end
             {`MULDIV, `MULH, `OP} : 
             begin 
                 input_1 = $signed(operand_1);
                 input_2 = $signed(operand_2);
+                exact_product_result = $signed({{32{operand_1[31]}}, operand_1}) * $signed({{32{operand_2[31]}}, operand_2});
                 multiplier_unit_output = result >>> 32;
-                case (control_status_register[2 : 1])
-                    2'b00:   begin multiplier_0_enable = 1'b1; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b01:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b1; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b10:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b1; multiplier_3_enable = 1'b0; end
-                    2'b11:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b1; end 
-                    default: begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                endcase
+                select_multiplier_path(1'b0);
             end
             {`MULDIV, `MULHSU, `OP} : 
             begin
                 input_1 = $signed(operand_1);
                 input_2 = operand_2;
+                exact_product_result = $signed({{32{operand_1[31]}}, operand_1}) * $signed({32'b0, operand_2});
                 multiplier_unit_output = result >>> 32;
-                case (control_status_register[2 : 1])
-                    2'b00:   begin multiplier_0_enable = 1'b1; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b01:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b1; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b10:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b1; multiplier_3_enable = 1'b0; end
-                    2'b11:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b1; end 
-                    default: begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                endcase
+                select_multiplier_path(1'b0);
             end
             {`MULDIV, `MULHU, `OP} : 
             begin
                 input_1 = operand_1;
                 input_2 = operand_2;
+                exact_product_result = {32'b0, operand_1} * {32'b0, operand_2};
                 multiplier_unit_output = result >> 32;
-                case (control_status_register[2 : 1])
-                    2'b00:   begin multiplier_0_enable = 1'b1; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b01:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b1; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                    2'b10:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b1; multiplier_3_enable = 1'b0; end
-                    2'b11:   begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b1; end 
-                    default: begin multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0; multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0; end
-                endcase
+                select_multiplier_path(1'b0);
             end
             default: 
             begin
-                multiplier_unit_output = 32'bz; 
-                multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0;
-                multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0;
+                multiplier_unit_output = 32'b0; 
             end
         endcase
-        end else if (reset_enable_signals) 
-        begin
-            multiplier_0_enable = 1'b0; multiplier_1_enable = 1'b0;
-            multiplier_2_enable = 1'b0; multiplier_3_enable = 1'b0;
         end
     end
+
+    task select_multiplier_path;
+        input allow_sha_mul;
+        begin
+            multiplier_0_enable = 1'b0;
+            multiplier_1_enable = 1'b0;
+            multiplier_2_enable = 1'b0;
+            multiplier_3_enable = 1'b0;
+            multiplier_force_exact_accuracy = 1'b0;
+            multiplier_use_exact_result = 1'b0;
+
+            if (!control_status_register[0])
+            begin
+                multiplier_0_enable = 1'b1;
+                multiplier_force_exact_accuracy = 1'b1;
+                multiplier_use_exact_result = 1'b1;
+            end
+            else
+            begin
+                case (control_status_register[2 : 1])
+                    2'b00:
+                    begin
+                        multiplier_0_enable = 1'b1;
+                    end
+                    2'b01:
+                    begin
+                        if (allow_sha_mul && GENERATE_CIRCUIT_2)
+                        begin
+                            multiplier_1_enable = 1'b1;
+                        end
+                        else
+                        begin
+                            multiplier_0_enable = 1'b1;
+                            multiplier_force_exact_accuracy = 1'b1;
+                            multiplier_use_exact_result = 1'b1;
+                        end
+                    end
+                    2'b10:
+                    begin
+                        multiplier_0_enable = 1'b1;
+                        multiplier_force_exact_accuracy = 1'b1;
+                        multiplier_use_exact_result = 1'b1;
+                    end
+                    2'b11:
+                    begin
+                        multiplier_0_enable = 1'b1;
+                        multiplier_force_exact_accuracy = 1'b1;
+                        multiplier_use_exact_result = 1'b1;
+                    end
+                    default:
+                    begin
+                        multiplier_0_enable = 1'b1;
+                        multiplier_force_exact_accuracy = 1'b1;
+                        multiplier_use_exact_result = 1'b1;
+                    end
+                endcase
+            end
+        end
+    endtask
 
     assign multiplier_unit_busy = (multiplier_0_enable | multiplier_1_enable | multiplier_2_enable | multiplier_3_enable);
 
@@ -201,6 +248,10 @@ module Multiplier_Unit
     
     always @(*) 
     begin
+        reset_enable_signals = 1'b0;
+        next_state = signal_low;
+        reset_controller_enable = 1'b0;
+
         case (signal_state)
             signal_zero:   
                 begin 
@@ -243,15 +294,20 @@ module Multiplier_Unit
     wire enables_combine = (multiplier_0_enable | multiplier_1_enable | multiplier_2_enable | multiplier_3_enable);
     always @(posedge enables_combine) 
     begin circuits_input_enable <= 1; end
-    assign multiplier_input_1  = (circuits_input_enable) ? input_1 : 32'bz;
-    assign multiplier_input_2  = (circuits_input_enable) ? input_2 : 32'bz;
-    assign multiplier_accuracy = (circuits_input_enable) ? (control_status_register[9 : 3] | {7{~control_status_register[0]}}) : 7'bz;
+    assign multiplier_input_1  = (circuits_input_enable) ? input_1 : 32'b0;
+    assign multiplier_input_2  = (circuits_input_enable) ? input_2 : 32'b0;
+    assign multiplier_accuracy = (circuits_input_enable) ? ((multiplier_force_exact_accuracy) ? {7{1'b1}} : (control_status_register[9 : 3] | {7{~control_status_register[0]}})) : {7{1'b1}};
 
     // Assigning multiplier circuits' results to top unit result
-    assign result = (multiplier_0_enable) ? multiplier_0_result :
+    assign result = (multiplier_use_exact_result) ? exact_product_result :
+                    (multiplier_0_enable) ? multiplier_0_result :
                     (multiplier_1_enable) ? multiplier_1_result :
                     (multiplier_2_enable) ? multiplier_2_result :
-                    (multiplier_3_enable) ? multiplier_3_result : multiplier_0_result;
+                    (multiplier_3_enable) ? multiplier_3_result : exact_product_result;
+
+    wire sha_mul_enable_wire = multiplier_1_enable_wire & control_status_register[0] & (control_status_register[2 : 1] == 2'b01);
+    wire [31 : 0] sha_mul_input_1 = (sha_mul_enable_wire) ? multiplier_input_1 : 32'b0;
+    wire [31 : 0] sha_mul_input_2 = (sha_mul_enable_wire) ? multiplier_input_2 : 32'b0;
 
     // *** Instantiate your multiplier circuit here ***
     // Please instantiate your multiplier module according to the guidelines and naming conventions of phoeniX
@@ -274,37 +330,61 @@ module Multiplier_Unit
             //----------------------------------
             // End of Circuit 1 instantiation
         end
+        else
+        begin : Multiplier_1_Disabled_Block
+            assign multiplier_0_result = 64'b0;
+            assign multiplier_0_busy = 1'b0;
+        end
         if (GENERATE_CIRCUIT_2)
         begin : Multiplier_2_Generate_Block
-            // Circuit 2 instantiation
+            // Circuit 2 (SHA-Mul) instantiation
             //-------------------------------
-            sample_multiplier mul
+            sha_mul #(.WIDTH(32), .K(8)) mul
             (
                 .clk(clk),
-                .enable(multiplier_0_enable_wire),
-                .multiplier_input_1(multiplier_input_1),
-                .multiplier_input_2(multiplier_input_2),
-                .multiplier_result(multiplier_0_result),
-                .multiplier_busy(multiplier_0_busy)
+                .enable(sha_mul_enable_wire),
+                .Operand_1(sha_mul_input_1),
+                .Operand_2(sha_mul_input_2),
+                .Result(multiplier_1_result),
+                .Busy(multiplier_1_busy)
             );
             //-------------------------------
             // End of Circuit 2 instantiation
+        end
+        else
+        begin : Multiplier_2_Disabled_Block
+            assign multiplier_1_result = 64'b0;
+            assign multiplier_1_busy = 1'b0;
         end
         if (GENERATE_CIRCUIT_3)
         begin : Multiplier_3_Generate_Block
             // Circuit 3 instantiation
             //-------------------------------
+            assign multiplier_2_result = 64'b0;
+            assign multiplier_2_busy = 1'b0;
 
             //-------------------------------
             // End of Circuit 3 instantiation
+        end
+        else
+        begin : Multiplier_3_Disabled_Block
+            assign multiplier_2_result = 64'b0;
+            assign multiplier_2_busy = 1'b0;
         end
         if (GENERATE_CIRCUIT_4)
         begin : Multiplier_4_Generate_Block
             // Circuit 4 instantiation
             //-------------------------------
+            assign multiplier_3_result = 64'b0;
+            assign multiplier_3_busy = 1'b0;
 
             //-------------------------------
             // End of Circuit 4 instantiation
+        end
+        else
+        begin : Multiplier_4_Disabled_Block
+            assign multiplier_3_result = 64'b0;
+            assign multiplier_3_busy = 1'b0;
         end
     endgenerate
     // -------------------------------------------------------------------------------------------------------
@@ -402,65 +482,57 @@ module Approximate_Accuracy_Controllable_Multiplier_16bit
     output reg Busy
 );
 
-    reg     [ 7 : 0] mul_input_1;
-    reg     [ 7 : 0] mul_input_2;
-    wire    [15 : 0] mul_result;
+    wire [15 : 0] partial_result_1;
+    wire [15 : 0] partial_result_2;
+    wire [15 : 0] partial_result_3;
+    wire [15 : 0] partial_result_4;
 
-    reg     [15 : 0] partial_result_1;
-    reg     [15 : 0] partial_result_2;
-    reg     [15 : 0] partial_result_3;
-    reg     [15 : 0] partial_result_4;
-
-    Approximate_Accuracy_Controllable_Multiplier_8bit mul
+    Approximate_Accuracy_Controllable_Multiplier_8bit mul_LOWxLOW
     (
         .Er(Er),
-        .Operand_1(mul_input_1),
-        .Operand_2(mul_input_2),
-        .Result(mul_result)
+        .Operand_1(Operand_1[ 7 : 0]),
+        .Operand_2(Operand_2[ 7 : 0]),
+        .Result(partial_result_1)
     );
 
-    reg [2 : 0] state;
-    reg [2 : 0] next_state;
+    Approximate_Accuracy_Controllable_Multiplier_8bit mul_HIGHxLOW
+    (
+        .Er({7{1'b1}}),
+        .Operand_1(Operand_1[15 : 8]),
+        .Operand_2(Operand_2[ 7 : 0]),
+        .Result(partial_result_2)
+    );
 
-    always @(posedge clk) 
-    begin
-        if (~enable)    state <= 3'b000;
-        else            state <= next_state;
-    end
+    Approximate_Accuracy_Controllable_Multiplier_8bit mul_LOWxHIGH
+    (
+        .Er({7{1'b1}}),
+        .Operand_1(Operand_1[ 7 : 0]),
+        .Operand_2(Operand_2[15 : 8]),
+        .Result(partial_result_3)
+    );
+
+    Approximate_Accuracy_Controllable_Multiplier_8bit mul_HIGHxHIGH
+    (
+        .Er({7{1'b1}}),
+        .Operand_1(Operand_1[15 : 8]),
+        .Operand_2(Operand_2[15 : 8]),
+        .Result(partial_result_4)
+    );
 
     always @(*) 
     begin
-        next_state <= 'bz;
-       
-        case (state)
-            3'b000 : 
-            begin 
-                mul_input_1 <= 'bz; 
-                mul_input_2 <= 'bz; 
-                
-                partial_result_1 <= 'bz; 
-                partial_result_2 <= 'bz; 
-                partial_result_3 <= 'bz; 
-                partial_result_4 <= 'bz; 
-                
-                Busy <= 1'b0; 
-                next_state <= 3'b001; 
-            end
-            3'b001 : begin mul_input_1 <= Operand_1[ 7 : 0]; mul_input_2 <= Operand_2[ 7 : 0]; partial_result_1 <= mul_result; next_state <= 3'b010; Busy <= 1'b1; end
-            3'b010 : begin mul_input_1 <= Operand_1[15 : 8]; mul_input_2 <= Operand_2[ 7 : 0]; partial_result_2 <= mul_result; next_state <= 3'b011; end
-            3'b011 : begin mul_input_1 <= Operand_1[ 7 : 0]; mul_input_2 <= Operand_2[15 : 8]; partial_result_3 <= mul_result; next_state <= 3'b100; end
-            3'b100 : begin mul_input_1 <= Operand_1[15 : 8]; mul_input_2 <= Operand_2[15 : 8]; partial_result_4 <= mul_result; next_state <= 3'b101; end
-            3'b101 : 
-            begin 
-                Result =    {16'b0, partial_result_1} +
-                            {8'b0,  partial_result_2, 8'b0} +
-                            {8'b0,  partial_result_3, 8'b0} +
-                            {partial_result_4, 16'b0}; 
-
-                next_state <= 3'b000; 
-                Busy <= 1'b0;
-            end
-        endcase 
+        Busy = 1'b0;
+        if (enable)
+        begin
+            Result =    {16'b0, partial_result_1} +
+                        {8'b0,  partial_result_2, 8'b0} +
+                        {8'b0,  partial_result_3, 8'b0} +
+                        {partial_result_4, 16'b0};
+        end
+        else
+        begin
+            Result = 32'b0;
+        end
     end
 endmodule
 
@@ -678,6 +750,52 @@ module ATC_8
     iCAC #(8, 1) iCAC_4 (PP_7, PP_8, P4, Q4);
 
     assign V1 = Q1 | Q2 << 2 | Q3 << 4 | Q4 << 6;
+endmodule
+
+module sha_mul
+#(
+    parameter WIDTH = 32,
+    parameter K = 8
+)
+(
+    input wire clk,
+    input wire enable,
+    input wire [31 : 0] Operand_1,
+    input wire [31 : 0] Operand_2,
+    output reg [63 : 0] Result,
+    output reg Busy
+);
+    wire [23 : 0] A_H = Operand_1[31 : 8];
+    wire [ 7 : 0] A_L = Operand_1[ 7 : 0];
+    wire [23 : 0] B_H = Operand_2[31 : 8];
+    wire [ 7 : 0] B_L = Operand_2[ 7 : 0];
+
+    wire [ 7 : 0] A_L_hf = {A_L[7], |A_L[6 : 0], 6'b000000};
+    wire [ 7 : 0] B_L_hf = {B_L[7], |B_L[6 : 0], 6'b000000};
+
+    wire [47 : 0] high_product  = A_H * B_H;
+    wire [31 : 0] cross_product_1 = A_H * B_L_hf;
+    wire [31 : 0] cross_product_2 = B_H * A_L_hf;
+    wire [15 : 0] low_product = A_L_hf * B_L_hf;
+
+    wire [63 : 0] approx_product = {high_product, 16'b0} +
+                                   {24'b0, cross_product_1, 8'b0} +
+                                   {24'b0, cross_product_2, 8'b0} +
+                                   {48'b0, low_product};
+
+    always @(*)
+    begin
+        if (enable)
+        begin
+            Result = approx_product;
+            Busy = 1'b0;
+        end
+        else
+        begin
+            Result = 64'b0;
+            Busy = 1'b0;
+        end
+    end
 endmodule
 
 module sample_multiplier

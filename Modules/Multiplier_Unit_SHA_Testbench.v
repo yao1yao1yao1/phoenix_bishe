@@ -1,0 +1,204 @@
+`timescale 1 ns / 1 ns
+`include "Multiplier_Unit.v"
+
+module Multiplier_Unit_SHA_Testbench;
+
+    reg clk;
+    reg [ 6 : 0] opcode;
+    reg [ 6 : 0] funct7;
+    reg [ 2 : 0] funct3;
+    reg [31 : 0] control_status_register;
+    reg [31 : 0] rs1;
+    reg [31 : 0] rs2;
+
+    wire multiplier_unit_busy;
+    wire [31 : 0] multiplier_unit_output;
+
+    Multiplier_Unit
+    #(
+        .GENERATE_CIRCUIT_1(1),
+        .GENERATE_CIRCUIT_2(1),
+        .GENERATE_CIRCUIT_3(0),
+        .GENERATE_CIRCUIT_4(0)
+    )
+    dut
+    (
+        .clk(clk),
+        .opcode(opcode),
+        .funct7(funct7),
+        .funct3(funct3),
+        .control_status_register(control_status_register),
+        .rs1(rs1),
+        .rs2(rs2),
+        .multiplier_unit_busy(multiplier_unit_busy),
+        .multiplier_unit_output(multiplier_unit_output)
+    );
+
+    initial
+    begin
+        clk = 1'b0;
+        forever #5 clk = ~clk;
+    end
+
+    task run_mul_mode;
+        input [31 : 0] csr_value;
+        input [31 : 0] operand_a;
+        input [31 : 0] operand_b;
+        output [31 : 0] observed;
+        begin
+            opcode = 7'b0000000;
+            funct7 = 7'b0000000;
+            funct3 = 3'b000;
+            rs1 = 32'b0;
+            rs2 = 32'b0;
+            control_status_register = 32'h0000_0000;
+            repeat (2) @(posedge clk);
+            wait (dut.reset_enable_signals === 1'b0);
+
+            opcode = `OP;
+            funct7 = `MULDIV;
+            funct3 = `MUL;
+            rs1 = operand_a;
+            rs2 = operand_b;
+            control_status_register = csr_value;
+            #1;
+            observed = multiplier_unit_output;
+        end
+    endtask
+
+    task run_vector;
+        input [255 : 0] case_name;
+        input [31 : 0] operand_a;
+        input [31 : 0] operand_b;
+        reg [31 : 0] exact_out;
+        reg [31 : 0] sha_out;
+        reg [63 : 0] exact_full;
+        reg signed [63 : 0] error_value;
+        begin
+            exact_full = {32'b0, operand_a} * {32'b0, operand_b};
+
+            run_mul_mode(32'h0000_0000, operand_a, operand_b, exact_out);
+            run_mul_mode(32'h0000_0003, operand_a, operand_b, sha_out);
+
+            error_value = {32'b0, sha_out} - {32'b0, exact_out};
+
+            $display("%0s", case_name);
+            $display("  rs1=0x%08h rs2=0x%08h", operand_a, operand_b);
+            $display("  exact64=0x%016h exact32=0x%08h sha32=0x%08h error=%0d",
+                     exact_full, exact_out, sha_out, error_value);
+
+            if (exact_out !== exact_full[31 : 0])
+            begin
+                $display("ERROR: exact mode mismatch, expected low32=0x%08h", exact_full[31 : 0]);
+                $finish;
+            end
+
+            if ((^exact_out) === 1'bx)
+            begin
+                $display("ERROR: exact output contains x/z bits.");
+                $finish;
+            end
+
+            if ((^sha_out) === 1'bx)
+            begin
+                $display("ERROR: SHA-Mul output contains x/z bits.");
+                $finish;
+            end
+        end
+    endtask
+
+    task run_high_sha_selection_check;
+        input [2 : 0] high_funct3;
+        input [255 : 0] instr_name;
+        input [31 : 0] expected_high;
+        reg [31 : 0] observed_high;
+        begin
+            opcode = 7'b0000000;
+            funct7 = 7'b0000000;
+            funct3 = 3'b000;
+            rs1 = 32'b0;
+            rs2 = 32'b0;
+            control_status_register = 32'h0000_0000;
+            repeat (2) @(posedge clk);
+            wait (dut.reset_enable_signals === 1'b0);
+
+            opcode = `OP;
+            funct7 = `MULDIV;
+            funct3 = high_funct3;
+            rs1 = 32'hFFFF_FFFF;
+            rs2 = 32'h0000_0002;
+            control_status_register = 32'h0000_0003;
+            #1;
+            observed_high = multiplier_unit_output;
+            $display("%0s with SHA select: high32=0x%08h expected=0x%08h", instr_name, observed_high, expected_high);
+            if ((^observed_high) === 1'bx)
+            begin
+                $display("ERROR: %0s output contains x/z bits.", instr_name);
+                $finish;
+            end
+
+            if (observed_high !== expected_high)
+            begin
+                $display("ERROR: %0s should stay exact when SHA-Mul is selected.", instr_name);
+                $finish;
+            end
+        end
+    endtask
+
+    task run_reserved_mode_check;
+        input [31 : 0] csr_value;
+        input [255 : 0] mode_name;
+        reg [31 : 0] observed_low;
+        reg [31 : 0] expected_low;
+        begin
+            expected_low = 32'h1234_5678 * 32'h0000_0013;
+            run_mul_mode(csr_value, 32'h1234_5678, 32'h0000_0013, observed_low);
+            $display("%0s reserved fallback: csr=0x%08h low32=0x%08h expected=0x%08h",
+                     mode_name, csr_value, observed_low, expected_low);
+
+            if ((^observed_low) === 1'bx)
+            begin
+                $display("ERROR: %0s reserved fallback contains x/z bits.", mode_name);
+                $finish;
+            end
+
+            if (observed_low !== expected_low)
+            begin
+                $display("ERROR: %0s reserved fallback should use exact low32 result.", mode_name);
+                $finish;
+            end
+        end
+    endtask
+
+    initial
+    begin
+        $dumpfile("Multiplier_Unit_SHA_Testbench.vcd");
+        $dumpvars(0, Multiplier_Unit_SHA_Testbench);
+
+        opcode = `OP;
+        funct7 = `MULDIV;
+        funct3 = `MUL;
+        control_status_register = 32'h0000_0000;
+        rs1 = 32'h0000_0000;
+        rs2 = 32'h0000_0000;
+
+        repeat (2) @(posedge clk);
+
+        run_vector("case_3_x_5", 32'h0000_0003, 32'h0000_0005);
+        run_vector("case_0x00010000_x_0x00010000", 32'h0001_0000, 32'h0001_0000);
+        run_vector("case_0x000000FF_x_0x000000FF", 32'h0000_00FF, 32'h0000_00FF);
+        run_vector("case_0x12345678_x_0x00000013", 32'h1234_5678, 32'h0000_0013);
+        run_vector("case_0xFFFFFFFF_x_0x00000002", 32'hFFFF_FFFF, 32'h0000_0002);
+
+        run_high_sha_selection_check(`MULH,   "MULH",   32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHSU, "MULHSU", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHU,  "MULHU",  32'h0000_0001);
+
+        run_reserved_mode_check(32'h0000_0005, "CSR_SELECT_10");
+        run_reserved_mode_check(32'h0000_0007, "CSR_SELECT_11");
+
+        $display("Multiplier_Unit SHA-Mul testbench passed.");
+        $finish;
+    end
+
+endmodule
