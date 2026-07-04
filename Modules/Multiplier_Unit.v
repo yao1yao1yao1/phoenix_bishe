@@ -770,13 +770,13 @@ module sha_mul
     wire [23 : 0] B_H = Operand_2[31 : 8];
     wire [ 7 : 0] B_L = Operand_2[ 7 : 0];
 
-    wire [ 7 : 0] A_L_hf = {A_L[7], |A_L[6 : 0], 6'b000000};
-    wire [ 7 : 0] B_L_hf = {B_L[7], |B_L[6 : 0], 6'b000000};
+    wire [ 7 : 0] A_L_rep = {A_L[7], (A_L[6 : 0] >= 7'd16), 6'b000000};
+    wire [ 7 : 0] B_L_rep = {B_L[7], (B_L[6 : 0] >= 7'd16), 6'b000000};
 
     wire [47 : 0] high_product  = A_H * B_H;
-    wire [31 : 0] cross_product_1 = A_H * B_L_hf;
-    wire [31 : 0] cross_product_2 = B_H * A_L_hf;
-    wire [15 : 0] low_product = A_L_hf * B_L_hf;
+    wire [31 : 0] cross_product_1 = A_H * B_L_rep;
+    wire [31 : 0] cross_product_2 = B_H * A_L_rep;
+    wire [15 : 0] low_product = A_L_rep * B_L_rep;
 
     wire [63 : 0] approx_product = {high_product, 16'b0} +
                                    {24'b0, cross_product_1, 8'b0} +

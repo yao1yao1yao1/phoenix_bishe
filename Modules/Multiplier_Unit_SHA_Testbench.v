@@ -3,6 +3,9 @@
 
 module Multiplier_Unit_SHA_Testbench;
 
+    localparam [31 : 0] CSR_EXACT  = 32'h0000_0000;
+    localparam [31 : 0] CSR_SHA    = 32'h0000_0003;
+
     reg clk;
     reg [ 6 : 0] opcode;
     reg [ 6 : 0] funct7;
@@ -77,15 +80,15 @@ module Multiplier_Unit_SHA_Testbench;
         begin
             exact_full = {32'b0, operand_a} * {32'b0, operand_b};
 
-            run_mul_mode(32'h0000_0000, operand_a, operand_b, exact_out);
-            run_mul_mode(32'h0000_0003, operand_a, operand_b, sha_out);
+            run_mul_mode(CSR_EXACT, operand_a, operand_b, exact_out);
+            run_mul_mode(CSR_SHA,   operand_a, operand_b, sha_out);
 
             error_value = {32'b0, sha_out} - {32'b0, exact_out};
 
             $display("%0s", case_name);
             $display("  rs1=0x%08h rs2=0x%08h", operand_a, operand_b);
-            $display("  exact64=0x%016h exact32=0x%08h sha32=0x%08h error=%0d",
-                     exact_full, exact_out, sha_out, error_value);
+            $display("  exact32=0x%08h sha32=0x%08h error=%0d",
+                     exact_out, sha_out, error_value);
 
             if (exact_out !== exact_full[31 : 0])
             begin
@@ -102,6 +105,18 @@ module Multiplier_Unit_SHA_Testbench;
             if ((^sha_out) === 1'bx)
             begin
                 $display("ERROR: SHA-Mul output contains x/z bits.");
+                $finish;
+            end
+
+            if ((operand_a == 32'h0000_0003) && (operand_b == 32'h0000_0005) && (sha_out === 32'h0000_1000))
+            begin
+                $display("ERROR: 3*5 still shows the removed original half-fill result 0x00001000.");
+                $finish;
+            end
+
+            if ((operand_a == 32'h0000_0040) && (operand_b == 32'h0000_0040) && (sha_out !== exact_out))
+            begin
+                $display("ERROR: 64*64 should remain exact with threshold half-fill.");
                 $finish;
             end
         end
@@ -127,7 +142,7 @@ module Multiplier_Unit_SHA_Testbench;
             funct3 = high_funct3;
             rs1 = 32'hFFFF_FFFF;
             rs2 = 32'h0000_0002;
-            control_status_register = 32'h0000_0003;
+            control_status_register = CSR_SHA;
             #1;
             observed_high = multiplier_unit_output;
             $display("%0s with SHA select: high32=0x%08h expected=0x%08h", instr_name, observed_high, expected_high);
@@ -184,9 +199,17 @@ module Multiplier_Unit_SHA_Testbench;
 
         repeat (2) @(posedge clk);
 
+        run_vector("case_1_x_1", 32'h0000_0001, 32'h0000_0001);
+        run_vector("case_2_x_3", 32'h0000_0002, 32'h0000_0003);
         run_vector("case_3_x_5", 32'h0000_0003, 32'h0000_0005);
+        run_vector("case_7_x_9", 32'h0000_0007, 32'h0000_0009);
+        run_vector("case_15_x_15", 32'h0000_000f, 32'h0000_000f);
+        run_vector("case_31_x_31", 32'h0000_001f, 32'h0000_001f);
+        run_vector("case_63_x_63", 32'h0000_003f, 32'h0000_003f);
+        run_vector("case_64_x_64", 32'h0000_0040, 32'h0000_0040);
+        run_vector("case_127_x_127", 32'h0000_007f, 32'h0000_007f);
+        run_vector("case_255_x_255", 32'h0000_00ff, 32'h0000_00ff);
         run_vector("case_0x00010000_x_0x00010000", 32'h0001_0000, 32'h0001_0000);
-        run_vector("case_0x000000FF_x_0x000000FF", 32'h0000_00FF, 32'h0000_00FF);
         run_vector("case_0x12345678_x_0x00000013", 32'h1234_5678, 32'h0000_0013);
         run_vector("case_0xFFFFFFFF_x_0x00000002", 32'hFFFF_FFFF, 32'h0000_0002);
 
