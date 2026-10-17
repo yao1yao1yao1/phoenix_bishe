@@ -1,0 +1,5 @@
+task,design,label,source,num_images,avg_MAE,avg_MSE,avg_PSNR,avg_SSIM,MaxAE
+gaussian,original,Original Approx MUL,synthetic_fallback,4,0.0,0.0,inf,1.0,0
+gaussian,lpq_sha,LPQ-SHA-MUL,synthetic_fallback,4,7.0210723876953125,78.28639221191406,29.445443393174216,0.9966230993479301,15
+sobel,original,Original Approx MUL,synthetic_fallback,4,0.0,0.0,inf,1.0,0
+sobel,lpq_sha,LPQ-SHA-MUL,synthetic_fallback,4,6.7348175048828125,196.75355529785156,23.94108034445192,0.7662299472230714,54

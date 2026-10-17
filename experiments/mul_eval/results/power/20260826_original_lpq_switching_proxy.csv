@@ -1,0 +1,7 @@
+benchmark,design,label,num_cases,output_toggle_bits,output_toggle_bits_per_transition,normalized_output_toggle_activity,avg_output_one_bits,proxy_note
+exhaustive8,original,Original Approx MUL,65536,291609,4.449668116273747,0.1390521286335546,7.8074798583984375,"RTL output switching proxy only, not internal dynamic power"
+exhaustive8,lpq_sha,LPQ-SHA-MUL,65536,23966,0.3656977187762264,0.011428053711757076,2.989837646484375,"RTL output switching proxy only, not internal dynamic power"
+random32_small12,original,Original Approx MUL,100000,1133840,11.33851338513385,0.35432854328543284,11.04978,"RTL output switching proxy only, not internal dynamic power"
+random32_small12,lpq_sha,LPQ-SHA-MUL,100000,789658,7.896658966589666,0.24677059270592705,7.10016,"RTL output switching proxy only, not internal dynamic power"
+random32_image_like,original,Original Approx MUL,100000,707584,7.075910759107591,0.22112221122211223,7.80998,"RTL output switching proxy only, not internal dynamic power"
+random32_image_like,lpq_sha,LPQ-SHA-MUL,100000,382417,3.824208242082421,0.11950650756507565,2.9933,"RTL output switching proxy only, not internal dynamic power"

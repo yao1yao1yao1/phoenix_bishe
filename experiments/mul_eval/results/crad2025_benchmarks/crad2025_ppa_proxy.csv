@@ -1,0 +1,3 @@
+design,label,number_of_wire_bits,number_of_cells,cell_ratio_vs_original,wire_bit_ratio_vs_original,proxy_type,note,full_pp,low32_triangle_pp,deleted_high_triangle_pp,truncated_low_pp,approx_band_pp,exact_guard_pp,active_pp,approx_groups
+original,Original Approx MUL,30895,7506,1.0,1.0,generic_gate_area_proxy_not_real_power,Existing Yosys generic-gate synthesis proxy,,,,,,,,
+phx_sap_gc,PHX-SAP-GC A8G24,1192,2156,0.28723687716493473,0.03858229486972002,structural_estimate_for_gc_prototype_not_yosys_signoff,"Counts only low32 active triangle, approximate middle band, exact guard, and carry-chain proxy",1024,528,496,36,264,228,492,60

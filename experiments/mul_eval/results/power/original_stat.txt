@@ -1,0 +1,208 @@
+
+4. Printing statistics.
+
+=== $paramod\iCAC\WIDTH=11\SHIFT_BITS=4 ===
+
+   Number of wires:                 33
+   Number of wire bits:             95
+   Number of public wires:           5
+   Number of public wire bits:      67
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $_AND_                          7
+     $_OR_                           7
+
+=== $paramod\iCAC\WIDTH=8\SHIFT_BITS=1 ===
+
+   Number of wires:                 33
+   Number of wire bits:             71
+   Number of public wires:           5
+   Number of public wire bits:      43
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $_AND_                          7
+     $_OR_                           7
+
+=== $paramod\iCAC\WIDTH=9\SHIFT_BITS=2 ===
+
+   Number of wires:                 33
+   Number of wire bits:             79
+   Number of public wires:           5
+   Number of public wire bits:      51
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $_AND_                          7
+     $_OR_                           7
+
+=== ATC_4 ===
+
+   Number of wires:                 30
+   Number of wire bits:            116
+   Number of public wires:           9
+   Number of public wire bits:      95
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  9
+     $_OR_                           7
+     $paramod\iCAC\WIDTH=9\SHIFT_BITS=2      2
+
+=== ATC_8 ===
+
+   Number of wires:                 83
+   Number of wire bits:            212
+   Number of public wires:          17
+   Number of public wire bits:     146
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 25
+     $_OR_                          21
+     $paramod\iCAC\WIDTH=8\SHIFT_BITS=1      4
+
+=== Approximate_Accuracy_Controllable_Multiplier ===
+
+   Number of wires:                854
+   Number of wire bits:           1109
+   Number of public wires:          15
+   Number of public wire bits:     270
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                402
+     $_AND_                        144
+     $_NOT_                         32
+     $_OR_                          80
+     $_XNOR_                        77
+     $_XOR_                         65
+     Approximate_Accuracy_Controllable_Multiplier_16bit      4
+
+=== Approximate_Accuracy_Controllable_Multiplier_16bit ===
+
+   Number of wires:                552
+   Number of wire bits:            672
+   Number of public wires:          11
+   Number of public wire bits:     131
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                293
+     $_AND_                        131
+     $_MUX_                          1
+     $_NOT_                         45
+     $_OR_                          65
+     $_XNOR_                        28
+     $_XOR_                         19
+     Approximate_Accuracy_Controllable_Multiplier_8bit      4
+
+=== Approximate_Accuracy_Controllable_Multiplier_8bit ===
+
+   Number of wires:                136
+   Number of wire bits:            377
+   Number of public wires:          26
+   Number of public wire bits:     267
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                100
+     $_AND_                         64
+     $_OR_                          10
+     $paramod\iCAC\WIDTH=11\SHIFT_BITS=4      1
+     ATC_4                           1
+     ATC_8                           1
+     Error_Configurable_Full_Adder_Mul      7
+     Full_Adder_Mul                 14
+     Half_Adder_Mul                  2
+
+=== Error_Configurable_Full_Adder_Mul ===
+
+   Number of wires:                 23
+   Number of wire bits:             23
+   Number of public wires:           6
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $_AND_                          3
+     $_MUX_                          1
+     $_NOT_                          1
+     $_OR_                           2
+     $_XOR_                          1
+
+=== Full_Adder_Mul ===
+
+   Number of wires:                 19
+   Number of wire bits:             19
+   Number of public wires:           5
+   Number of public wire bits:       5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $_AND_                          3
+     $_MUX_                          1
+     $_NOT_                          1
+     $_OR_                           3
+
+=== Half_Adder_Mul ===
+
+   Number of wires:                  8
+   Number of wire bits:              8
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $_AND_                          1
+     $_XOR_                          1
+
+=== original_mul_power_top ===
+
+   Number of wires:                  7
+   Number of wire bits:            138
+   Number of public wires:           7
+   Number of public wire bits:     138
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     Approximate_Accuracy_Controllable_Multiplier      1
+
+=== design hierarchy ===
+
+   original_mul_power_top            1
+     Approximate_Accuracy_Controllable_Multiplier      1
+       Approximate_Accuracy_Controllable_Multiplier_16bit      4
+         Approximate_Accuracy_Controllable_Multiplier_8bit      4
+           $paramod\iCAC\WIDTH=11\SHIFT_BITS=4      1
+           ATC_4                     1
+             $paramod\iCAC\WIDTH=9\SHIFT_BITS=2      2
+           ATC_8                     1
+             $paramod\iCAC\WIDTH=8\SHIFT_BITS=1      4
+           Error_Configurable_Full_Adder_Mul      7
+           Full_Adder_Mul           14
+           Half_Adder_Mul            2
+
+   Number of wires:              17837
+   Number of wire bits:          30895
+   Number of public wires:        3378
+   Number of public wire bits:   16436
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7506
+     $_AND_                       3516
+     $_MUX_                        340
+     $_NOT_                        548
+     $_OR_                        2628
+     $_XNOR_                       189
+     $_XOR_                        285
+

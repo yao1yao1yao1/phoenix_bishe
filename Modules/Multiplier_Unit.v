@@ -42,13 +42,14 @@
 */
 
 `include "Defines.v"
+`include "pl_opact_sa64.v"
 
 module Multiplier_Unit
 #(
     parameter GENERATE_CIRCUIT_1 = 1,
     parameter GENERATE_CIRCUIT_2 = 1,
-    parameter GENERATE_CIRCUIT_3 = 0,
-    parameter GENERATE_CIRCUIT_4 = 0
+    parameter GENERATE_CIRCUIT_3 = 1,
+    parameter GENERATE_CIRCUIT_4 = 1
 )
 (
     input wire clk, 
@@ -106,6 +107,9 @@ module Multiplier_Unit
     localparam signal_zero = 2'b00;
     localparam signal_high = 2'b01;
     localparam signal_low  = 2'b10;
+
+    localparam [1 : 0] MUL_ADV_PHX_SAP_GC = 2'b00;
+    localparam [1 : 0] MUL_ADV_PL_OPACT   = 2'b01;
 
     reg reset_controller_enable = 1'b0;
     reg state_machine_enable = 1'b0;
@@ -208,15 +212,31 @@ module Multiplier_Unit
                     end
                     2'b10:
                     begin
-                        multiplier_0_enable = 1'b1;
-                        multiplier_force_exact_accuracy = 1'b1;
-                        multiplier_use_exact_result = 1'b1;
+                        if (allow_sha_mul && GENERATE_CIRCUIT_3)
+                        begin
+                            multiplier_2_enable = 1'b1;
+                        end
+                        else
+                        begin
+                            multiplier_0_enable = 1'b1;
+                            multiplier_force_exact_accuracy = 1'b1;
+                            multiplier_use_exact_result = 1'b1;
+                        end
                     end
                     2'b11:
                     begin
-                        multiplier_0_enable = 1'b1;
-                        multiplier_force_exact_accuracy = 1'b1;
-                        multiplier_use_exact_result = 1'b1;
+                        if (allow_sha_mul && GENERATE_CIRCUIT_4 &&
+                            ((control_status_register[15 : 14] == MUL_ADV_PHX_SAP_GC) ||
+                             (control_status_register[15 : 14] == MUL_ADV_PL_OPACT)))
+                        begin
+                            multiplier_3_enable = 1'b1;
+                        end
+                        else
+                        begin
+                            multiplier_0_enable = 1'b1;
+                            multiplier_force_exact_accuracy = 1'b1;
+                            multiplier_use_exact_result = 1'b1;
+                        end
                     end
                     default:
                     begin
@@ -308,6 +328,21 @@ module Multiplier_Unit
     wire sha_mul_enable_wire = multiplier_1_enable_wire & control_status_register[0] & (control_status_register[2 : 1] == 2'b01);
     wire [31 : 0] sha_mul_input_1 = (sha_mul_enable_wire) ? multiplier_input_1 : 32'b0;
     wire [31 : 0] sha_mul_input_2 = (sha_mul_enable_wire) ? multiplier_input_2 : 32'b0;
+    wire lpq_sha_mul_enable_wire = multiplier_2_enable_wire & control_status_register[0] & (control_status_register[2 : 1] == 2'b10);
+    wire [31 : 0] lpq_sha_mul_input_1 = (lpq_sha_mul_enable_wire) ? multiplier_input_1 : 32'b0;
+    wire [31 : 0] lpq_sha_mul_input_2 = (lpq_sha_mul_enable_wire) ? multiplier_input_2 : 32'b0;
+    wire phx_sap_gc_select_wire = (control_status_register[15 : 14] == MUL_ADV_PHX_SAP_GC);
+    wire pl_opact_select_wire = (control_status_register[15 : 14] == MUL_ADV_PL_OPACT);
+    wire phx_sap_gc_enable_wire = multiplier_3_enable_wire & control_status_register[0] & (control_status_register[2 : 1] == 2'b11) & phx_sap_gc_select_wire;
+    wire [31 : 0] phx_sap_gc_input_1 = (phx_sap_gc_enable_wire) ? multiplier_input_1 : 32'b0;
+    wire [31 : 0] phx_sap_gc_input_2 = (phx_sap_gc_enable_wire) ? multiplier_input_2 : 32'b0;
+    wire pl_opact_enable_wire = multiplier_3_enable_wire & control_status_register[0] & (control_status_register[2 : 1] == 2'b11) & pl_opact_select_wire;
+    wire [31 : 0] pl_opact_input_1 = (pl_opact_enable_wire) ? multiplier_input_1 : 32'b0;
+    wire [31 : 0] pl_opact_input_2 = (pl_opact_enable_wire) ? multiplier_input_2 : 32'b0;
+    wire [63 : 0] phx_sap_gc_result;
+    wire [63 : 0] pl_opact_result;
+    wire phx_sap_gc_busy;
+    wire pl_opact_busy;
 
     // *** Instantiate your multiplier circuit here ***
     // Please instantiate your multiplier module according to the guidelines and naming conventions of phoeniX
@@ -358,10 +393,17 @@ module Multiplier_Unit
         end
         if (GENERATE_CIRCUIT_3)
         begin : Multiplier_3_Generate_Block
-            // Circuit 3 instantiation
+            // Circuit 3 (LPQ-SHA-Mul) instantiation
             //-------------------------------
-            assign multiplier_2_result = 64'b0;
-            assign multiplier_2_busy = 1'b0;
+            lpq_sha_mul #(.WIDTH(32), .K(8)) lpq_mul
+            (
+                .clk(clk),
+                .enable(lpq_sha_mul_enable_wire),
+                .Operand_1(lpq_sha_mul_input_1),
+                .Operand_2(lpq_sha_mul_input_2),
+                .Result(multiplier_2_result),
+                .Busy(multiplier_2_busy)
+            );
 
             //-------------------------------
             // End of Circuit 3 instantiation
@@ -373,10 +415,38 @@ module Multiplier_Unit
         end
         if (GENERATE_CIRCUIT_4)
         begin : Multiplier_4_Generate_Block
-            // Circuit 4 instantiation
+            // Circuit 4 (advanced multiplier slot) instantiation
             //-------------------------------
-            assign multiplier_3_result = 64'b0;
-            assign multiplier_3_busy = 1'b0;
+            phx_sap_gc_mul #(.WIDTH(32), .DEFAULT_G(8), .DEFAULT_A(24)) phx_sap_gc_mul
+            (
+                .clk(clk),
+                .enable(phx_sap_gc_enable_wire),
+                .G_Control(control_status_register[7 : 3]),
+                .A_Control(control_status_register[12 : 8]),
+                .Round_Enable(control_status_register[13]),
+                .Operand_1(phx_sap_gc_input_1),
+                .Operand_2(phx_sap_gc_input_2),
+                .Result(phx_sap_gc_result),
+                .Busy(phx_sap_gc_busy)
+            );
+
+            pl_opact_sa64 pl_opact_sa64_mul
+            (
+                .clk(clk),
+                .enable(pl_opact_enable_wire),
+                .Low32_Mode(1'b1),
+                .Profile(control_status_register[17 : 16]),
+                .Approx_Width(control_status_register[22 : 18]),
+                .Guard_Width(control_status_register[27 : 23]),
+                .Compensation_Mode(control_status_register[29 : 28]),
+                .Operand_1(pl_opact_input_1),
+                .Operand_2(pl_opact_input_2),
+                .Result(pl_opact_result),
+                .Busy(pl_opact_busy)
+            );
+
+            assign multiplier_3_result = (pl_opact_select_wire) ? pl_opact_result : phx_sap_gc_result;
+            assign multiplier_3_busy = (pl_opact_select_wire) ? pl_opact_busy : phx_sap_gc_busy;
 
             //-------------------------------
             // End of Circuit 4 instantiation
@@ -547,8 +617,9 @@ module Approximate_Accuracy_Controllable_Multiplier_8bit
     
     wire [7 : 0] PP [1 : 8];
 
+    genvar i;
     generate
-        for (genvar i = 1; i < 9; i = i + 1)
+        for (i = 1; i < 9; i = i + 1)
         begin : PP_Generation
             assign PP[i] = {8{Operand_2[i - 1]}} & Operand_1;
         end
@@ -788,6 +859,222 @@ module sha_mul
         if (enable)
         begin
             Result = approx_product;
+            Busy = 1'b0;
+        end
+        else
+        begin
+            Result = 64'b0;
+            Busy = 1'b0;
+        end
+    end
+endmodule
+
+module lpq_sha_mul
+#(
+    parameter WIDTH = 32,
+    parameter K = 8
+)
+(
+    input wire clk,
+    input wire enable,
+    input wire [31 : 0] Operand_1,
+    input wire [31 : 0] Operand_2,
+    output reg [63 : 0] Result,
+    output reg Busy
+);
+    wire [23 : 0] A_H = Operand_1[31 : 8];
+    wire [ 7 : 0] A_L = Operand_1[ 7 : 0];
+    wire [23 : 0] B_H = Operand_2[31 : 8];
+    wire [ 7 : 0] B_L = Operand_2[ 7 : 0];
+
+    function [7 : 0] lpq_rep;
+        input [7 : 0] L;
+        begin
+            if (L < 8'd16)
+                lpq_rep = L;
+            else
+                lpq_rep = {L[7 : 4], 4'b0000};
+        end
+    endfunction
+
+    wire [ 7 : 0] A_L_rep = lpq_rep(A_L);
+    wire [ 7 : 0] B_L_rep = lpq_rep(B_L);
+
+    wire [47 : 0] high_product  = A_H * B_H;
+    wire [31 : 0] cross_product_1 = A_H * B_L_rep;
+    wire [31 : 0] cross_product_2 = B_H * A_L_rep;
+    wire [15 : 0] low_product = A_L_rep * B_L_rep;
+
+    wire [63 : 0] approx_product = {high_product, 16'b0} +
+                                   {24'b0, cross_product_1, 8'b0} +
+                                   {24'b0, cross_product_2, 8'b0} +
+                                   {48'b0, low_product};
+
+    always @(*)
+    begin
+        if (enable)
+        begin
+            Result = approx_product;
+            Busy = 1'b0;
+        end
+        else
+        begin
+            Result = 64'b0;
+            Busy = 1'b0;
+        end
+    end
+endmodule
+
+module phx_sap_gc_mul
+#(
+    parameter WIDTH = 32,
+    parameter DEFAULT_G = 8,
+    parameter DEFAULT_A = 24
+)
+(
+    input wire clk,
+    input wire enable,
+    input wire [ 4 : 0] G_Control,
+    input wire [ 4 : 0] A_Control,
+    input wire Round_Enable,
+    input wire [31 : 0] Operand_1,
+    input wire [31 : 0] Operand_2,
+    output reg [63 : 0] Result,
+    output reg Busy
+);
+    integer column_index;
+    integer guard_start;
+    integer exact_start;
+    reg [31 : 0] approx_low32;
+    reg [ 7 : 0] carry_to_column;
+    reg [ 7 : 0] column_total;
+
+    function [6 : 0] exact_column_count;
+        input [5 : 0] column;
+        input [31 : 0] lhs;
+        input [31 : 0] rhs;
+        integer bit_index;
+        begin
+            exact_column_count = 7'd0;
+            for (bit_index = 0; bit_index < 32; bit_index = bit_index + 1)
+            begin
+                if (bit_index <= column)
+                begin
+                    exact_column_count = exact_column_count + (lhs[bit_index] & rhs[column - bit_index]);
+                end
+            end
+        end
+    endfunction
+
+    function [6 : 0] approx_column_count;
+        input [5 : 0] column;
+        input [31 : 0] lhs;
+        input [31 : 0] rhs;
+        integer bit_index;
+        integer group_fill;
+        reg [3 : 0] group_bits;
+        reg group_sum;
+        reg group_carry;
+        begin
+            approx_column_count = 7'd0;
+            group_bits = 4'b0000;
+            group_fill = 0;
+
+            for (bit_index = 0; bit_index < 32; bit_index = bit_index + 1)
+            begin
+                if (bit_index <= column)
+                begin
+                    group_bits[group_fill] = lhs[bit_index] & rhs[column - bit_index];
+                    group_fill = group_fill + 1;
+
+                    if (group_fill == 4)
+                    begin
+                        group_sum = (group_bits[0] ^ group_bits[1]) |
+                                    (group_bits[2] ^ group_bits[3]) |
+                                    ((group_bits[0] & group_bits[1]) & (group_bits[2] & group_bits[3]));
+                        group_carry = (group_bits[0] & group_bits[1]) |
+                                      (group_bits[2] & group_bits[3]);
+                        approx_column_count = approx_column_count + {5'b00000, group_carry, group_sum};
+                        group_bits = 4'b0000;
+                        group_fill = 0;
+                    end
+                end
+            end
+
+            if (group_fill > 0)
+                approx_column_count = approx_column_count + group_bits[0];
+            if (group_fill > 1)
+                approx_column_count = approx_column_count + group_bits[1];
+            if (group_fill > 2)
+                approx_column_count = approx_column_count + group_bits[2];
+        end
+    endfunction
+
+    function low_round_estimate;
+        input [5 : 0] guard_column;
+        input [31 : 0] lhs;
+        input [31 : 0] rhs;
+        integer bit_index;
+        reg edge_any;
+        reg edge_pair_seen;
+        begin
+            edge_any = 1'b0;
+            edge_pair_seen = 1'b0;
+            for (bit_index = 0; bit_index < 32; bit_index = bit_index + 1)
+            begin
+                if ((guard_column != 0) && (bit_index < guard_column))
+                begin
+                    if (bit_index <= (guard_column - 1))
+                    begin
+                        if (lhs[bit_index] & rhs[(guard_column - 1) - bit_index])
+                        begin
+                            edge_pair_seen = edge_pair_seen | edge_any;
+                            edge_any = 1'b1;
+                        end
+                    end
+                end
+            end
+            low_round_estimate = edge_any & edge_pair_seen;
+        end
+    endfunction
+
+    always @(*)
+    begin
+        guard_start = (G_Control == 5'd0) ? DEFAULT_G : G_Control;
+        exact_start = (A_Control == 5'd0) ? DEFAULT_A : A_Control;
+
+        if (guard_start < 1)
+            guard_start = 1;
+        if (guard_start > 31)
+            guard_start = 31;
+        if (exact_start < guard_start)
+            exact_start = guard_start;
+        if (exact_start > 31)
+            exact_start = 31;
+
+        approx_low32 = 32'b0;
+        carry_to_column = 8'b0;
+
+        for (column_index = 0; column_index < 32; column_index = column_index + 1)
+        begin
+            if (column_index == guard_start)
+                carry_to_column = {7'b0000000, (Round_Enable & low_round_estimate(guard_start[5 : 0], Operand_1, Operand_2))};
+
+            if (column_index >= guard_start)
+            begin
+                if (column_index < exact_start)
+                    column_total = carry_to_column + approx_column_count(column_index, Operand_1, Operand_2);
+                else
+                    column_total = carry_to_column + exact_column_count(column_index, Operand_1, Operand_2);
+
+                approx_low32[column_index] = column_total[0];
+                carry_to_column = column_total >> 1;
+            end
+        end
+
+        if (enable)
+        begin
+            Result = {32'b0, approx_low32};
             Busy = 1'b0;
         end
         else

@@ -1,0 +1,52 @@
+
+4. Printing statistics.
+
+=== lpq_sha_mul ===
+
+   Number of wires:              14278
+   Number of wire bits:          14477
+   Number of public wires:          12
+   Number of public wire bits:     211
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7474
+     $_AND_                       2862
+     $_MUX_                         30
+     $_NOT_                        969
+     $_OR_                        1574
+     $_XNOR_                      1066
+     $_XOR_                        973
+
+=== lpq_sha_mul_power_top ===
+
+   Number of wires:                  7
+   Number of wire bits:            138
+   Number of public wires:           7
+   Number of public wire bits:     138
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     lpq_sha_mul                     1
+
+=== design hierarchy ===
+
+   lpq_sha_mul_power_top             1
+     lpq_sha_mul                     1
+
+   Number of wires:              14285
+   Number of wire bits:          14615
+   Number of public wires:          19
+   Number of public wire bits:     349
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7474
+     $_AND_                       2862
+     $_MUX_                         30
+     $_NOT_                        969
+     $_OR_                        1574
+     $_XNOR_                      1066
+     $_XOR_                        973
+

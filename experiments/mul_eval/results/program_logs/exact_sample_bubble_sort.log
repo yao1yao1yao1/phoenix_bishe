@@ -1,0 +1,11 @@
+Creating start program elf file
+
+Creating firmware elf file
+
+Creating firmware hex file
+
+Running project bubble_sort
+
+VCD info: dumpfile /tmp/phoenix_mul_eval_vcd_sink.vcd opened for output.
+Unsorted array:
+make: *** [Makefile:59: sample] Terminated

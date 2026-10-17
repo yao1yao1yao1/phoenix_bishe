@@ -1,0 +1,75 @@
+{
+  "exhaustive8": {
+    "lpq_sha": {
+      "ER": 0.9784698486328125,
+      "MAE": 1743.5302734375,
+      "ME": -1743.5302734375,
+      "MSE": 4770545.2880859375,
+      "MaxAE": 7425,
+      "NMED": 4.059472758889774e-07,
+      "negative_error_ratio": 0.9784698486328125,
+      "num_cases": 65536,
+      "original_approx_multiplier": "use_parse_mul_rtl_results_for_original",
+      "positive_error_ratio": 0.0,
+      "zero_error_ratio": 0.0215301513671875
+    },
+    "threshold_sha": {
+      "ER": 0.9920654296875,
+      "MAE": 4841.7628173828125,
+      "ME": -1856.25,
+      "MSE": 42956270.25,
+      "MaxAE": 28161,
+      "NMED": 1.127310753453086e-06,
+      "negative_error_ratio": 0.616668701171875,
+      "num_cases": 65536,
+      "original_approx_multiplier": "use_parse_mul_rtl_results_for_original",
+      "positive_error_ratio": 0.375396728515625,
+      "zero_error_ratio": 0.0079345703125
+    }
+  },
+  "random32_image_like": {
+    "threshold_sha": {
+      "ER": 0.99203,
+      "MAE": 4833.57531,
+      "ME": -1845.39895,
+      "MSE": 42696703.34121,
+      "MaxAE": 28161,
+      "NMED": 1.125404450838781e-06,
+      "negative_error_ratio": 0.6154,
+      "num_cases": 100000,
+      "original_approx_multiplier": "use_parse_mul_rtl_results_for_original",
+      "positive_error_ratio": 0.37663,
+      "zero_error_ratio": 0.00797
+    }
+  },
+  "random32_small12": {
+    "threshold_sha": {
+      "ER": 0.9993,
+      "MAE": 81334.56858,
+      "ME": -30853.74266,
+      "MSE": 11255072961.66952,
+      "MaxAE": 483346,
+      "NMED": 1.8937179958200358e-05,
+      "negative_error_ratio": 0.61985,
+      "num_cases": 100000,
+      "original_approx_multiplier": "use_parse_mul_rtl_results_for_original",
+      "positive_error_ratio": 0.37945,
+      "zero_error_ratio": 0.0007
+    }
+  },
+  "random32_uniform32": {
+    "threshold_sha": {
+      "ER": 0.99978,
+      "MAE": 1431112930.57081,
+      "ME": 1939723.01425,
+      "MSE": 3.0773222460793196e+18,
+      "MaxAE": 4289503160,
+      "NMED": 0.3332069448437581,
+      "negative_error_ratio": 0.49834,
+      "num_cases": 100000,
+      "original_approx_multiplier": "use_parse_mul_rtl_results_for_original",
+      "positive_error_ratio": 0.50144,
+      "zero_error_ratio": 0.00022
+    }
+  }
+}

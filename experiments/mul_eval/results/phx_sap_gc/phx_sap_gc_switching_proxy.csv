@@ -1,0 +1,9 @@
+benchmark,design,label,num_cases,output_toggle_bits,output_toggle_bits_per_transition,normalized_output_toggle_activity,avg_output_one_bits,proxy_note
+exhaustive8,original,Original Approx MUL,65536,291609,4.449668116273747,0.1390521286335546,7.8074798583984375,"RTL output switching proxy only, not internal dynamic power"
+random32_uniform32,original,Original Approx MUL,5000,78735,15.750150030006001,0.49219218843768753,15.9656,"RTL output switching proxy only, not internal dynamic power"
+random32_small12,original,Original Approx MUL,5000,56391,11.280456091218243,0.3525142528505701,11.0264,"RTL output switching proxy only, not internal dynamic power"
+random32_image_like,original,Original Approx MUL,5000,35624,7.12622524504901,0.22269453890778157,7.8182,"RTL output switching proxy only, not internal dynamic power"
+exhaustive8,phx_sap_gc,PHX-SAP-GC A8G24,65536,37948,0.5790493629358359,0.01809529259174487,3.00848388671875,"Model output switching proxy only, not internal dynamic power"
+random32_uniform32,phx_sap_gc,PHX-SAP-GC A8G24,5000,60184,12.039207841568313,0.3762252450490098,12.0074,"Model output switching proxy only, not internal dynamic power"
+random32_small12,phx_sap_gc,PHX-SAP-GC A8G24,5000,37458,7.493098619723945,0.23415933186637328,6.9222,"Model output switching proxy only, not internal dynamic power"
+random32_image_like,phx_sap_gc,PHX-SAP-GC A8G24,5000,17831,3.5669133826765353,0.11146604320864173,3.0184,"Model output switching proxy only, not internal dynamic power"

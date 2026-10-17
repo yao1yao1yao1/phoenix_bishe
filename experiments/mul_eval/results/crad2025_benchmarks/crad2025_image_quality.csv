@@ -1,0 +1,17 @@
+task,image,design,label,source,MAE,MSE,PSNR,SSIM,MaxAE,changed_ratio,within1_ratio
+image_self_multiplication,Airplane,original,Original Approx MUL,paper_named_synthetic_fallback,43.38006591796875,3490.0186971028647,12.702526072534724,0.6418461261026622,127,0.8303019205729166,0.17862955729166666
+image_self_multiplication,Airplane,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,8.465861002604166,139.32356770833334,26.690557738054874,0.9866673400576406,35,0.8591715494791666,0.2949625651041667
+image_self_multiplication,Baboon,original,Original Approx MUL,paper_named_synthetic_fallback,42.83740234375,3571.65771484375,12.602105287021661,0.6767138465117997,127,0.7981160481770834,0.22182210286458334
+image_self_multiplication,Baboon,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,8.670206705729166,145.55977376302084,26.50038988957477,0.9880618254425023,35,0.8765462239583334,0.2826944986979167
+image_self_multiplication,Barbara,original,Original Approx MUL,paper_named_synthetic_fallback,63.5,8064.5,9.065029146199779,0.6435129277978004,127,0.5,0.5
+image_self_multiplication,Barbara,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,11.0,242.0,24.29264994887479,0.9919122006208181,22,0.5,0.5
+image_self_multiplication,Female,original,Original Approx MUL,paper_named_synthetic_fallback,41.094767252604164,2960.499552408854,13.417153611098742,0.45189020009395287,113,0.8958333333333334,0.11458333333333333
+image_self_multiplication,Female,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,9.7286376953125,176.19266764322916,25.670925298244825,0.9510551720743806,33,0.8878173828125,0.2758382161458333
+image_self_multiplication,Peppers,original,Original Approx MUL,paper_named_synthetic_fallback,43.02996826171875,3545.0202840169272,12.634616363808647,0.6652920684577295,127,0.8067830403645834,0.20790608723958334
+image_self_multiplication,Peppers,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,8.484415690104166,140.70528157552084,26.647699612579395,0.9877731570689898,35,0.8644205729166666,0.29339599609375
+image_fusion,Walkbridge_x_House,original,Original Approx MUL,paper_named_synthetic_fallback,61.63671875,5250.9765625,10.92840281030603,0.6676494804168891,150,0.9609375,0.04296875
+image_fusion,Walkbridge_x_House,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,6.75,63.53125,30.100929605497775,0.9956818343259322,17,1.0,0.01953125
+image_fusion,Cameraman_x_Lake,original,Original Approx MUL,paper_named_synthetic_fallback,67.0550537109375,6419.29345703125,10.055931310231404,0.47191555545395353,210,0.9998779296875,0.00341796875
+image_fusion,Cameraman_x_Lake,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,7.567138671875,85.913330078125,28.790198078604963,0.9904570091915698,23,0.9993896484375,0.04376220703125
+image_fusion,Airplane_x_Clock,original,Original Approx MUL,paper_named_synthetic_fallback,68.1531982421875,6542.947021484375,9.97306957055891,0.4641679840947809,222,0.9892578125,0.014404296875
+image_fusion,Airplane_x_Clock,phx_sap_gc,PHX-SAP-GC A8G24,paper_named_synthetic_fallback,8.4703369140625,103.5137939453125,27.980821344066843,0.991769486670123,27,0.99853515625,0.02435302734375

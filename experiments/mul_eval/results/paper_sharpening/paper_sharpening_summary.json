@@ -1,0 +1,177 @@
+{
+  "aggregate": [
+    {
+      "MaxAE": 18,
+      "avg_MAE": 0.10546875,
+      "avg_MSE": 1.203125,
+      "avg_PSNR": 41.307096183513536,
+      "avg_SSIM": 0.9998942753034125,
+      "avg_changed_ratio": 0.01171875,
+      "avg_within1_ratio": 0.98876953125,
+      "design": "original",
+      "er_bits": "0x7E",
+      "error_level": "6",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 64,
+      "avg_MAE": 0.9861640930175781,
+      "avg_MSE": 55.383432388305664,
+      "avg_PSNR": 31.051156128207005,
+      "avg_SSIM": 0.995446786316095,
+      "avg_changed_ratio": 0.02644824981689453,
+      "avg_within1_ratio": 0.9740467071533203,
+      "design": "original",
+      "er_bits": "0x7C",
+      "error_level": "5",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 192,
+      "avg_MAE": 3.008638381958008,
+      "avg_MSE": 343.1798439025879,
+      "avg_PSNR": 22.362870155401513,
+      "avg_SSIM": 0.974208133401669,
+      "avg_changed_ratio": 0.04182910919189453,
+      "avg_within1_ratio": 0.9586715698242188,
+      "design": "original",
+      "er_bits": "0x78",
+      "error_level": "4",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 5.123575210571289,
+      "avg_MSE": 706.2757301330566,
+      "avg_PSNR": 17.40107071779988,
+      "avg_SSIM": 0.954979162001743,
+      "avg_changed_ratio": 0.0574951171875,
+      "avg_within1_ratio": 0.9430141448974609,
+      "design": "original",
+      "er_bits": "0x70",
+      "error_level": "3",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 6.186246871948242,
+      "avg_MSE": 896.1604518890381,
+      "avg_PSNR": 15.787354503990326,
+      "avg_SSIM": 0.9492601962803574,
+      "avg_changed_ratio": 0.06643295288085938,
+      "avg_within1_ratio": 0.9340715408325195,
+      "design": "original",
+      "er_bits": "0x60",
+      "error_level": "2",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 6.2176513671875,
+      "avg_MSE": 906.7594985961914,
+      "avg_PSNR": 15.716192426786264,
+      "avg_SSIM": 0.9489262768685037,
+      "avg_changed_ratio": 0.06646919250488281,
+      "avg_within1_ratio": 0.9340343475341797,
+      "design": "original",
+      "er_bits": "0x40",
+      "error_level": "1",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 6.2176513671875,
+      "avg_MSE": 906.7594985961914,
+      "avg_PSNR": 15.716192426786264,
+      "avg_SSIM": 0.9489262768685037,
+      "avg_changed_ratio": 0.06646919250488281,
+      "avg_within1_ratio": 0.9340343475341797,
+      "design": "original",
+      "er_bits": "0x00",
+      "error_level": "0",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 56.01645088195801,
+      "avg_MSE": 11428.877353668213,
+      "avg_PSNR": 4.6447438888078745,
+      "avg_SSIM": 0.6313859540480087,
+      "avg_changed_ratio": 0.3608226776123047,
+      "avg_within1_ratio": 0.6402034759521484,
+      "design": "threshold_sha",
+      "er_bits": "mulcsr=0x00000003",
+      "error_level": "fixed_threshold_half_fill",
+      "num_images": 4
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 88.80147933959961,
+      "avg_MSE": 19708.907623291016,
+      "avg_PSNR": 7.440522661734212,
+      "avg_SSIM": 0.2822331370488945,
+      "avg_changed_ratio": 0.48799610137939453,
+      "avg_within1_ratio": 0.5131120681762695,
+      "design": "lpq_sha",
+      "er_bits": "mulcsr=0x00000005",
+      "error_level": "low_value_preserved_quantized",
+      "num_images": 4
+    }
+  ],
+  "kernel": "standard_sharpen_5x5",
+  "kernel_coefficients": [
+    [
+      0,
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      -2,
+      -1,
+      0
+    ],
+    [
+      -1,
+      -2,
+      17,
+      -2,
+      -1
+    ],
+    [
+      0,
+      -1,
+      -2,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      0,
+      0
+    ]
+  ],
+  "mul_lookup_csv": "experiments/mul_eval/results/paper_sharpening/sharpening_mul_lookup.csv",
+  "num_images": 4,
+  "paper_reference_psnr": {
+    "Paper Ax8-1": 53.68,
+    "Paper Ax8-2": 23.54,
+    "Paper AxRM1": 48.62,
+    "Paper AxRM2": 32.31,
+    "Paper AxRM3": 22.51,
+    "Paper Default Error Level 0": 21.82,
+    "Paper Default Error Level 1": 26.52,
+    "Paper Default Error Level 2": 31.27,
+    "Paper Default Error Level 3": 37.51,
+    "Paper Default Error Level 4": 41.78,
+    "Paper Default Error Level 5": 43.99,
+    "Paper Default Error Level 6": 46.32
+  },
+  "size": 512,
+  "source": "synthetic_fallback"
+}

@@ -1,0 +1,9 @@
+task,image,design,source,width,height,MAE,MSE,PSNR,SSIM,MaxAE,changed_ratio,within1_ratio,status,notes
+gaussian,gradient,original,synthetic_fallback,128,128,0.0,0.0,inf,1.0,0,0.0,1.0,OK,
+gaussian,gradient,threshold_sha,synthetic_fallback,128,128,127.0,21590.0,4.7882771853367965,4.272865556167985e-06,254,0.9921875,0.0078125,OK,
+gaussian,checkerboard,original,synthetic_fallback,128,128,0.0,0.0,inf,1.0,0,0.0,1.0,OK,
+gaussian,checkerboard,threshold_sha,synthetic_fallback,128,128,127.25201416015625,28059.029235839844,3.6500771929356457,1.969972727085059e-06,255,0.74798583984375,0.25201416015625,OK,
+gaussian,noise,original,synthetic_fallback,128,128,0.0,0.0,inf,1.0,0,0.0,1.0,OK,
+gaussian,noise,threshold_sha,synthetic_fallback,128,128,127.5357666015625,17045.68017578125,5.814660252534363,2.787990082283808e-05,221,1.0,0.0,OK,
+gaussian,simple_edge,original,synthetic_fallback,128,128,0.0,0.0,inf,1.0,0,0.0,1.0,OK,
+gaussian,simple_edge,threshold_sha,synthetic_fallback,128,128,127.4921875,32320.5078125,3.036021851751995,1.4513387368561935e-06,255,0.5078125,0.4921875,OK,

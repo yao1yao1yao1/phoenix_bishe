@@ -1,0 +1,4 @@
+task,design,label,error_level,source,num_images,avg_MAE,avg_MSE,avg_PSNR,avg_SSIM,MaxAE
+paper_sharpening,original,Original Approx MUL L0,0,synthetic_fallback,4,6.2176513671875,906.7594985961914,15.716192426786264,0.9489262768685037,255
+paper_sharpening,original,Original Approx MUL L6,6,synthetic_fallback,4,0.10546875,1.203125,41.307096183513536,0.9998942753034125,18
+paper_sharpening,lpq_sha,LPQ-SHA-MUL,low_value_preserved_quantized,synthetic_fallback,4,88.80147933959961,19708.907623291016,7.440522661734212,0.2822331370488945,255

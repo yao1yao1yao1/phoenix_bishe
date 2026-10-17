@@ -1,0 +1,311 @@
+{
+  "date": "20260826",
+  "device": [
+    {
+      "ER": 0.86376953125,
+      "MAE": 11770.610717773438,
+      "ME": 5843.99609375,
+      "MSE": 254373126.09375,
+      "MaxAE": 32704,
+      "NMED": 2.740558870256412e-06,
+      "benchmark": "exhaustive8",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "num_cases": 65536,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.9784698486328125,
+      "MAE": 1743.5302734375,
+      "ME": -1743.5302734375,
+      "MSE": 4770545.2880859375,
+      "MaxAE": 7425,
+      "NMED": 4.059472758889774e-07,
+      "benchmark": "exhaustive8",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "num_cases": 65536,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.9992,
+      "MAE": 1426266782.15876,
+      "ME": -5343000.71772,
+      "MSE": 3.0622953392753306e+18,
+      "MaxAE": 4292593088,
+      "NMED": 0.33207861298947566,
+      "benchmark": "random32_uniform32",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "num_cases": 100000,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.98498,
+      "MAE": 1409167861.58473,
+      "ME": -4329646.21317,
+      "MSE": 3.0246707966578e+18,
+      "MaxAE": 4268821381,
+      "NMED": 0.32809746030551085,
+      "benchmark": "random32_uniform32",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "num_cases": 100000,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.92081,
+      "MAE": 211816.73032,
+      "ME": -200149.4348,
+      "MSE": 210692265814.41632,
+      "MaxAE": 2728064,
+      "NMED": 4.931742566854633e-05,
+      "benchmark": "random32_small12",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "num_cases": 100000,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.98559,
+      "MAE": 28778.87028,
+      "ME": -28778.87028,
+      "MSE": 1230974972.7803,
+      "MaxAE": 116145,
+      "NMED": 6.700602892483725e-06,
+      "benchmark": "random32_small12",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "num_cases": 100000,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.863,
+      "MAE": 11703.23236,
+      "ME": 5731.29156,
+      "MSE": 252330125.47248,
+      "MaxAE": 32704,
+      "NMED": 2.7248711238440293e-06,
+      "benchmark": "random32_image_like",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "num_cases": 100000,
+      "xz_count": 0
+    },
+    {
+      "ER": 0.97883,
+      "MAE": 1742.52218,
+      "ME": -1742.52218,
+      "MSE": 4766440.60626,
+      "MaxAE": 7425,
+      "NMED": 4.057125608450064e-07,
+      "benchmark": "random32_image_like",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "num_cases": 100000,
+      "xz_count": 0
+    }
+  ],
+  "image": [
+    {
+      "MaxAE": 0,
+      "avg_MAE": 0.0,
+      "avg_MSE": 0.0,
+      "avg_PSNR": Infinity,
+      "avg_SSIM": 1.0,
+      "design": "original",
+      "label": "Original Approx MUL",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "gaussian"
+    },
+    {
+      "MaxAE": 15,
+      "avg_MAE": 7.0210723876953125,
+      "avg_MSE": 78.28639221191406,
+      "avg_PSNR": 29.445443393174216,
+      "avg_SSIM": 0.9966230993479301,
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "gaussian"
+    },
+    {
+      "MaxAE": 0,
+      "avg_MAE": 0.0,
+      "avg_MSE": 0.0,
+      "avg_PSNR": Infinity,
+      "avg_SSIM": 1.0,
+      "design": "original",
+      "label": "Original Approx MUL",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "sobel"
+    },
+    {
+      "MaxAE": 54,
+      "avg_MAE": 6.7348175048828125,
+      "avg_MSE": 196.75355529785156,
+      "avg_PSNR": 23.94108034445192,
+      "avg_SSIM": 0.7662299472230714,
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "sobel"
+    }
+  ],
+  "limitations": [
+    "Yosys generic synthesis is an area/power proxy, not a real standard-cell power report.",
+    "RTL output switching proxy is not internal dynamic power.",
+    "Synthetic fallback image results are not formal paper image-quality conclusions."
+  ],
+  "paper_sharpening": [
+    {
+      "MaxAE": 255,
+      "avg_MAE": 6.2176513671875,
+      "avg_MSE": 906.7594985961914,
+      "avg_PSNR": 15.716192426786264,
+      "avg_SSIM": 0.9489262768685037,
+      "design": "original",
+      "error_level": "0",
+      "label": "Original Approx MUL L0",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "paper_sharpening"
+    },
+    {
+      "MaxAE": 18,
+      "avg_MAE": 0.10546875,
+      "avg_MSE": 1.203125,
+      "avg_PSNR": 41.307096183513536,
+      "avg_SSIM": 0.9998942753034125,
+      "design": "original",
+      "error_level": "6",
+      "label": "Original Approx MUL L6",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "paper_sharpening"
+    },
+    {
+      "MaxAE": 255,
+      "avg_MAE": 88.80147933959961,
+      "avg_MSE": 19708.907623291016,
+      "avg_PSNR": 7.440522661734212,
+      "avg_SSIM": 0.2822331370488945,
+      "design": "lpq_sha",
+      "error_level": "low_value_preserved_quantized",
+      "label": "LPQ-SHA-MUL",
+      "num_images": 4,
+      "source": "synthetic_fallback",
+      "task": "paper_sharpening"
+    }
+  ],
+  "switching_proxy": [
+    {
+      "avg_output_one_bits": 7.8074798583984375,
+      "benchmark": "exhaustive8",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "normalized_output_toggle_activity": 0.1390521286335546,
+      "num_cases": 65536,
+      "output_toggle_bits": 291609,
+      "output_toggle_bits_per_transition": 4.449668116273747,
+      "proxy_note": "RTL output switching proxy only, not internal dynamic power"
+    },
+    {
+      "avg_output_one_bits": 2.989837646484375,
+      "benchmark": "exhaustive8",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "normalized_output_toggle_activity": 0.011428053711757076,
+      "num_cases": 65536,
+      "output_toggle_bits": 23966,
+      "output_toggle_bits_per_transition": 0.3656977187762264,
+      "proxy_note": "RTL output switching proxy only, not internal dynamic power"
+    },
+    {
+      "avg_output_one_bits": 11.04978,
+      "benchmark": "random32_small12",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "normalized_output_toggle_activity": 0.35432854328543284,
+      "num_cases": 100000,
+      "output_toggle_bits": 1133840,
+      "output_toggle_bits_per_transition": 11.33851338513385,
+      "proxy_note": "RTL output switching proxy only, not internal dynamic power"
+    },
+    {
+      "avg_output_one_bits": 7.10016,
+      "benchmark": "random32_small12",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "normalized_output_toggle_activity": 0.24677059270592705,
+      "num_cases": 100000,
+      "output_toggle_bits": 789658,
+      "output_toggle_bits_per_transition": 7.896658966589666,
+      "proxy_note": "RTL output switching proxy only, not internal dynamic power"
+    },
+    {
+      "avg_output_one_bits": 7.80998,
+      "benchmark": "random32_image_like",
+      "design": "original",
+      "label": "Original Approx MUL",
+      "normalized_output_toggle_activity": 0.22112221122211223,
+      "num_cases": 100000,
+      "output_toggle_bits": 707584,
+      "output_toggle_bits_per_transition": 7.075910759107591,
+      "proxy_note": "RTL output switching proxy only, not internal dynamic power"
+    },
+    {
+      "avg_output_one_bits": 2.9933,
+      "benchmark": "random32_image_like",
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "normalized_output_toggle_activity": 0.11950650756507565,
+      "num_cases": 100000,
+      "output_toggle_bits": 382417,
+      "output_toggle_bits_per_transition": 3.824208242082421,
+      "proxy_note": "RTL output switching proxy only, not internal dynamic power"
+    }
+  ],
+  "synthesis_proxy": [
+    {
+      "cell_and": 3516,
+      "cell_mux": 340,
+      "cell_not": 548,
+      "cell_or": 2628,
+      "cell_other": 0,
+      "cell_ratio_vs_original": 1.0,
+      "cell_xor": 474,
+      "design": "original",
+      "label": "Original Approx MUL",
+      "log_file": "experiments/mul_eval/results/power/original_yosys.log",
+      "number_of_cells": 7506,
+      "number_of_wire_bits": 30895,
+      "power_metric_type": "generic_gate_area_proxy_not_real_power",
+      "stat_file": "experiments/mul_eval/results/power/original_stat.txt",
+      "top": "original_mul_power_top",
+      "wire_bit_ratio_vs_original": 1.0
+    },
+    {
+      "cell_and": 2862,
+      "cell_mux": 30,
+      "cell_not": 969,
+      "cell_or": 1574,
+      "cell_other": 0,
+      "cell_ratio_vs_original": 0.9957367439381828,
+      "cell_xor": 2039,
+      "design": "lpq_sha",
+      "label": "LPQ-SHA-MUL",
+      "log_file": "experiments/mul_eval/results/power/lpq_sha_yosys.log",
+      "number_of_cells": 7474,
+      "number_of_wire_bits": 14615,
+      "power_metric_type": "generic_gate_area_proxy_not_real_power",
+      "stat_file": "experiments/mul_eval/results/power/lpq_sha_stat.txt",
+      "top": "lpq_sha_mul_power_top",
+      "wire_bit_ratio_vs_original": 0.47305389221556887
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+design,top,number_of_wire_bits,number_of_cells,cell_and,cell_or,cell_xor,cell_mux,cell_not,cell_other,cell_ratio_vs_original,wire_bit_ratio_vs_original,power_metric_type,stat_file,log_file
+original,original_mul_power_top,30895,7506,3516,2628,474,340,548,0,1.0,1.0,generic_gate_area_proxy_not_real_power,experiments/mul_eval/results/power/original_stat.txt,experiments/mul_eval/results/power/original_yosys.log
+lpq_sha,lpq_sha_mul_power_top,14615,7474,2862,1574,2039,30,969,0,0.9957367439381828,0.47305389221556887,generic_gate_area_proxy_not_real_power,experiments/mul_eval/results/power/lpq_sha_stat.txt,experiments/mul_eval/results/power/lpq_sha_yosys.log

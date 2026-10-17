@@ -1,0 +1,13 @@
+program,mode,alucsr,mulcsr,divcsr,status,cycles,notes
+dhrystone,exact,0,0,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/exact_dhrystone.log
+dhrystone,sha_mul,0,0x00000003,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/sha_mul_dhrystone.log
+sample:fibonacci,exact,0,0,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/exact_sample_fibonacci.log
+sample:fibonacci,sha_mul,0,0x00000003,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/sha_mul_sample_fibonacci.log
+sample:factorial,exact,0,0,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/exact_sample_factorial.log
+sample:factorial,sha_mul,0,0x00000003,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/sha_mul_sample_factorial.log
+sample:find_max_array,exact,0,0,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/exact_sample_find_max_array.log
+sample:find_max_array,sha_mul,0,0x00000003,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/sha_mul_sample_find_max_array.log
+sample:sum1ton,exact,0,0,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/exact_sample_sum1ton.log
+sample:sum1ton,sha_mul,0,0x00000003,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/sha_mul_sample_sum1ton.log
+sample:bubble_sort,exact,0,0,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/exact_sample_bubble_sort.log
+sample:bubble_sort,sha_mul,0,0x00000003,0,TIMEOUT,,timed out after 5s; log=experiments/mul_eval/results/program_logs/sha_mul_sample_bubble_sort.log

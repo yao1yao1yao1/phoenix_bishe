@@ -5,6 +5,11 @@ module Multiplier_Unit_SHA_Testbench;
 
     localparam [31 : 0] CSR_EXACT  = 32'h0000_0000;
     localparam [31 : 0] CSR_SHA    = 32'h0000_0003;
+    localparam [31 : 0] CSR_LPQ    = 32'h0000_0005;
+    localparam [31 : 0] CSR_GC     = 32'h0000_0007;
+    localparam [31 : 0] CSR_PL_EXACT    = 32'h0000_4007;
+    localparam [31 : 0] CSR_PL_BALANCED = 32'h0002_4007;
+    localparam [31 : 0] CSR_ADV_RESERVED = 32'h0000_8007;
 
     reg clk;
     reg [ 6 : 0] opcode;
@@ -21,8 +26,8 @@ module Multiplier_Unit_SHA_Testbench;
     #(
         .GENERATE_CIRCUIT_1(1),
         .GENERATE_CIRCUIT_2(1),
-        .GENERATE_CIRCUIT_3(0),
-        .GENERATE_CIRCUIT_4(0)
+        .GENERATE_CIRCUIT_3(1),
+        .GENERATE_CIRCUIT_4(1)
     )
     dut
     (
@@ -75,20 +80,35 @@ module Multiplier_Unit_SHA_Testbench;
         input [31 : 0] operand_b;
         reg [31 : 0] exact_out;
         reg [31 : 0] sha_out;
+        reg [31 : 0] lpq_out;
+        reg [31 : 0] gc_out;
+        reg [31 : 0] pl_exact_out;
+        reg [31 : 0] pl_balanced_out;
         reg [63 : 0] exact_full;
         reg signed [63 : 0] error_value;
+        reg signed [63 : 0] lpq_error_value;
+        reg signed [63 : 0] gc_error_value;
+        reg signed [63 : 0] pl_balanced_error_value;
         begin
             exact_full = {32'b0, operand_a} * {32'b0, operand_b};
 
             run_mul_mode(CSR_EXACT, operand_a, operand_b, exact_out);
             run_mul_mode(CSR_SHA,   operand_a, operand_b, sha_out);
+            run_mul_mode(CSR_LPQ,   operand_a, operand_b, lpq_out);
+            run_mul_mode(CSR_GC,    operand_a, operand_b, gc_out);
+            run_mul_mode(CSR_PL_EXACT, operand_a, operand_b, pl_exact_out);
+            run_mul_mode(CSR_PL_BALANCED, operand_a, operand_b, pl_balanced_out);
 
             error_value = {32'b0, sha_out} - {32'b0, exact_out};
+            lpq_error_value = {32'b0, lpq_out} - {32'b0, exact_out};
+            gc_error_value = {32'b0, gc_out} - {32'b0, exact_out};
+            pl_balanced_error_value = {32'b0, pl_balanced_out} - {32'b0, exact_out};
 
             $display("%0s", case_name);
             $display("  rs1=0x%08h rs2=0x%08h", operand_a, operand_b);
-            $display("  exact32=0x%08h sha32=0x%08h error=%0d",
-                     exact_out, sha_out, error_value);
+            $display("  exact32=0x%08h threshold_sha32=0x%08h lpq_sha32=0x%08h phx_sap_gc32=0x%08h pl_exact32=0x%08h pl_balanced32=0x%08h threshold_error=%0d lpq_error=%0d gc_error=%0d pl_balanced_error=%0d",
+                     exact_out, sha_out, lpq_out, gc_out, pl_exact_out, pl_balanced_out,
+                     error_value, lpq_error_value, gc_error_value, pl_balanced_error_value);
 
             if (exact_out !== exact_full[31 : 0])
             begin
@@ -108,15 +128,45 @@ module Multiplier_Unit_SHA_Testbench;
                 $finish;
             end
 
-            if ((operand_a == 32'h0000_0003) && (operand_b == 32'h0000_0005) && (sha_out === 32'h0000_1000))
+            if ((^lpq_out) === 1'bx)
             begin
-                $display("ERROR: 3*5 still shows the removed original half-fill result 0x00001000.");
+                $display("ERROR: LPQ-SHA-Mul output contains x/z bits.");
                 $finish;
             end
 
-            if ((operand_a == 32'h0000_0040) && (operand_b == 32'h0000_0040) && (sha_out !== exact_out))
+            if ((^gc_out) === 1'bx)
             begin
-                $display("ERROR: 64*64 should remain exact with threshold half-fill.");
+                $display("ERROR: PHX-SAP-GC output contains x/z bits.");
+                $finish;
+            end
+
+            if ((^pl_exact_out) === 1'bx)
+            begin
+                $display("ERROR: PL-OPACT exact-profile output contains x/z bits.");
+                $finish;
+            end
+
+            if ((^pl_balanced_out) === 1'bx)
+            begin
+                $display("ERROR: PL-OPACT balanced-profile output contains x/z bits.");
+                $finish;
+            end
+
+            if (pl_exact_out !== exact_out)
+            begin
+                $display("ERROR: PL-OPACT exact profile mismatch, expected low32=0x%08h observed=0x%08h", exact_out, pl_exact_out);
+                $finish;
+            end
+
+            if ((operand_a == 32'h0000_0003) && (operand_b == 32'h0000_0005) && (lpq_out !== exact_out))
+            begin
+                $display("ERROR: LPQ-SHA-Mul should preserve low-value 3*5 exactly.");
+                $finish;
+            end
+
+            if ((operand_a == 32'h0000_0040) && (operand_b == 32'h0000_0040) && ((sha_out !== exact_out) || (lpq_out !== exact_out)))
+            begin
+                $display("ERROR: 64*64 should remain exact with threshold and LPQ SHA-Mul.");
                 $finish;
             end
         end
@@ -125,6 +175,8 @@ module Multiplier_Unit_SHA_Testbench;
     task run_high_sha_selection_check;
         input [2 : 0] high_funct3;
         input [255 : 0] instr_name;
+        input [31 : 0] csr_value;
+        input [255 : 0] mode_name;
         input [31 : 0] expected_high;
         reg [31 : 0] observed_high;
         begin
@@ -142,19 +194,19 @@ module Multiplier_Unit_SHA_Testbench;
             funct3 = high_funct3;
             rs1 = 32'hFFFF_FFFF;
             rs2 = 32'h0000_0002;
-            control_status_register = CSR_SHA;
+            control_status_register = csr_value;
             #1;
             observed_high = multiplier_unit_output;
-            $display("%0s with SHA select: high32=0x%08h expected=0x%08h", instr_name, observed_high, expected_high);
+            $display("%0s with %0s select: high32=0x%08h expected=0x%08h", instr_name, mode_name, observed_high, expected_high);
             if ((^observed_high) === 1'bx)
             begin
-                $display("ERROR: %0s output contains x/z bits.", instr_name);
+                $display("ERROR: %0s output contains x/z bits in %0s mode.", instr_name, mode_name);
                 $finish;
             end
 
             if (observed_high !== expected_high)
             begin
-                $display("ERROR: %0s should stay exact when SHA-Mul is selected.", instr_name);
+                $display("ERROR: %0s should stay exact when %0s is selected.", instr_name, mode_name);
                 $finish;
             end
         end
@@ -213,14 +265,21 @@ module Multiplier_Unit_SHA_Testbench;
         run_vector("case_0x12345678_x_0x00000013", 32'h1234_5678, 32'h0000_0013);
         run_vector("case_0xFFFFFFFF_x_0x00000002", 32'hFFFF_FFFF, 32'h0000_0002);
 
-        run_high_sha_selection_check(`MULH,   "MULH",   32'hFFFF_FFFF);
-        run_high_sha_selection_check(`MULHSU, "MULHSU", 32'hFFFF_FFFF);
-        run_high_sha_selection_check(`MULHU,  "MULHU",  32'h0000_0001);
+        run_high_sha_selection_check(`MULH,   "MULH",   CSR_SHA, "Threshold SHA-MUL", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHSU, "MULHSU", CSR_SHA, "Threshold SHA-MUL", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHU,  "MULHU",  CSR_SHA, "Threshold SHA-MUL", 32'h0000_0001);
+        run_high_sha_selection_check(`MULH,   "MULH",   CSR_LPQ, "LPQ-SHA-MUL", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHSU, "MULHSU", CSR_LPQ, "LPQ-SHA-MUL", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHU,  "MULHU",  CSR_LPQ, "LPQ-SHA-MUL", 32'h0000_0001);
+        run_high_sha_selection_check(`MULH,   "MULH",   CSR_GC, "PHX-SAP-GC", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHSU, "MULHSU", CSR_GC, "PHX-SAP-GC", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHU,  "MULHU",  CSR_GC, "PHX-SAP-GC", 32'h0000_0001);
+        run_high_sha_selection_check(`MULH,   "MULH",   CSR_PL_BALANCED, "PL-OPACT-SA64", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHSU, "MULHSU", CSR_PL_BALANCED, "PL-OPACT-SA64", 32'hFFFF_FFFF);
+        run_high_sha_selection_check(`MULHU,  "MULHU",  CSR_PL_BALANCED, "PL-OPACT-SA64", 32'h0000_0001);
+        run_reserved_mode_check(CSR_ADV_RESERVED, "advanced subdesign");
 
-        run_reserved_mode_check(32'h0000_0005, "CSR_SELECT_10");
-        run_reserved_mode_check(32'h0000_0007, "CSR_SELECT_11");
-
-        $display("Multiplier_Unit SHA-Mul testbench passed.");
+        $display("Multiplier_Unit SHA/LPQ/PHX-SAP-GC/PL-OPACT testbench passed.");
         $finish;
     end
 
